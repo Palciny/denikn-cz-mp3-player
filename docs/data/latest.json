@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T06:17:13.733058+00:00",
+  "generated_at": "2026-12-03T10:48:45.422890+00:00",
   "sources": [
     "https://denikn.cz/feed",
     "https://denikn.cz/cesko/feed/",
@@ -11,9 +11,9 @@
     "https://denikn.cz/sport/feed",
     "https://denikn.cz/audio/feed"
   ],
-  "count": 4,
-  "total_count": 4781,
-  "latest_day": "2026-12-02",
+  "count": 6,
+  "total_count": 4810,
+  "latest_day": "2026-12-03",
   "categories": [
     "(Ne)připravené Česko",
     "17. listopad",
@@ -388,6 +388,7 @@
     "Životní prostředí"
   ],
   "published_days": [
+    "2026-12-03",
     "2026-12-02",
     "2026-12-01",
     "2026-11-30",
@@ -705,68 +706,91 @@
   ],
   "articles": [
     {
-      "title": "„Nejsem too much, to jsem já.“ Dáša ze Zrádců o nenávisti, skryté křehkosti a síle přijetí",
-      "url": "https://denikn.cz/2274942/nejsem-too-much-to-jsem-ja-dasa-ze-zradcu-o-nenavisti-skryte-krehkosti-a-sile-prijeti/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2274942-1.mp3",
-      "published": "2026-12-02T05:30:00+00:00",
-      "published_day": "2026-12-02",
+      "title": "Policie zasahuje u podnikatele Iva Rittiga",
+      "url": "https://denikn.cz/2277777/policie-zasahuje-u-podnikatele-iva-rittiga/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2277777-1.mp3",
+      "published": "2026-12-03T10:38:00+00:00",
+      "published_day": "2026-12-03",
       "categories": [
-        "Kultura",
-        "Lifestyle",
-        "Rodina a vztahy",
-        "Rozhovory",
-        "Televize"
+        "Česko"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-02T06:17:04.754098+00:00",
-      "last_seen": "2026-12-02T06:17:04.754098+00:00"
+      "first_seen": "2026-12-03T10:48:32.656097+00:00",
+      "last_seen": "2026-12-03T10:48:32.656097+00:00"
     },
     {
-      "title": "Se Slováky jako rovný s rovným, ale pod taktovkou Prahy",
-      "url": "https://denikn.cz/2274374/se-slovaky-jako-rovny-s-rovnym-ale-pod-taktovkou-prahy/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2274374-1.mp3",
-      "published": "2026-12-02T05:22:00+00:00",
-      "published_day": "2026-12-02",
+      "title": "Kellnerovy dědičky dělí rodinný holding. Firmu vlastnící skupinu PPF si matka a tři dcery rozeberou napřímo",
+      "url": "https://denikn.cz/2277630/kellnerovy-dedicky-deli-rodinny-holding-firmu-ovladajici-skupinu-ppf-si-matka-a-tri-dcery-rozeberou-naprimo/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2277630-1.mp3",
+      "published": "2026-12-03T09:52:44+00:00",
+      "published_day": "2026-12-03",
       "categories": [
-        "Historie",
-        "Sousedé a jejich Češi"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-02T06:17:04.754098+00:00",
-      "last_seen": "2026-12-02T06:17:04.754098+00:00"
-    },
-    {
-      "title": "Babiš a Hrad řeší, kdo vybere  šéfa ÚOHS. Mezi trojici finalistů postoupil i Mlsna",
-      "url": "https://denikn.cz/2274271/babis-a-hrad-resi-kdo-vybere-sefa-uohs-mezi-trojici-finalistu-postoupil-i-mlsna/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2274271-1.mp3",
-      "published": "2026-12-02T04:41:55+00:00",
-      "published_day": "2026-12-02",
-      "categories": [
-        "Česko",
         "Ekonomika",
-        "Byznys",
-        "Investigativa",
-        "Vláda Andreje Babiše"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-02T06:17:04.754098+00:00",
-      "last_seen": "2026-12-02T06:17:04.754098+00:00"
-    },
-    {
-      "title": "Babiš prodal vilu ve Francii. Podívejte se na unikátní mapu premiérových nemovitostí na Riviéře",
-      "url": "https://denikn.cz/2273761/babis-prodal-vilu-ve-francii-podivejte-se-na-unikatni-mapu-premierovych-nemovitosti-na-riviere/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2273761-1.mp3",
-      "published": "2026-12-02T04:39:00+00:00",
-      "published_day": "2026-12-02",
-      "categories": [
-        "Česko",
-        "Andrej Babiš",
-        "Investigativa",
+        "PPF",
         "Zákulisí moci"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-02T06:17:04.754098+00:00",
-      "last_seen": "2026-12-02T06:17:04.754098+00:00"
+      "first_seen": "2026-12-03T10:48:32.656097+00:00",
+      "last_seen": "2026-12-03T10:48:32.656097+00:00"
+    },
+    {
+      "title": "Nový výpočet, nové možnosti i změny u výchovného. Jak se promění důchody v příštím roce?",
+      "url": "https://denikn.cz/2269321/novy-vypocet-nove-moznosti-i-zmeny-u-vychovneho-jak-se-promeni-duchody-v-pristim-roce/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2269321-1.mp3",
+      "published": "2026-12-03T07:22:22+00:00",
+      "published_day": "2026-12-03",
+      "categories": [
+        "Ekonomika",
+        "Důchody",
+        "Osobní finance"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-03T10:48:32.656097+00:00",
+      "last_seen": "2026-12-03T10:48:32.656097+00:00"
+    },
+    {
+      "title": "Pražská národní galerie novou surrealistickou výstavou ukazuje, že není zas tak zakletá",
+      "url": "https://denikn.cz/2273476/prazska-narodni-galerie-novou-surrealistickou-vystavou-ukazuje-ze-neni-zas-tak-zakleta/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2273476-1.mp3",
+      "published": "2026-12-03T05:30:00+00:00",
+      "published_day": "2026-12-03",
+      "categories": [
+        "Kultura",
+        "Muzea a výstavy",
+        "Národní galerie",
+        "Výtvarné umění"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-03T10:48:32.656097+00:00",
+      "last_seen": "2026-12-03T10:48:32.656097+00:00"
+    },
+    {
+      "title": "Do jeskyně s Ivanem Burajem. Nová etapa Divadla v Dlouhé začala jinak, ale slibně",
+      "url": "https://denikn.cz/2276211/do-jeskyne-s-ivanem-burajem-nova-etapa-divadla-v-dlouhe-zacala-jinak-ale-slibne/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2276211-1.mp3",
+      "published": "2026-12-03T05:30:00+00:00",
+      "published_day": "2026-12-03",
+      "categories": [
+        "Kultura",
+        "Divadlo"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-03T10:48:32.656097+00:00",
+      "last_seen": "2026-12-03T10:48:32.656097+00:00"
+    },
+    {
+      "title": "Proč Češi milovali Ferdáčka z Vídně a čím se poslední korunovaný český král zapsal do jejich srdcí",
+      "url": "https://denikn.cz/2275442/proc-cesi-milovali-ferdacka-z-vidne-a-cim-se-posledni-korunovany-cesky-kral-zapsal-do-jejich-srdci/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2275442-1.mp3",
+      "published": "2026-12-03T05:22:00+00:00",
+      "published_day": "2026-12-03",
+      "categories": [
+        "Historie",
+        "Vzkazy z minulosti"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-03T10:48:32.656097+00:00",
+      "last_seen": "2026-12-03T10:48:32.656097+00:00"
     }
   ]
 }
