@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:47:26.248527+00:00",
+  "generated_at": "2026-12-04T17:31:39.019052+00:00",
   "sources": [
     "https://denikn.cz/feed",
     "https://denikn.cz/cesko/feed/",
@@ -11,8 +11,8 @@
     "https://denikn.cz/sport/feed",
     "https://denikn.cz/audio/feed"
   ],
-  "count": 11,
-  "total_count": 4839,
+  "count": 28,
+  "total_count": 4856,
   "latest_day": "2026-12-04",
   "categories": [
     "(Ne)připravené Česko",
@@ -708,6 +708,286 @@
   ],
   "articles": [
     {
+      "title": "Vývoj bojů (1744. den): Ukrajinci našli recept na to, jak postupovat v zóně smrti. Problém je, že ne každá jednotka to zvládne",
+      "url": "https://denikn.cz/2279356/vyvoj-boju-1744-den-ukrajinci-nasli-recept-na-to-jak-postupovat-v-zone-smrti-problem-je-ze-ne-kazda-jednotka-to-zvladne/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2279356-1.mp3",
+      "published": "2026-12-04T17:24:42+00:00",
+      "published_day": "2026-12-04",
+      "categories": [
+        "Komentáře",
+        "Svět",
+        "Ruská válka na Ukrajině",
+        "Vývoj bojů"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-04T17:31:31.340343+00:00",
+      "last_seen": "2026-12-04T17:31:31.340343+00:00"
+    },
+    {
+      "title": "V Sarově to muselo být velké, jinak by nic nezveřejnili. Nás chrání vzdálenost, soudí jaderná expertka",
+      "url": "https://denikn.cz/2279634/v-sarove-to-muselo-byt-velke-jinak-by-nic-nezverejnili-nas-chrani-vzdalenost-soudi-jaderna-expertka/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2279634-1.mp3",
+      "published": "2026-12-04T16:23:12+00:00",
+      "published_day": "2026-12-04",
+      "categories": [
+        "Svět",
+        "Rozhovory",
+        "Rusko"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-04T17:31:31.340343+00:00",
+      "last_seen": "2026-12-04T17:31:31.340343+00:00"
+    },
+    {
+      "title": "Deváťákům pomohou k přijímačkám nová videa. Plaga slibuje rychlé a úderné lekce",
+      "url": "https://denikn.cz/2279114/devatakum-pomohou-k-prijimackam-nova-videa-plaga-slibuje-rychle-a-uderne-lekce/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2279114-1.mp3",
+      "published": "2026-12-04T16:19:29+00:00",
+      "published_day": "2026-12-04",
+      "categories": [
+        "Česko",
+        "Přijímací zkoušky na střední školy",
+        "Školství"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-04T17:31:31.340343+00:00",
+      "last_seen": "2026-12-04T17:31:31.340343+00:00"
+    },
+    {
+      "title": "„Absurdní situace, která nedává smysl.“ Filmaři už pobídky nedostanou, Klempíř podle nich porušuje zákon",
+      "url": "https://denikn.cz/2279611/absurdni-situace-ktera-nedava-smysl-filmari-uz-pobidky-nedostanou-klempir-podle-nich-porusuje-zakon/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2279611-2.mp3",
+      "published": "2026-12-04T16:04:58+00:00",
+      "published_day": "2026-12-04",
+      "categories": [
+        "Česko",
+        "Kultura",
+        "Film",
+        "Kulturní politika",
+        "Motoristé sobě",
+        "Vláda Andreje Babiše"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-04T17:31:31.340343+00:00",
+      "last_seen": "2026-12-04T17:31:31.340343+00:00"
+    },
+    {
+      "title": "Zůna je teď hromosvod, ale problém naší obrany je hlubší. A vznikl dlouho před ním",
+      "url": "https://denikn.cz/2279307/zuna-je-ted-hromosvod-ale-problem-nasi-obrany-je-hlubsi-a-vznikl-dlouho-pred-nim/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2279307-2.mp3",
+      "published": "2026-12-04T15:45:38+00:00",
+      "published_day": "2026-12-04",
+      "categories": [
+        "Česko",
+        "Komentáře",
+        "Armáda ČR",
+        "Ruská válka na Ukrajině",
+        "Vláda Andreje Babiše"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-04T17:31:31.340343+00:00",
+      "last_seen": "2026-12-04T17:31:31.340343+00:00"
+    },
+    {
+      "title": "Pointa N: Obrana je pro Babiše důležitá. Koaliční klid ale ještě víc",
+      "url": "https://denikn.cz/2279534/pointa-n-obrana-je-pro-babise-dulezita-koalicni-klid-ale-jeste-vic/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2279534-1.mp3",
+      "published": "2026-12-04T15:32:24+00:00",
+      "published_day": "2026-12-04",
+      "categories": [
+        "Česko",
+        "Komentáře",
+        "Hnutí ANO",
+        "Názor",
+        "Petr Pavel",
+        "Pointa N",
+        "SPD",
+        "Vláda Andreje Babiše"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-04T17:31:31.340343+00:00",
+      "last_seen": "2026-12-04T17:31:31.340343+00:00"
+    },
+    {
+      "title": "Sto dolarů investovaných do Buffettovy firmy přineslo za šedesát let přes šest milionů dolarů",
+      "url": "https://denikn.cz/2277563/sto-dolaru-investovanych-do-buffettovy-firmy-prineslo-za-sedesat-let-pres-sest-milionu-dolaru/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2277563-1.mp3",
+      "published": "2026-12-04T14:55:00+00:00",
+      "published_day": "2026-12-04",
+      "categories": [
+        "Ekonomika"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-04T17:31:31.340343+00:00",
+      "last_seen": "2026-12-04T17:31:31.340343+00:00"
+    },
+    {
+      "title": "Horáková: Trvalo mi hodiny, než mi došlo, proč se cítím špinavá. Než mi Ringo Čech nabídl orální sex, bavili jsme se o jeho vnukovi",
+      "url": "https://denikn.cz/2279171/horakova-trvalo-mi-hodiny-nez-mi-doslo-proc-se-citim-spinava-nez-mi-ringo-cech-nabidl-oralni-sex-bavili-jsme-se-o-jeho-vnukovi/",
+      "mp3_url": "https://static.novydenik.com/2026/12/Horakova-final.mp3",
+      "published": "2026-12-04T14:51:31+00:00",
+      "published_day": "2026-12-04",
+      "categories": [
+        "Audio",
+        "Česko",
+        "Podcast Studio N",
+        "Podcasty N",
+        "Média",
+        "Sexuální násilí a obtěžování",
+        "Studio N"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-04T17:31:31.340343+00:00",
+      "last_seen": "2026-12-04T17:31:31.340343+00:00"
+    },
+    {
+      "title": "Šéf KRNAP nastoupil a už smí v parku střílet trofejní zvěř. „Mám to k jubileu,“ vysvětlil",
+      "url": "https://denikn.cz/2278248/sef-krnap-nastoupil-a-uz-smi-v-parku-strilet-trofejni-kusy-mam-to-k-jubileu-vysvetlil/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2278248-2.mp3",
+      "published": "2026-12-04T14:14:24+00:00",
+      "published_day": "2026-12-04",
+      "categories": [
+        "Česko",
+        "Investigativa",
+        "Veřejné finance",
+        "Životní prostředí"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-04T17:31:31.340343+00:00",
+      "last_seen": "2026-12-04T17:31:31.340343+00:00"
+    },
+    {
+      "title": "Z Havlíčka bude ministr hospodářství. Co znamená přejmenování jeho rezortu?",
+      "url": "https://denikn.cz/2279113/z-havlicka-bude-ministr-hospodarstvi-co-znamena-prejmenovani-jeho-rezortu/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2279113-1.mp3",
+      "published": "2026-12-04T14:03:45+00:00",
+      "published_day": "2026-12-04",
+      "categories": [
+        "Ekonomika",
+        "Vláda Andreje Babiše"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-04T17:31:31.340343+00:00",
+      "last_seen": "2026-12-04T17:31:31.340343+00:00"
+    },
+    {
+      "title": "K ruským tvrzením musíme být obezřetní, jadernou havárii už bychom ale zachytili, říká šéf bezpečnostního úřadu",
+      "url": "https://denikn.cz/2279331/k-ruskym-tvrzenim-musime-byt-obezretni-jadernou-havarii-uz-bychom-ale-zachytili-rika-sef-bezpecnostniho-uradu/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2279331-1-2.mp3",
+      "published": "2026-12-04T13:23:40+00:00",
+      "published_day": "2026-12-04",
+      "categories": [
+        "Česko",
+        "Svět",
+        "Bezpečnost",
+        "Rozhovory",
+        "Rusko"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-04T17:31:31.340343+00:00",
+      "last_seen": "2026-12-04T17:31:31.340343+00:00"
+    },
+    {
+      "title": "Co víme o havárii v Sarově, „ruském Los Alamos“, a proč o ní vůbec něco víme",
+      "url": "https://denikn.cz/2279006/co-vime-o-havarii-v-sarove-ruskem-los-alamos-a-proc-o-ni-vubec-neco-vime/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2279006-2.mp3",
+      "published": "2026-12-04T13:21:02+00:00",
+      "published_day": "2026-12-04",
+      "categories": [
+        "Svět",
+        "Energetika",
+        "Rusko"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-04T17:31:31.340343+00:00",
+      "last_seen": "2026-12-04T17:31:31.340343+00:00"
+    },
+    {
+      "title": "Babiš obvinil Deník N, že lže o výběru šéfa ÚOHS. A hned jeho informace potvrdil",
+      "url": "https://denikn.cz/2279175/babis-obvinil-denik-n-ze-lze-o-vyberu-sefa-uohs-a-hned-jeho-informace-potvrdil/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2279175-3.mp3",
+      "published": "2026-12-04T12:14:36+00:00",
+      "published_day": "2026-12-04",
+      "categories": [
+        "Česko",
+        "Ekonomika",
+        "Byznys",
+        "Vláda Andreje Babiše"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-04T17:31:31.340343+00:00",
+      "last_seen": "2026-12-04T17:31:31.340343+00:00"
+    },
+    {
+      "title": "„Musí trávit více času řízením rezortu.“ Babiš po jednání s prezidentem zkritizoval Zůnu",
+      "url": "https://denikn.cz/2279198/musi-travit-vice-casu-rizenim-rezortu-babis-po-jednani-s-prezidentem-zkritizoval-zunu/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2279198-2-1.mp3",
+      "published": "2026-12-04T11:54:00+00:00",
+      "published_day": "2026-12-04",
+      "categories": [
+        "Česko",
+        "Andrej Babiš",
+        "Armáda ČR",
+        "Petr Pavel",
+        "SPD",
+        "Vláda Andreje Babiše"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-04T17:31:31.340343+00:00",
+      "last_seen": "2026-12-04T17:31:31.340343+00:00"
+    },
+    {
+      "title": "Těžký týden Jensena Huanga: přišel se obhájit, odešel s hrozbou trestního stíhání a rozvířením dalších spekulací. Trumpův svět (686. den)",
+      "url": "https://denikn.cz/2278821/tezky-tyden-jensena-huanga-prisel-se-obhajit-odesel-s-hrozbou-trestniho-stihani-a-rozvirenim-dalsich-spekulaci-trumpuv-svet-686-den/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2278821-1.mp3",
+      "published": "2026-12-04T11:02:58+00:00",
+      "published_day": "2026-12-04",
+      "categories": [
+        "Svět",
+        "Donald Trump",
+        "Newsletter Trumpův svět",
+        "Nvidia",
+        "USA"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-04T17:31:31.340343+00:00",
+      "last_seen": "2026-12-04T17:31:31.340343+00:00"
+    },
+    {
+      "title": "„Čistá podlost.“ Ruský seriál oslavuje masového vraha a ukazuje, že u Putina nastala stalinova éra",
+      "url": "https://denikn.cz/2278055/cista-podlost-rusky-serial-oslavuje-masoveho-vraha-a-ukazuje-ze-u-putina-nastala-stalinova-era/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2278055-1.mp3",
+      "published": "2026-12-04T10:38:53+00:00",
+      "published_day": "2026-12-04",
+      "categories": [
+        "Kultura",
+        "Svět",
+        "Historie",
+        "Rusko",
+        "Televize"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-04T17:31:31.340343+00:00",
+      "last_seen": "2026-12-04T17:31:31.340343+00:00"
+    },
+    {
+      "title": "Vánoce na streamech: Nový Harry Potter, návrat Tarantina, spin-off Krále Tulsy i britský král",
+      "url": "https://denikn.cz/2276584/vanoce-na-streamech-novy-harry-potter-navrat-tarantina-spin-off-krale-tulsy-i-britsky-kral/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2276584-1.mp3",
+      "published": "2026-12-04T09:00:00+00:00",
+      "published_day": "2026-12-04",
+      "categories": [
+        "Kultura",
+        "Lifestyle",
+        "Film",
+        "Publicistika",
+        "Televize"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-04T17:31:31.340343+00:00",
+      "last_seen": "2026-12-04T17:31:31.340343+00:00"
+    },
+    {
       "title": "Babiš i Motoristé se k výhře prolhali. Máme alternativu, říká předseda TOP 09",
       "url": "https://denikn.cz/2277676/babis-i-motoriste-se-k-vyhre-prolhali-mame-alternativu-rika-predseda-top-09/",
       "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2277676-1.mp3",
@@ -722,7 +1002,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T08:47:15.732814+00:00",
-      "last_seen": "2026-12-04T08:47:15.732814+00:00"
+      "last_seen": "2026-12-04T17:31:31.340343+00:00"
     },
     {
       "title": "Víkend bez politiky: SuperStar jako iluze úspěchu přes noc a pád po zhasnutí reflektorů",
@@ -741,7 +1021,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T08:47:15.732814+00:00",
-      "last_seen": "2026-12-04T08:47:15.732814+00:00"
+      "last_seen": "2026-12-04T17:31:31.340343+00:00"
     },
     {
       "title": "„Teď jsme trochu narazili do zdi.“ S Pavlem Mandysem o Achillových patách českého knižního trhu",
@@ -756,7 +1036,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T08:47:15.732814+00:00",
-      "last_seen": "2026-12-04T08:47:15.732814+00:00"
+      "last_seen": "2026-12-04T17:31:31.340343+00:00"
     },
     {
       "title": "„Monet, to je jen oko. Ale – dobrý bože – jaké oko!“ Před sto lety zemřel vládce barev a světla",
@@ -770,7 +1050,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T08:47:15.732814+00:00",
-      "last_seen": "2026-12-04T08:47:15.732814+00:00"
+      "last_seen": "2026-12-04T17:31:31.340343+00:00"
     },
     {
       "title": "Rodinu, nebo Oscara? Dva nové české filmy drásavě vyprávějí o osudových životních volbách",
@@ -786,7 +1066,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T08:47:15.732814+00:00",
-      "last_seen": "2026-12-04T08:47:15.732814+00:00"
+      "last_seen": "2026-12-04T17:31:31.340343+00:00"
     },
     {
       "title": "Od ohluchnutí na jedno ucho přes továrnu na klobouky ke skládání moderní hudby, která dobyla Ameriku",
@@ -800,7 +1080,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T08:47:15.732814+00:00",
-      "last_seen": "2026-12-04T08:47:15.732814+00:00"
+      "last_seen": "2026-12-04T17:31:31.340343+00:00"
     },
     {
       "title": "Vládní nápady z leknutí můžou rozvrátit rozpočet. S Juchelkou je to teď trochu ostřejší, říká Středula",
@@ -818,7 +1098,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T08:47:15.732814+00:00",
-      "last_seen": "2026-12-04T08:47:15.732814+00:00"
+      "last_seen": "2026-12-04T17:31:31.340343+00:00"
     },
     {
       "title": "Na ztracené přátelství nemusíme zapomenout. Pět rad, jak se vyrovnat s jeho koncem",
@@ -833,7 +1113,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T08:47:15.732814+00:00",
-      "last_seen": "2026-12-04T08:47:15.732814+00:00"
+      "last_seen": "2026-12-04T17:31:31.340343+00:00"
     },
     {
       "title": "Zkoumala, jak končí přátelství: „Přátelské rozchody“ mohou být horší než ty romantické. Jsou ale tabu",
@@ -848,7 +1128,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T08:47:15.732814+00:00",
-      "last_seen": "2026-12-04T08:47:15.732814+00:00"
+      "last_seen": "2026-12-04T17:31:31.340343+00:00"
     },
     {
       "title": "Začíná podcast Dvacáté: od Viktorie k Vladimirovi, průvodce dějinami 20. století",
@@ -862,7 +1142,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T08:47:15.732814+00:00",
-      "last_seen": "2026-12-04T08:47:15.732814+00:00"
+      "last_seen": "2026-12-04T17:31:31.340343+00:00"
     },
     {
       "title": "Jako nejbolestivější rozchod i smrt. Co pro nás znamená ztráta blízkého přátelství?",
@@ -877,7 +1157,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T08:47:15.732814+00:00",
-      "last_seen": "2026-12-04T08:47:15.732814+00:00"
+      "last_seen": "2026-12-04T17:31:31.340343+00:00"
     }
   ]
 }
