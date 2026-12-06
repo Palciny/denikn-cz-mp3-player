@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:36:14.832864+00:00",
+  "generated_at": "2026-12-06T17:32:34.398997+00:00",
   "sources": [
     "https://denikn.cz/feed",
     "https://denikn.cz/cesko/feed/",
@@ -11,9 +11,9 @@
     "https://denikn.cz/sport/feed",
     "https://denikn.cz/audio/feed"
   ],
-  "count": 7,
-  "total_count": 4867,
-  "latest_day": "2026-12-05",
+  "count": 8,
+  "total_count": 4876,
+  "latest_day": "2026-12-06",
   "categories": [
     "(Ne)připravené Česko",
     "17. listopad",
@@ -389,6 +389,7 @@
     "Životní prostředí"
   ],
   "published_days": [
+    "2026-12-06",
     "2026-12-05",
     "2026-12-04",
     "2026-12-03",
@@ -709,113 +710,135 @@
   ],
   "articles": [
     {
-      "title": "Člověk zamrzne. A nemůže říct ne, i kdyby chtěl, říká psycholožka o sexuálním obtěžování",
-      "url": "https://denikn.cz/2278843/clovek-zamrzne-a-nemuze-rict-ne-i-kdyz-by-chtel-rika-psycholozka-o-sexualnim-obtezovani/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2278843-1-2.mp3",
-      "published": "2026-12-05T15:22:51+00:00",
-      "published_day": "2026-12-05",
+      "title": "Zůna je špičkový odborník. S jeho výměnou bych nesouhlasil v žádném případě, tvrdí Okamura",
+      "url": "https://denikn.cz/2281096/zuna-je-spickovy-odbornik-s-jeho-vymenou-bych-nesouhlasil-v-zadnem-pripade-tvrdi-okamura/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2281096-2.mp3",
+      "published": "2026-12-06T14:18:30+00:00",
+      "published_day": "2026-12-06",
       "categories": [
         "Česko",
-        "Rozhovory",
-        "Sexuální násilí a obtěžování"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-05T17:36:07.686238+00:00",
-      "last_seen": "2026-12-05T17:36:07.686238+00:00"
-    },
-    {
-      "title": "Věda je i letos fotogenická! Každoroční fotografická soutěž zná vítězky a vítěze",
-      "url": "https://denikn.cz/2280581/veda-je-i-letos-fotogenicka-kazdorocni-fotograficka-soutez-zna-vitezky-a-viteze/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2280581-1.mp3",
-      "published": "2026-12-05T14:53:28+00:00",
-      "published_day": "2026-12-05",
-      "categories": [
-        "Věda"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-05T17:36:07.686238+00:00",
-      "last_seen": "2026-12-05T17:36:07.686238+00:00"
-    },
-    {
-      "title": "Superstar hledejte na internetu. Rappeři Calin a Viktor Sheen přijeli autobusem do plné O2 areny",
-      "url": "https://denikn.cz/2280552/superstar-hledejte-na-internetu-rapperi-calin-a-viktor-sheen-prijeli-autobusem-do-plne-o2-areny/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2280552-2.mp3",
-      "published": "2026-12-05T14:43:41+00:00",
-      "published_day": "2026-12-05",
-      "categories": [
-        "Kultura",
-        "Hudba",
-        "Reportáž"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-05T17:36:07.686238+00:00",
-      "last_seen": "2026-12-05T17:36:07.686238+00:00"
-    },
-    {
-      "title": "Útěk do Česka pro mě byl druhá šance na život, líčí afghánský spolupracovník NATO",
-      "url": "https://denikn.cz/2265730/utek-do-ceska-pro-me-byl-druha-sance-na-zivot-lici-afghansky-spolupracovnik-nato/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2265730-1.mp3",
-      "published": "2026-12-05T08:04:34+00:00",
-      "published_day": "2026-12-05",
-      "categories": [
-        "Svět",
         "Armáda ČR",
-        "Jižní Asie",
-        "Publicistika",
-        "Tálibán"
+        "Ruská válka na Ukrajině",
+        "SPD",
+        "Vláda Andreje Babiše"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-05T17:36:07.686238+00:00",
-      "last_seen": "2026-12-05T17:36:07.686238+00:00"
+      "first_seen": "2026-12-06T17:32:27.324152+00:00",
+      "last_seen": "2026-12-06T17:32:27.324152+00:00"
     },
     {
-      "title": "Češi pořád řeší, jestli jsou Východ, nebo Západ. Pro Němce je to dávno vyřešené, říká politolog",
-      "url": "https://denikn.cz/2279180/cesi-porad-resi-jestli-jsou-vychod-nebo-zapad-pro-nemce-je-to-davno-vyresene-rika-politolog/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2279180-1-3.mp3",
-      "published": "2026-12-05T08:00:00+00:00",
-      "published_day": "2026-12-05",
+      "title": "Lidovci rostou, získávají zejména u mladých voličů",
+      "url": "https://denikn.cz/2280985/lidovci-rostou-ziskavaji-zejmena-u-mladych-volicu/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2280985-3.mp3",
+      "published": "2026-12-06T11:16:05+00:00",
+      "published_day": "2026-12-06",
       "categories": [
-        "Svět",
-        "Evropská unie",
-        "Německo",
-        "Rozhovory",
-        "Ruská válka na Ukrajině"
+        "Česko",
+        "Analýza",
+        "Jan Grolich",
+        "Průzkum veřejného mínění"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-05T17:36:07.686238+00:00",
-      "last_seen": "2026-12-05T17:36:07.686238+00:00"
+      "first_seen": "2026-12-06T17:32:27.324152+00:00",
+      "last_seen": "2026-12-06T17:32:27.324152+00:00"
     },
     {
-      "title": "Scrollující generace objevuje nit, pletací jehlice a háčky: proč jsou babičkovské záliby znovu v módě?",
-      "url": "https://denikn.cz/2271677/scrollujici-generace-objevuje-nit-pletaci-jehlice-a-hacky-proc-jsou-babickovske-zaliby-znovu-v-mode/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2271677-1.mp3",
-      "published": "2026-12-05T06:00:00+00:00",
-      "published_day": "2026-12-05",
+      "title": "Co dnes na internetu utajíte, může být za pár let zveřejněno a zneužito. Jaké je poučení z průlomu AI do šifrování",
+      "url": "https://denikn.cz/2280870/co-dnes-na-internetu-utajite-muze-byt-za-par-let-zverejneno-a-zneuzito-jake-je-pouceni-z-prulomu-ai-do-sifrovani/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2280870-3.mp3",
+      "published": "2026-12-06T10:42:31+00:00",
+      "published_day": "2026-12-06",
+      "categories": [
+        "Věda",
+        "Hackeři a kyberbezpečnost",
+        "Matematika",
+        "Umělá inteligence"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-06T17:32:27.324152+00:00",
+      "last_seen": "2026-12-06T17:32:27.324152+00:00"
+    },
+    {
+      "title": "Šťastné a přepálené! Obrazem z pražských vánočních trhů",
+      "url": "https://denikn.cz/2279174/stastne-a-prepalene-obrazem-z-prazskych-vanocnich-trhu/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2279174-1.mp3",
+      "published": "2026-12-06T10:18:06+00:00",
+      "published_day": "2026-12-06",
+      "categories": [
+        "Česko",
+        "Obrazem",
+        "Praha",
+        "Vánoce"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-06T17:32:27.324152+00:00",
+      "last_seen": "2026-12-06T17:32:27.324152+00:00"
+    },
+    {
+      "title": "Svět poprvé více chladí než topí",
+      "url": "https://denikn.cz/2280090/svet-poprve-vice-chladi-nez-topi/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2280090-1.mp3",
+      "published": "2026-12-06T09:25:56+00:00",
+      "published_day": "2026-12-06",
+      "categories": [
+        "Ekonomika",
+        "Věda",
+        "Energetika",
+        "Technologie"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-06T17:32:27.324152+00:00",
+      "last_seen": "2026-12-06T17:32:27.324152+00:00"
+    },
+    {
+      "title": "Stoikové měli úplně jinou představu o mužnosti než svalnatého Marca Aurelia, říká italský filozof",
+      "url": "https://denikn.cz/2277312/stoikove-meli-uplne-jinou-predstavu-o-muznosti-nez-svalnateho-marca-aurelia-rika-italsky-filozof/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2277312-1.mp3",
+      "published": "2026-12-06T09:10:42+00:00",
+      "published_day": "2026-12-06",
       "categories": [
         "Lifestyle",
+        "Rozhovory",
         "Duševní zdraví",
-        "Publicistika"
+        "Publicistika",
+        "Rodina a vztahy"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-05T17:36:07.686238+00:00",
-      "last_seen": "2026-12-05T17:36:07.686238+00:00"
+      "first_seen": "2026-12-06T17:32:27.324152+00:00",
+      "last_seen": "2026-12-06T17:32:27.324152+00:00"
     },
     {
-      "title": "Žádné „nesahat“, objevování je povinné. Několik tipů na aktivity s dětmi v předvánočním městě",
-      "url": "https://denikn.cz/2269004/zadne-nesahat-objevovani-je-povinne-nekolik-tipu-na-aktivity-s-detmi-v-predvanocnim-meste/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2269004-1.mp3",
-      "published": "2026-12-05T05:30:00+00:00",
-      "published_day": "2026-12-05",
+      "title": "Zrádci v O2 areně předvedli efektní cirkus. A pak naštěstí spustili fantastické finále",
+      "url": "https://denikn.cz/2279028/zradci-v-o2-arene-predvedli-efektni-cirkus-a-pak-nastesti-pustili-fantasticke-finale/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2279028-1.mp3",
+      "published": "2026-12-06T05:30:00+00:00",
+      "published_day": "2026-12-06",
       "categories": [
         "Kultura",
-        "Film",
-        "Newsletter live!",
-        "Rodina a vztahy",
-        "Výtvarné umění"
+        "Plevel",
+        "Reportáž",
+        "Televize"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-05T17:36:07.686238+00:00",
-      "last_seen": "2026-12-05T17:36:07.686238+00:00"
+      "first_seen": "2026-12-06T17:32:27.324152+00:00",
+      "last_seen": "2026-12-06T17:32:27.324152+00:00"
+    },
+    {
+      "title": "Jak se z Ejzenštejna stal Ejzenstín. Příběh megalomana ve Stalinových službách",
+      "url": "https://denikn.cz/2264566/jak-se-z-ejzenstejna-stal-ejzenstin-pribeh-megalomana-ve-stalinovych-sluzbach/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2264566-1.mp3",
+      "published": "2026-12-06T05:30:00+00:00",
+      "published_day": "2026-12-06",
+      "categories": [
+        "Historie",
+        "Kultura",
+        "Film",
+        "Literatura",
+        "Rusko"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-06T17:32:27.324152+00:00",
+      "last_seen": "2026-12-06T17:32:27.324152+00:00"
     }
   ]
 }
