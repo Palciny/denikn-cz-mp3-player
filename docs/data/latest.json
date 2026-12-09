@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T20:59:53.508625+00:00",
+  "generated_at": "2026-12-09T23:46:06.898859+00:00",
   "sources": [
     "https://denikn.cz/feed",
     "https://denikn.cz/cesko/feed/",
@@ -11,9 +11,9 @@
     "https://denikn.cz/sport/feed",
     "https://denikn.cz/audio/feed"
   ],
-  "count": 21,
-  "total_count": 4915,
-  "latest_day": "2026-12-08",
+  "count": 18,
+  "total_count": 4933,
+  "latest_day": "2026-12-09",
   "categories": [
     "(Ne)připravené Česko",
     "17. listopad",
@@ -264,6 +264,7 @@
     "Rasismus a xenofobie",
     "Recenze",
     "Regiony",
+    "Renáta Kellnerová",
     "Reportáž",
     "Robert Fico",
     "Rodina a vztahy",
@@ -390,6 +391,7 @@
     "Životní prostředí"
   ],
   "published_days": [
+    "2026-12-09",
     "2026-12-08",
     "2026-12-07",
     "2026-12-06",
@@ -713,343 +715,310 @@
   ],
   "articles": [
     {
-      "title": "Vývoj bojů (1748. den): Počet ruských útoků v listopadu klesl o 40 procent, není za tím jen počasí",
-      "url": "https://denikn.cz/2283214/vyvoj-boju-1748-den-pocet-ruskych-utoku-v-listopadu-klesl-o-40-procent-neni-za-tim-jen-pocasi/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2283214-1.mp3",
-      "published": "2026-12-08T18:18:08+00:00",
-      "published_day": "2026-12-08",
+      "title": "Vývoj bojů (1749. den): Gerasimov nad mapou informoval Putina o zjevných nesmyslech. Jeho verzi reality už nevěří ani fanatici",
+      "url": "https://denikn.cz/2284524/vyvoj-boju-1749-den-gerasimov-nad-mapou-informoval-putina-o-zjevnych-nesmyslech-jeho-verzi-reality-uz-neveri-ani-fanatici/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2284524-1.mp3",
+      "published": "2026-12-09T18:16:08+00:00",
+      "published_day": "2026-12-09",
       "categories": [
         "Komentáře",
         "Svět",
         "Ruská válka na Ukrajině",
+        "Rusko",
+        "Ukrajina",
+        "Vladimir Putin",
         "Vývoj bojů"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-08T20:59:45.704071+00:00",
-      "last_seen": "2026-12-08T20:59:45.704071+00:00"
+      "first_seen": "2026-12-09T23:45:58.265880+00:00",
+      "last_seen": "2026-12-09T23:45:58.265880+00:00"
     },
     {
-      "title": "Mám podporu premiéra, říká ministr Zůna. Rezignovat po Pavlově kritice odmítá",
-      "url": "https://denikn.cz/2283354/mam-podporu-premiera-rika-ministr-zuna-rezignovat-po-pavlove-kritice-odmita/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2283354-2.mp3",
-      "published": "2026-12-08T16:40:27+00:00",
-      "published_day": "2026-12-08",
-      "categories": [
-        "Česko",
-        "Ruská válka na Ukrajině",
-        "Rusko",
-        "Veřejné finance",
-        "Vláda Andreje Babiše"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-08T20:59:45.704071+00:00",
-      "last_seen": "2026-12-08T20:59:45.704071+00:00"
-    },
-    {
-      "title": "Protiprávní jednání Košíku muselo být mimořádně rozsáhlé, komentuje advokát vysokou pokutu",
-      "url": "https://denikn.cz/2265866/protipravni-jednani-kosiku-muselo-byt-mimoradne-rozsahle-komentuje-advokat-vysokou-pokutu/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2265866-1.mp3",
-      "published": "2026-12-08T15:36:01+00:00",
-      "published_day": "2026-12-08",
-      "categories": [
-        "Ekonomika",
-        "Byznys",
-        "Trh práce"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-08T20:59:45.704071+00:00",
-      "last_seen": "2026-12-08T20:59:45.704071+00:00"
-    },
-    {
-      "title": "Pointa N: Kdo se zastane svobody slova a kdo pomůže Babišovi?",
-      "url": "https://denikn.cz/2283226/pointa-n-kdo-se-zastane-svobody-slova-a-kdo-pomuze-babisovi/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2283226-1-1.mp3",
-      "published": "2026-12-08T15:19:36+00:00",
-      "published_day": "2026-12-08",
-      "categories": [
-        "Česko",
-        "Komentáře",
-        "Andrej Babiš",
-        "Pointa N",
-        "Vláda Andreje Babiše"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-08T20:59:45.704071+00:00",
-      "last_seen": "2026-12-08T20:59:45.704071+00:00"
-    },
-    {
-      "title": "ODS je v krizi. Strana podle průzkumu spadla pod deset procent",
-      "url": "https://denikn.cz/2283077/ods-je-v-krizi-strana-podle-pruzkumu-spadla-pod-deset-procent/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2283077-2.mp3",
-      "published": "2026-12-08T15:05:05+00:00",
-      "published_day": "2026-12-08",
-      "categories": [
-        "Česko",
-        "Analýza",
-        "Andrej Babiš",
-        "ODS",
-        "Průzkum veřejného mínění",
-        "STAN"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-08T20:59:45.704071+00:00",
-      "last_seen": "2026-12-08T20:59:45.704071+00:00"
-    },
-    {
-      "title": "K prvním příznakům cukrovky nepatří jen žízeň a časté močení, ale také mravenčení v nohách, upozorňuje lékař",
-      "url": "https://denikn.cz/2281519/k-prvnim-priznakum-cukrovky-nepatri-jen-zizen-a-caste-moceni-ale-take-mravenceni-v-nohach-upozornuje-lekar/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2281519-1.mp3",
-      "published": "2026-12-08T14:39:57+00:00",
-      "published_day": "2026-12-08",
-      "categories": [
-        "Lifestyle",
-        "Rozhovory",
-        "Zdraví"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-08T20:59:45.704071+00:00",
-      "last_seen": "2026-12-08T20:59:45.704071+00:00"
-    },
-    {
-      "title": "Ševčík se za slova o menopauze neomluví. „Strkala do mě,“ tvrdí o Šebelové",
-      "url": "https://denikn.cz/2282920/sevcik-se-za-slova-o-menopauze-neomluvi-strkala-do-me-tvrdi-o-sebelove/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2282920-1.mp3",
-      "published": "2026-12-08T13:49:24+00:00",
-      "published_day": "2026-12-08",
-      "categories": [
-        "Česko",
-        "Sněmovna",
-        "SPD",
-        "STAN"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-08T20:59:45.704071+00:00",
-      "last_seen": "2026-12-08T20:59:45.704071+00:00"
-    },
-    {
-      "title": "Babišova nejbližší kolegyně na odchodu: Tünde Bartha řekla, že končí",
-      "url": "https://denikn.cz/2282924/babisova-nejblizsi-kolegyne-na-odchodu-tunde-bartha-rekla-ze-konci/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2282924-5.mp3",
-      "published": "2026-12-08T13:22:43+00:00",
-      "published_day": "2026-12-08",
-      "categories": [
-        "Česko",
-        "Andrej Babiš",
-        "Investigativa",
-        "Vláda Andreje Babiše"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-08T20:59:45.704071+00:00",
-      "last_seen": "2026-12-08T20:59:45.704071+00:00"
-    },
-    {
-      "title": "Láska futurologická: Jak budou vypadat naše vztahy v roce 2050?",
-      "url": "https://denikn.cz/2282665/laska-futurologicka-jak-budou-vypadat-nase-vztahy-v-roce-2050/",
-      "mp3_url": "https://static.novydenik.com/2026/12/dusa-8-12-full.mp3",
-      "published": "2026-12-08T12:28:42+00:00",
-      "published_day": "2026-12-08",
+      "title": "Vrtěti psem: Babiš potřebuje dodat voličům levnější život, hodnotové boje si odehrávají jiní, říká Kormaňák",
+      "url": "https://denikn.cz/2284225/vrteti-psem-babis-potrebuje-dodat-volicum-levnejsi-zivot-hodnotove-boje-si-odehravaji-jini-rika-kormanak/",
+      "mp3_url": "https://static.novydenik.com/2026/12/VRTETIPSEMFULL261209.mp3",
+      "published": "2026-12-09T17:09:17+00:00",
+      "published_day": "2026-12-09",
       "categories": [
         "Audio",
-        "Lifestyle",
-        "Podcast Potetovaná duše",
-        "Podcasty N",
-        "Duševní zdraví",
-        "Potetovaná duše",
-        "Rodina a vztahy"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-08T20:59:45.704071+00:00",
-      "last_seen": "2026-12-08T20:59:45.704071+00:00"
-    },
-    {
-      "title": "Hackeři pronikli na Portál občana přes chybu známou od roku 2023. Stát ji neopravil",
-      "url": "https://denikn.cz/2282660/hackeri-pronikli-na-portal-obcana-pres-chybu-znamou-od-roku-2023-stat-ji-neopravil/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2282660-1.mp3",
-      "published": "2026-12-08T11:51:14+00:00",
-      "published_day": "2026-12-08",
-      "categories": [
         "Česko",
-        "Hackeři a kyberbezpečnost"
+        "Podcast Vrtěti psem",
+        "Podcasty N",
+        "Andrej Babiš",
+        "Jan Grolich",
+        "ODS",
+        "SPD",
+        "STAN",
+        "Veřejnoprávní média",
+        "Vláda Andreje Babiše",
+        "Vrtěti psem"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-08T20:59:45.704071+00:00",
-      "last_seen": "2026-12-08T20:59:45.704071+00:00"
+      "first_seen": "2026-12-09T23:45:58.265880+00:00",
+      "last_seen": "2026-12-09T23:45:58.265880+00:00"
     },
     {
-      "title": "Bílá místa Charty 77. O čem se v jejích prohlášeních nemluvilo",
-      "url": "https://denikn.cz/2273460/bila-mista-charty-77-o-cem-se-v-jejich-prohlasenich-nemluvilo/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2273460-1.mp3",
-      "published": "2026-12-08T11:31:56+00:00",
-      "published_day": "2026-12-08",
+      "title": "Pointa N: Andrej Babiš vyřešil extremismus v Česku. Stačilo si vzít SPD do vlády",
+      "url": "https://denikn.cz/2284355/pointa-n-andrej-babis-vyresil-extremismus-v-cesku-stacilo-si-vzit-spd-do-vlady/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2284355-1.mp3",
+      "published": "2026-12-09T17:04:39+00:00",
+      "published_day": "2026-12-09",
       "categories": [
-        "Historie",
-        "Charta 77"
+        "Komentáře",
+        "Názor",
+        "Pointa N"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-08T20:59:45.704071+00:00",
-      "last_seen": "2026-12-08T20:59:45.704071+00:00"
+      "first_seen": "2026-12-09T23:45:58.265880+00:00",
+      "last_seen": "2026-12-09T23:45:58.265880+00:00"
     },
     {
-      "title": "Nový šéf inspekce životního prostředí si přivedl poradce. Za co dostali statisíce, úřad nedokáže doložit",
-      "url": "https://denikn.cz/2279769/novy-sef-inspekce-zivotniho-prostredi-si-privedl-poradce-za-co-dostali-statisice-urad-nedokaze-dolozit/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2279769-1-1.mp3",
-      "published": "2026-12-08T11:31:53+00:00",
-      "published_day": "2026-12-08",
-      "categories": [
-        "Česko"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-08T20:59:45.704071+00:00",
-      "last_seen": "2026-12-08T20:59:45.704071+00:00"
-    },
-    {
-      "title": "Bílý dům hrozí koncem pomoci Ukrajině a stažením vojáků z Evropy. Trumpův svět (690. den)",
-      "url": "https://denikn.cz/2282563/bily-dum-hrozi-koncem-pomoci-ukrajine-a-stazenim-vojaku-z-evropy-trumpuv-svet-690-den/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2282563-2.mp3",
-      "published": "2026-12-08T10:58:20+00:00",
-      "published_day": "2026-12-08",
+      "title": "Nvidia uzavřela „tajnou smlouvu“ s čínskou vládou, potvrdil právník. Huanga čeká další slyšení",
+      "url": "https://denikn.cz/2283867/nvidia-uzavrela-tajnou-smlouvu-s-cinskou-vladou-potvrdil-pravnik-huanga-ceka-dalsi-slyseni/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2283867-3.mp3",
+      "published": "2026-12-09T16:00:22+00:00",
+      "published_day": "2026-12-09",
       "categories": [
         "Svět",
-        "Donald Trump",
-        "Evropská unie",
-        "Newsletter Trumpův svět",
-        "Ruská válka na Ukrajině",
+        "Čína",
+        "Nvidia",
+        "Technologie",
         "USA"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-08T20:59:45.704071+00:00",
-      "last_seen": "2026-12-08T20:59:45.704071+00:00"
+      "first_seen": "2026-12-09T23:45:58.265880+00:00",
+      "last_seen": "2026-12-09T23:45:58.265880+00:00"
     },
     {
-      "title": "„Stehlík si vybral cestu.“ Vládní politici hájí Klempíře",
-      "url": "https://denikn.cz/2282586/stehlik-si-vybral-cestu-vladni-politici-haji-klempire/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2282586-2.mp3",
-      "published": "2026-12-08T10:47:39+00:00",
-      "published_day": "2026-12-08",
+      "title": "Týden protestů a blokád v Libanonu. Proč Bejrút čpí jako hořící pneumatiky?",
+      "url": "https://denikn.cz/2284386/hrozi-nova-valka-v-libanonu-proc-bejrut-cpi-jako-horici-pneumatiky/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2284386-2.mp3",
+      "published": "2026-12-09T15:13:44+00:00",
+      "published_day": "2026-12-09",
       "categories": [
-        "Česko",
-        "Kulturní politika",
-        "Motoristé sobě",
-        "Oto Klempíř",
-        "Vláda Andreje Babiše"
+        "Svět",
+        "Arabský svět",
+        "Blízký východ"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-08T20:59:45.704071+00:00",
-      "last_seen": "2026-12-08T20:59:45.704071+00:00"
+      "first_seen": "2026-12-09T23:45:58.265880+00:00",
+      "last_seen": "2026-12-09T23:45:58.265880+00:00"
     },
     {
-      "title": "Babiš chce do Česka přivést zdravotní sestry z Vietnamu. Otázkou je uznávání jejich vzdělání",
-      "url": "https://denikn.cz/2282493/babis-chce-do-ceska-privest-zdravotni-sestry-z-vietnamu-otazkou-je-uznavani-jejich-vzdelani/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2282493-2.mp3",
-      "published": "2026-12-08T10:39:08+00:00",
-      "published_day": "2026-12-08",
+      "title": "„Dělo se to, když s ním otec nebyl.“ Matka u soudu popsala, jak měl lékař zneužívat jejího syna",
+      "url": "https://denikn.cz/2284292/delo-se-to-kdyz-s-nim-otec-nebyl-matka-u-soudu-popsala-jak-mel-lekar-zneuzivat-jejiho-syna/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2284292-2.mp3",
+      "published": "2026-12-09T15:04:29+00:00",
+      "published_day": "2026-12-09",
       "categories": [
         "Česko",
-        "Andrej Babiš",
-        "Školství",
-        "Vláda Andreje Babiše",
+        "Justice",
+        "Sexuální násilí a obtěžování",
         "Zdravotnictví"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-08T20:59:45.704071+00:00",
-      "last_seen": "2026-12-08T20:59:45.704071+00:00"
+      "first_seen": "2026-12-09T23:45:58.265880+00:00",
+      "last_seen": "2026-12-09T23:45:58.265880+00:00"
     },
     {
-      "title": "Digitální platformy mohou v tichosti získat zásadní výhody. Poslanci ANO na poslední chvíli mění pravidla",
-      "url": "https://denikn.cz/2281262/digitalni-platformy-mohou-v-tichosti-ziskat-zasadni-vyhody-poslanci-ano-na-posledni-chvili-meni-pravidla/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2281262-1.mp3",
-      "published": "2026-12-08T10:13:22+00:00",
-      "published_day": "2026-12-08",
+      "title": "Slovensko se snaží přimět EU, aby ruským hokejistům umožnila hrát na MS v Německu",
+      "url": "https://denikn.cz/2284287/slovensko-se-snazi-primet-eu-aby-ruskym-hokejistum-umoznila-hrat-na-ms-v-nemecku/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2284287-1.mp3",
+      "published": "2026-12-09T14:32:25+00:00",
+      "published_day": "2026-12-09",
       "categories": [
-        "Ekonomika",
-        "Byznys",
-        "Trh práce",
-        "Vláda Andreje Babiše"
+        "Sport",
+        "Svět",
+        "Evropská unie",
+        "Hokej",
+        "Hokejové mistrovství světa",
+        "Ruská válka na Ukrajině",
+        "Rusko",
+        "Sankce proti Rusku"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-08T20:59:45.704071+00:00",
-      "last_seen": "2026-12-08T20:59:45.704071+00:00"
+      "first_seen": "2026-12-09T23:45:58.265880+00:00",
+      "last_seen": "2026-12-09T23:45:58.265880+00:00"
     },
     {
-      "title": "Na Slovensku uhořelo za dva roky 14 dětí. Nemuselo to tak být",
-      "url": "https://denikn.cz/2282673/na-slovensku-uhorelo-za-dva-roky-14-deti-nemuselo-to-tak-byt/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2282673-1.mp3",
-      "published": "2026-12-08T09:47:52+00:00",
-      "published_day": "2026-12-08",
-      "categories": [
-        "Komentáře",
-        "Chudoba",
-        "Názor",
-        "Slovensko"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-08T20:59:45.704071+00:00",
-      "last_seen": "2026-12-08T20:59:45.704071+00:00"
-    },
-    {
-      "title": "Pane Babiši, ve vězení mi chlapi říkali, že by vám to tam prospělo, protože byste se musel zastavit, říká kněz Heryán",
-      "url": "https://denikn.cz/2276263/pane-babisi-ve-vezeni-mi-chlapi-rikali-ze-by-vam-to-tam-prospelo-protoze-byste-se-musel-zastavit-rika-knez-heryan/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2276263-1.mp3",
-      "published": "2026-12-08T08:15:15+00:00",
-      "published_day": "2026-12-08",
+      "title": "Kellnerová s Otrubou rozšířili hotelové impérium v Krkonoších",
+      "url": "https://denikn.cz/2281649/kellnerova-s-otrubou-rozsirili-hotelove-imperium-v-krkonosich/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2281649-1.mp3",
+      "published": "2026-12-09T13:55:02+00:00",
+      "published_day": "2026-12-09",
       "categories": [
         "Česko",
-        "Rozhovory",
-        "Andrej Babiš",
-        "Náboženství",
-        "Publicistika",
-        "Rodina a vztahy"
+        "Ekonomika",
+        "Byznys",
+        "PPF",
+        "Renáta Kellnerová"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-08T20:59:45.704071+00:00",
-      "last_seen": "2026-12-08T20:59:45.704071+00:00"
+      "first_seen": "2026-12-09T23:45:58.265880+00:00",
+      "last_seen": "2026-12-09T23:45:58.265880+00:00"
     },
     {
-      "title": "„Jedno pivo a domů.“ Na německé srdce automobilového průmyslu doléhají úspory ze strachu",
-      "url": "https://denikn.cz/2277663/jedno-pivo-a-domu-na-nemecke-srdce-automobiloveho-prumyslu-dolehaji-uspory-ze-strachu/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2277663-1-2.mp3",
-      "published": "2026-12-08T06:59:51+00:00",
-      "published_day": "2026-12-08",
+      "title": "V Íránu jsou všichni milionáři. Jestli režim nezmírní hospodářské problémy, může čelit protestům",
+      "url": "https://denikn.cz/2284078/v-iranu-jsou-vsichni-milionari-jestli-rezim-nezmirni-hospodarske-problemy-muze-celit-protestum/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2284078-1.mp3",
+      "published": "2026-12-09T12:06:23+00:00",
+      "published_day": "2026-12-09",
       "categories": [
         "Ekonomika",
-        "Automobily",
-        "Německo",
-        "Průmysl"
+        "Svět",
+        "Americko-íránský konflikt",
+        "Blízký východ",
+        "Írán"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-08T20:59:45.704071+00:00",
-      "last_seen": "2026-12-08T20:59:45.704071+00:00"
+      "first_seen": "2026-12-09T23:45:58.265880+00:00",
+      "last_seen": "2026-12-09T23:45:58.265880+00:00"
     },
     {
-      "title": "Je český film Boží? Pro část tuzemské produkce je největším úspěchem samo uvedení do kin",
-      "url": "https://denikn.cz/2281402/je-cesky-film-bozi-pro-cast-tuzemske-produkce-je-nejvetsim-uspechem-samo-uvedeni-filmu-do-kin/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2281402-1.mp3",
-      "published": "2026-12-08T05:30:00+00:00",
-      "published_day": "2026-12-08",
+      "title": "ANO na poslední chvíli mění pravidla pro pracovní agentury. Může tím ale posílit šedou ekonomiku",
+      "url": "https://denikn.cz/2283919/ano-na-posledni-chvili-meni-pravidla-pro-pracovni-agentury-muze-tim-ale-posilit-sedou-ekonomiku/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2283919-1.mp3",
+      "published": "2026-12-09T11:23:33+00:00",
+      "published_day": "2026-12-09",
       "categories": [
-        "Kultura",
-        "Film"
+        "Ekonomika",
+        "Trh práce"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-08T20:59:45.704071+00:00",
-      "last_seen": "2026-12-08T20:59:45.704071+00:00"
+      "first_seen": "2026-12-09T23:45:58.265880+00:00",
+      "last_seen": "2026-12-09T23:45:58.265880+00:00"
     },
     {
-      "title": "Odkladiště přistěhovalců. Pět zemí EU i Trump posílají migranty do rovníkové Afriky",
-      "url": "https://denikn.cz/2281444/odkladiste-pristehovalcu-pet-zemi-eu-i-trump-posilaji-migranty-do-rovnikove-afriky/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2281444-1.mp3",
-      "published": "2026-12-08T05:00:00+00:00",
-      "published_day": "2026-12-08",
+      "title": "Bradáčová žaluje ministerstvo vedené Motoristy. Kauza heřmanické haldy se může znovu otevřít",
+      "url": "https://denikn.cz/2283933/bradacova-zaluje-ministerstvo-vedene-motoristy-kauza-hermanicke-haldy-se-muze-znovu-otevrit/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2283933-1-1.mp3",
+      "published": "2026-12-09T10:12:21+00:00",
+      "published_day": "2026-12-09",
+      "categories": [
+        "Česko",
+        "Justice",
+        "Moravskoslezský kraj",
+        "Motoristé sobě",
+        "Vláda Andreje Babiše",
+        "Životní prostředí"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-09T23:45:58.265880+00:00",
+      "last_seen": "2026-12-09T23:45:58.265880+00:00"
+    },
+    {
+      "title": "Hvězda levicových demokratů nebude kandidovat na prezidentku. Kdo ji může nahradit? Trumpův svět (691. den)",
+      "url": "https://denikn.cz/2283927/hvezda-levicovych-demokratu-nebude-kandidovat-na-prezidentku-kdo-ji-muze-nahradit-trumpuv-svet-691-den/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2283927-1-1.mp3",
+      "published": "2026-12-09T10:11:17+00:00",
+      "published_day": "2026-12-09",
       "categories": [
         "Svět",
-        "Afrika",
-        "Evropská unie",
-        "Migrace a uprchlíci",
+        "Americké volby",
+        "Donald Trump",
+        "Newsletter Trumpův svět",
         "USA"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-08T20:59:45.704071+00:00",
-      "last_seen": "2026-12-08T20:59:45.704071+00:00"
+      "first_seen": "2026-12-09T23:45:58.265880+00:00",
+      "last_seen": "2026-12-09T23:45:58.265880+00:00"
+    },
+    {
+      "title": "„Až mi to Michal Kubal řekne do očí, můžu mu to věřit.“ Kroužková otevřeně o svém odchodu z ČT",
+      "url": "https://denikn.cz/2283703/az-mi-to-michal-kubal-rekne-do-oci-muzu-mu-to-verit-krouzkova-otevrene-o-svem-odchodu-z-ct/",
+      "mp3_url": "https://static.novydenik.com/2026/12/Krouzkova-final.mp3",
+      "published": "2026-12-09T09:33:47+00:00",
+      "published_day": "2026-12-09",
+      "categories": [
+        "Audio",
+        "Česko",
+        "Podcast Studio N",
+        "Podcasty N",
+        "Média",
+        "Studio N",
+        "Televize",
+        "Veřejnoprávní média"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-09T23:45:58.265880+00:00",
+      "last_seen": "2026-12-09T23:45:58.265880+00:00"
+    },
+    {
+      "title": "Husák a další buržoazní nacionalisté. Jak komunisté zneužili strach z národovectví v boji o moc",
+      "url": "https://denikn.cz/2276828/husak-a-dalsi-burzoazni-nacionaliste-jak-komuniste-zneuzili-strach-z-narodovectvi-v-boji-o-moc/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2276828-1.mp3",
+      "published": "2026-12-09T05:55:00+00:00",
+      "published_day": "2026-12-09",
+      "categories": [
+        "Historie",
+        "Sousedé a jejich Češi"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-09T23:45:58.265880+00:00",
+      "last_seen": "2026-12-09T23:45:58.265880+00:00"
+    },
+    {
+      "title": "„Nebylo to tak sluníčkové.“ Čeští rappeři mluví o proměnách nejpopulárnějšího hudebního žánru",
+      "url": "https://denikn.cz/2277181/nebylo-to-tak-slunickove-cesti-rapperi-mluvi-o-promenach-nejpopularnejsiho-hudebniho-zanru/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2277181-2.mp3",
+      "published": "2026-12-09T05:30:00+00:00",
+      "published_day": "2026-12-09",
+      "categories": [
+        "Kultura",
+        "Hudba"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-09T23:45:58.265880+00:00",
+      "last_seen": "2026-12-09T23:45:58.265880+00:00"
+    },
+    {
+      "title": "Pattinson loví pedofily. Dobrý úmysl se však ve filmu Primetime zvrhne v samolibou honbu za senzací",
+      "url": "https://denikn.cz/2281543/pattinson-lovi-pedofily-dobry-umysl-se-vsak-ve-filmu-primetime-zvrhne-v-samolibou-honbu-za-senzaci/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2281543-2.mp3",
+      "published": "2026-12-09T05:30:00+00:00",
+      "published_day": "2026-12-09",
+      "categories": [
+        "Kultura",
+        "Film",
+        "Sexuální násilí a obtěžování"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-09T23:45:58.265880+00:00",
+      "last_seen": "2026-12-09T23:45:58.265880+00:00"
+    },
+    {
+      "title": "Co by přinesla státní banka na hypotéky? Analyzujeme Babišův nápad",
+      "url": "https://denikn.cz/2282968/co-by-prinesla-statni-banka-na-hypoteky-analyzujeme-babisuv-napad/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2282968-1.mp3",
+      "published": "2026-12-09T05:06:18+00:00",
+      "published_day": "2026-12-09",
+      "categories": [
+        "Ekonomika",
+        "Andrej Babiš",
+        "Krize bydlení a nemovitosti",
+        "Osobní finance",
+        "Vláda Andreje Babiše"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-09T23:45:58.265880+00:00",
+      "last_seen": "2026-12-09T23:45:58.265880+00:00"
+    },
+    {
+      "title": "Ze svátků komerce má Praha drobné. Brno na vánočních trzích vydělává desítky milionů",
+      "url": "https://denikn.cz/2282275/ze-svatku-komerce-ma-praha-drobne-brno-na-vanocnich-trzich-vydelava-desitky-milionu/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2282275-3.mp3",
+      "published": "2026-12-09T05:00:00+00:00",
+      "published_day": "2026-12-09",
+      "categories": [
+        "Česko",
+        "Brno",
+        "Praha",
+        "Vánoce",
+        "Veřejné finance"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-09T23:45:58.265880+00:00",
+      "last_seen": "2026-12-09T23:45:58.265880+00:00"
     }
   ]
 }
