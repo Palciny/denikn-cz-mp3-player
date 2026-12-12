@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T02:09:13.939309+00:00",
+  "generated_at": "2026-12-12T01:59:10.699236+00:00",
   "sources": [
     "https://denikn.cz/feed",
     "https://denikn.cz/cesko/feed/",
@@ -11,9 +11,9 @@
     "https://denikn.cz/sport/feed",
     "https://denikn.cz/audio/feed"
   ],
-  "count": 4957,
-  "total_count": 4957,
-  "latest_day": "2026-12-10",
+  "count": 4983,
+  "total_count": 4983,
+  "latest_day": "2026-12-11",
   "categories": [
     "(Ne)připravené Česko",
     "17. listopad",
@@ -391,6 +391,7 @@
     "Životní prostředí"
   ],
   "published_days": [
+    "2026-12-11",
     "2026-12-10",
     "2026-12-09",
     "2026-12-08",
@@ -716,6 +717,432 @@
   ],
   "articles": [
     {
+      "title": "„Oto, zabal to!“ Stovky lidí protestovaly za nezávislou kulturu",
+      "url": "https://denikn.cz/2287638/oto-zabal-to-stovky-lidi-protestovaly-za-nezavislou-kulturu/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2287638-2.mp3",
+      "published": "2026-12-11T20:11:41+00:00",
+      "published_day": "2026-12-11",
+      "categories": [
+        "Česko",
+        "Kultura",
+        "Kulturní politika",
+        "Kulturní provoz",
+        "Obrazem",
+        "Oto Klempíř",
+        "Reportáž",
+        "Vláda Andreje Babiše"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-12T01:58:57.728559+00:00",
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
+    },
+    {
+      "title": "Odkud se bere vánoční jmelí? Z alejí a sadů na Moravě, po čtyřiceti korunách za kilo",
+      "url": "https://denikn.cz/2284732/odkud-se-bere-vanocni-jmeli-z-aleji-a-sadu-na-morave-po-ctyriceti-korunach-za-kilo/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2284732-1.mp3",
+      "published": "2026-12-11T18:57:40+00:00",
+      "published_day": "2026-12-11",
+      "categories": [
+        "Česko",
+        "Ekonomika",
+        "Byznys"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-12T01:58:57.728559+00:00",
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
+    },
+    {
+      "title": "Útočníci státní správu ochromili zřejmě pomocí předem známé chyby v systémech Microsoft",
+      "url": "https://denikn.cz/2287574/utocnici-statni-spravu-ochromili-zrejme-pomoci-predem-zname-chyby-v-systemech-microsoft/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2287574-1.mp3",
+      "published": "2026-12-11T18:20:17+00:00",
+      "published_day": "2026-12-11",
+      "categories": [
+        "Česko",
+        "Hackeři a kyberbezpečnost"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-12T01:58:57.728559+00:00",
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
+    },
+    {
+      "title": "Vývoj bojů (1751. den): Letouny Su-34 bombardují oblasti za frontou podle jasného plánu, satelitní snímky odhalují přesný vzorec",
+      "url": "https://denikn.cz/2287265/vyvoj-boju-1751-den-letouny-su-34-bombarduji-oblasti-za-frontou-podle-jasneho-planu-satelitni-snimky-odhaluji-presny-vzorec/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2287265-1.mp3",
+      "published": "2026-12-11T17:27:40+00:00",
+      "published_day": "2026-12-11",
+      "categories": [
+        "Komentáře",
+        "Svět",
+        "Ruská válka na Ukrajině",
+        "Rusko",
+        "Ukrajina",
+        "Vladimir Putin",
+        "Vývoj bojů"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-12T01:58:57.728559+00:00",
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
+    },
+    {
+      "title": "Mapy: Které porodnice měly skončit a které jsou už teď na hraně",
+      "url": "https://denikn.cz/2287310/mapy-ktere-porodnice-mely-skoncit-a-ktere-jsou-uz-ted-na-hrane/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2287310-1.mp3",
+      "published": "2026-12-11T17:21:11+00:00",
+      "published_day": "2026-12-11",
+      "categories": [
+        "Česko",
+        "Regiony",
+        "Vláda Andreje Babiše",
+        "Zdraví",
+        "Zdravotnictví"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-12T01:58:57.728559+00:00",
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
+    },
+    {
+      "title": "První Merzovo setkání s izolovaným premiérem z AfD probíhalo hladce… než došlo na Ukrajinu",
+      "url": "https://denikn.cz/2287438/prvni-merzovo-setkani-s-izolovanym-premierem-z-afd-probihalo-hladce-nez-doslo-na-ukrajinu/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2287438-1-1.mp3",
+      "published": "2026-12-11T16:00:00+00:00",
+      "published_day": "2026-12-11",
+      "categories": [
+        "Svět",
+        "Německo"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-12T01:58:57.728559+00:00",
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
+    },
+    {
+      "title": "„Museli byste mít sakra velké důvody.“ Co verdikt soudu znamená pro obce, které nechtějí větrné elektrárny",
+      "url": "https://denikn.cz/2287205/museli-byste-mit-sakra-velke-duvody-co-verdikt-soudu-znamena-pro-obce-ktere-nechteji-vetrne-elektrarny/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2287205-1.mp3",
+      "published": "2026-12-11T15:51:19+00:00",
+      "published_day": "2026-12-11",
+      "categories": [
+        "Česko",
+        "Rozhovory",
+        "Energetika",
+        "Justice",
+        "Klimatická krize",
+        "Příroda"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-12T01:58:57.728559+00:00",
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
+    },
+    {
+      "title": "Rád bych byl optimista. Obranný průmysl ale německé automobilky nezachrání, říká německý expert",
+      "url": "https://denikn.cz/2285467/rad-bych-byl-optimista-obranny-prumysl-ale-nemecke-automobilky-nezachrani-rika-nemecky-expert/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2285467-1.mp3",
+      "published": "2026-12-11T15:45:59+00:00",
+      "published_day": "2026-12-11",
+      "categories": [
+        "Ekonomika",
+        "Automobily",
+        "Byznys",
+        "Německo",
+        "Průmysl"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-12T01:58:57.728559+00:00",
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
+    },
+    {
+      "title": "Pointa N: Proč je Babiš mrzutý a s kým se smiřují Motoristé",
+      "url": "https://denikn.cz/2287353/pointa-n-proc-je-babis-mrzuty-a-s-kym-se-smiruji-motoriste/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2287353-1.mp3",
+      "published": "2026-12-11T15:32:37+00:00",
+      "published_day": "2026-12-11",
+      "categories": [
+        "Česko",
+        "Komentáře",
+        "Názor",
+        "Pointa N",
+        "Střet zájmů Andreje Babiše",
+        "Veřejné finance",
+        "Vláda Andreje Babiše"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-12T01:58:57.728559+00:00",
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
+    },
+    {
+      "title": "Obrana se chlubí tím, že vojákům přidala. Zůna přitom zásluhu připsal minulé vládě",
+      "url": "https://denikn.cz/2286842/obrana-se-chlubi-tim-ze-vojakum-pridala-zuna-pritom-zasluhu-pripsal-minule-vlady/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2286842-2.mp3",
+      "published": "2026-12-11T13:53:20+00:00",
+      "published_day": "2026-12-11",
+      "categories": [
+        "Česko",
+        "Armáda ČR",
+        "Vláda Andreje Babiše"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-12T01:58:57.728559+00:00",
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
+    },
+    {
+      "title": "Moc bezmocných v promrzlém Kyjevě: Kdo komu má v této válce děkovat?",
+      "url": "https://denikn.cz/2286717/moc-bezmocnych-v-promrzlem-kyjeve-kdo-komu-ma-v-teto-valce-dekovat/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2286717-1.mp3",
+      "published": "2026-12-11T13:02:54+00:00",
+      "published_day": "2026-12-11",
+      "categories": [
+        "Komentáře",
+        "Kontext N",
+        "Esej",
+        "Ruská válka na Ukrajině",
+        "Senát",
+        "Ukrajina"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-12T01:58:57.728559+00:00",
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
+    },
+    {
+      "title": "Víkend bez politiky: Předvánoční čas v kině je nesmyslně magický",
+      "url": "https://denikn.cz/2279275/vikend-bez-politiky-predvanocni-cas-v-kine-je-nesmyslne-magicky/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2279275-1.mp3",
+      "published": "2026-12-11T13:00:00+00:00",
+      "published_day": "2026-12-11",
+      "categories": [
+        "Lifestyle",
+        "Dokument",
+        "Film",
+        "Víkend bez politiky"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-12T01:58:57.728559+00:00",
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
+    },
+    {
+      "title": "„Mají něco za lubem.“ Porodnice se i po Vojtěchově obratu bojí o svou budoucnost",
+      "url": "https://denikn.cz/2286892/maji-neco-za-lubem-porodnice-se-i-po-vojtechove-obratu-boji-o-svou-budoucnost/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2286892-3.mp3",
+      "published": "2026-12-11T12:26:58+00:00",
+      "published_day": "2026-12-11",
+      "categories": [
+        "Česko",
+        "Porodnost",
+        "Vláda Andreje Babiše",
+        "Zdravotnictví"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-12T01:58:57.728559+00:00",
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
+    },
+    {
+      "title": "Metnar ujišťoval, že policejní systémy hackeři nezasáhli. Interní pokyny říkají něco jiného",
+      "url": "https://denikn.cz/2287026/metnar-ujistoval-ze-policejni-systemy-hackeri-nezasahli-interni-pokyny-rikaji-neco-jineho/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2287026-3.mp3",
+      "published": "2026-12-11T12:22:44+00:00",
+      "published_day": "2026-12-11",
+      "categories": [
+        "Česko",
+        "Hackeři a kyberbezpečnost",
+        "Investigativa",
+        "Vláda Andreje Babiše"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-12T01:58:57.728559+00:00",
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
+    },
+    {
+      "title": "Část Epsteinových spisů stále chybí. Novináři popsali, co hledali a nenašli. Trumpův svět (693. den)",
+      "url": "https://denikn.cz/2286588/cast-epsteinovych-spisu-stale-chybi-novinari-popsali-co-hledali-a-nenasli-trumpuv-svet-693-den/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2286588-1-3.mp3",
+      "published": "2026-12-11T10:51:08+00:00",
+      "published_day": "2026-12-11",
+      "categories": [
+        "Svět",
+        "Donald Trump",
+        "Kauza Epstein",
+        "Newsletter Trumpův svět",
+        "USA"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-12T01:58:57.728559+00:00",
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
+    },
+    {
+      "title": "Háma se Sokolem jeli hranu, Slavík má být divoký. Musíme zjistit, proč to nezaklaplo, říká šéf vývoje Novy",
+      "url": "https://denikn.cz/2286583/hama-se-sokolem-jeli-hranu-slavik-ma-byt-divoky-musime-zjistit-proc-to-nezaklaplo-rika-sef-vyvoje-novy/",
+      "mp3_url": "https://static.novydenik.com/2026/12/Reitler-final.mp3",
+      "published": "2026-12-11T10:26:23+00:00",
+      "published_day": "2026-12-11",
+      "categories": [
+        "Audio",
+        "Česko",
+        "Kultura",
+        "Podcast Studio N",
+        "Podcasty N",
+        "Krimi",
+        "Média",
+        "Studio N",
+        "Televize"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-12T01:58:57.728559+00:00",
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
+    },
+    {
+      "title": "„Výjimečně razantní kyberútok.“ Portál občana ani web policie dál nefungují",
+      "url": "https://denikn.cz/2286898/vyjimecne-razantni-kyberutok-portal-obcana-ani-web-policie-dal-nefunguji/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2286898-2.mp3",
+      "published": "2026-12-11T10:19:29+00:00",
+      "published_day": "2026-12-11",
+      "categories": [
+        "Česko",
+        "Hackeři a kyberbezpečnost"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-12T01:58:57.728559+00:00",
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
+    },
+    {
+      "title": "Třetí konec premiéra Netanjahua. Eizenkotův boj o přežití začíná",
+      "url": "https://denikn.cz/2286821/treti-konec-premiera-netanjahua-eizenkotuv-boj-o-preziti-zacina/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2286821-2.mp3",
+      "published": "2026-12-11T09:54:25+00:00",
+      "published_day": "2026-12-11",
+      "categories": [
+        "Svět",
+        "Analýza",
+        "Arabský svět",
+        "Blízký východ",
+        "Izrael",
+        "Palestinská území"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-12T01:58:57.728559+00:00",
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
+    },
+    {
+      "title": "Piráti řeší, jak ukončit stagnaci. Nahradí Hřiba mladá poslankyně?",
+      "url": "https://denikn.cz/2286261/pirati-resi-jak-ukoncit-stagnaci-nahradi-hriba-mlada-poslankyne/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2286261-1.mp3",
+      "published": "2026-12-11T08:05:26+00:00",
+      "published_day": "2026-12-11",
+      "categories": [
+        "Česko",
+        "Piráti",
+        "Sněmovna"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-12T01:58:57.728559+00:00",
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
+    },
+    {
+      "title": "Nově zvolený ředitel NGP Seifert chce odemknout její potenciál, Klempíř slibuje, že mu „nedá nůž na krk“",
+      "url": "https://denikn.cz/2286066/nove-zvoleny-reditel-ngp-seifert-chce-odemknout-jeji-potencial-klempir-slibuje-ze-mu-neda-nuz-na-krk/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2286066-3.mp3",
+      "published": "2026-12-11T07:17:12+00:00",
+      "published_day": "2026-12-11",
+      "categories": [
+        "Česko",
+        "Kultura",
+        "Národní galerie",
+        "Oto Klempíř",
+        "Výtvarné umění"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-12T01:58:57.728559+00:00",
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
+    },
+    {
+      "title": "Všichni se musíme znovu zamyslet nad tím, co znamená žít v normální demokracii",
+      "url": "https://denikn.cz/2283085/vsichni-se-musime-znovu-zamyslet-nad-tim-co-znamena-zit-v-normalni-demokracii/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2283085-1.mp3",
+      "published": "2026-12-11T06:00:00+00:00",
+      "published_day": "2026-12-11",
+      "categories": [
+        "Kontext N",
+        "Esej"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-12T01:58:57.728559+00:00",
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
+    },
+    {
+      "title": "„Kultura dosud všechno přežila a přežije to i tentokrát. I přes vládní represe,“ říká kapela Bad Karma Boy",
+      "url": "https://denikn.cz/2277893/kultura-dosud-vsechno-prezila-a-prezije-to-i-tentokrat-i-pres-vladni-represe-rika-kapela-bad-karma-boy/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2277893-1.mp3",
+      "published": "2026-12-11T05:30:00+00:00",
+      "published_day": "2026-12-11",
+      "categories": [
+        "Kultura",
+        "Hudba",
+        "Slovensko"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-12T01:58:57.728559+00:00",
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
+    },
+    {
+      "title": "Jedinečné svědectví z ruské strany fronty. Možná až příliš krutý obrázek války",
+      "url": "https://denikn.cz/2199107/na-vychodni-fronte-smrt-a-klid-ruska-strana-zakopu-ocima-putinovych-vojaku/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2199107-2.mp3",
+      "published": "2026-12-11T05:05:00+00:00",
+      "published_day": "2026-12-11",
+      "categories": [
+        "Kontext N",
+        "Svět",
+        "Ruská válka na Ukrajině",
+        "Rusko"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-12T01:58:57.728559+00:00",
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
+    },
+    {
+      "title": "„Kvalita vody je katastrofální.“ Přesto si za ni od ledna tři sta tisíc lidí ještě připlatí",
+      "url": "https://denikn.cz/2286087/kvalita-vody-je-katastrofalni-presto-si-za-ni-od-ledna-tri-sta-tisic-lidi-jeste-priplati/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2286087-3.mp3",
+      "published": "2026-12-11T05:00:00+00:00",
+      "published_day": "2026-12-11",
+      "categories": [
+        "Česko",
+        "Středočeský kraj",
+        "Územní rozvoj"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-12T01:58:57.728559+00:00",
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
+    },
+    {
+      "title": "„Když vidíte, jak příroda trpí, nemůžete zůstat lhostejní,“ říkají babičky, které ve Štrasburku porazily Švýcarsko",
+      "url": "https://denikn.cz/2244178/kdyz-vidite-jak-priroda-trpi-nemuzete-zustat-lhostejni-rikaji-babicky-ktere-ve-strasburku-porazily-svycarsko/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2244178-1.mp3",
+      "published": "2026-12-11T05:00:00+00:00",
+      "published_day": "2026-12-11",
+      "categories": [
+        "Kontext N",
+        "Svět",
+        "Klimatická krize",
+        "Příroda"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-12T01:58:57.728559+00:00",
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
+    },
+    {
+      "title": "Plavala rekordy, navrhla bazén pro nejmodernější hotel v Praze, naučila ženy cvičit, aby se jim lépe rodilo…",
+      "url": "https://denikn.cz/2284977/plavala-rekordy-navrhla-bazen-pro-nejmodernejsi-hotel-v-praze-naucila-zeny-cvicit-aby-se-jim-lepe-rodilo/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2284977-1.mp3",
+      "published": "2026-12-11T03:50:00+00:00",
+      "published_day": "2026-12-11",
+      "categories": [
+        "Historie",
+        "Neprávem zapomenuté ženy"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-12T01:58:57.728559+00:00",
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
+    },
+    {
       "title": "Umělá inteligence a novodobí luddité: pokrok byl fajn, dokud připravoval o práci někoho jiného",
       "url": "https://denikn.cz/2285564/umela-inteligence-a-novodobi-luddite-pokrok-byl-fajn-dokud-pripravoval-o-praci-nekoho-jineho/",
       "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2285564-1.mp3",
@@ -728,7 +1155,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-11T02:09:04.451795+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Pointa N: Rok rušení mediálních poplatků a o novém financování stále nic nevíme",
@@ -748,7 +1175,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-11T02:09:04.451795+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Vývoj bojů (1750. den): Ukrajina děkuje Gerasimovovi za smyšlené mapy, pro Rusy ale mohou mít politický význam",
@@ -767,7 +1194,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-11T02:09:04.451795+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "„Forma a způsob mi přestávají vyhovovat.“ Babišův poslanec se opřel do Klempíře",
@@ -786,7 +1213,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-11T02:09:04.451795+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Ministr Červený definitivně potvrdil, že ustoupil Tykačovi. Rozdělování peněz obcím na Mostecku řeší policie",
@@ -804,7 +1231,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-11T02:09:04.451795+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Tohle je Evropa: V Sasku-Anhaltsku už úřaduje krajní pravice a Němci se hádají, kdo za to může",
@@ -821,7 +1248,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-11T02:09:04.451795+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Ústavní soud se zastal pozůstalých po střelbě na fakultě. Seriál Vina podle nich staví do popředí vraha místo obětí",
@@ -837,7 +1264,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-11T02:09:04.451795+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Překotné schvalování zákonů, horší podmínky neziskovek i napadání novinářů. Ombudsmanka napomíná vládu",
@@ -854,7 +1281,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-11T02:09:04.451795+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Slovensko přestalo blokovat zákaz ruských sportovců – a zastoupila ho další země",
@@ -874,7 +1301,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-11T02:09:04.451795+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Podnikatel bez vizí, který drží v rukou budoucnost světa. Jak se Huang a jeho Nvidia ocitli v centru geopolitického skandálu?",
@@ -892,7 +1319,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-11T02:09:04.451795+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Nemůžete si sednout ke stolu s banditou, pokud nemáte pistoli. Chodorkovskij radí, jak chápat Putina",
@@ -907,7 +1334,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-11T02:09:04.451795+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Kraj zrušil dotace pro divadla, proti regionu pod vedením ANO se vymezil Klempíř i ostravský primátor",
@@ -927,7 +1354,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-11T02:09:04.451795+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "„Část pachatelů je dosud na svobodě.“ Policie zatím nedopadla členy skupiny, která se přihlásila k požáru v Pardubicích",
@@ -942,7 +1369,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-11T02:09:04.451795+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Se šiframi je něco v nepořádku, víc vám ale neřekneme, oznámily AI firmy",
@@ -957,7 +1384,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-11T02:09:04.451795+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Jak dlouho ještě budeš, ó Klempíři",
@@ -972,7 +1399,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-11T02:09:04.451795+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Vojtěch chtěl zrušit třetinu porodnic. Přes noc podle hejtmanů z plánu vycouval",
@@ -987,7 +1414,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-11T02:09:04.451795+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "V minulosti se na nepřátelská území kreslily obludy, dnešní mapy zkreslují realitu zase jinak, říká kartograf",
@@ -1003,7 +1430,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-11T02:09:04.451795+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Po řediteli CIA byl v Moskvě i šéf FBI. Záhadná návštěva, píšou Američané. Trumpův svět (692. den)",
@@ -1021,7 +1448,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-11T02:09:04.451795+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Jak si Francouzi ve vůbec první přímé volbě vybrali malého Napoleona a ten se jim odvděčil autopučem",
@@ -1053,7 +1480,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-11T02:09:04.451795+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Naděje pro kino Scala. Brno vybralo firmu na opravu statiky, o další rekonstrukci bude jednat",
@@ -1073,7 +1500,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-11T02:09:04.451795+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Na to neuměl odpovědět ani Tarantino, říká autorka filmu Bílý ďábel o oscarovém kameramanovi",
@@ -1092,7 +1519,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-11T02:09:04.451795+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "„Neřeknu vám, komu patří.“ Záhadná česká firma má v Sýrii opravit elektrárnu za dvě miliardy. Pomohl jí i Havlíčkův úřad",
@@ -1109,7 +1536,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-11T02:09:04.451795+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Politici, kteří ve městech omezili auta, obhájili mandát. Museli ale překonat „kopec hysterie“, říká výzkumník",
@@ -1125,7 +1552,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-11T02:09:04.451795+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Vývoj bojů (1749. den): Gerasimov nad mapou informoval Putina o zjevných nesmyslech. Jeho verzi reality už nevěří ani fanatici",
@@ -1144,7 +1571,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-09T23:45:58.265880+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Vrtěti psem: Babiš potřebuje dodat voličům levnější život, hodnotové boje si odehrávají jiní, říká Kormaňák",
@@ -1168,7 +1595,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-09T23:45:58.265880+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Pointa N: Andrej Babiš vyřešil extremismus v Česku. Stačilo si vzít SPD do vlády",
@@ -1183,7 +1610,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-09T23:45:58.265880+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Nvidia uzavřela „tajnou smlouvu“ s čínskou vládou, potvrdil právník. Huanga čeká další slyšení",
@@ -1200,7 +1627,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-09T23:45:58.265880+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Týden protestů a blokád v Libanonu. Proč Bejrút čpí jako hořící pneumatiky?",
@@ -1215,7 +1642,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-09T23:45:58.265880+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "„Dělo se to, když s ním otec nebyl.“ Matka u soudu popsala, jak měl lékař zneužívat jejího syna",
@@ -1231,7 +1658,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-09T23:45:58.265880+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Slovensko se snaží přimět EU, aby ruským hokejistům umožnila hrát na MS v Německu",
@@ -1251,7 +1678,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-09T23:45:58.265880+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Kellnerová s Otrubou rozšířili hotelové impérium v Krkonoších",
@@ -1268,7 +1695,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-09T23:45:58.265880+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "V Íránu jsou všichni milionáři. Jestli režim nezmírní hospodářské problémy, může čelit protestům",
@@ -1285,7 +1712,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-09T23:45:58.265880+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "ANO na poslední chvíli mění pravidla pro pracovní agentury. Může tím ale posílit šedou ekonomiku",
@@ -1299,7 +1726,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-09T23:45:58.265880+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Bradáčová žaluje ministerstvo vedené Motoristy. Kauza heřmanické haldy se může znovu otevřít",
@@ -1317,7 +1744,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-09T23:45:58.265880+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Hvězda levicových demokratů nebude kandidovat na prezidentku. Kdo ji může nahradit? Trumpův svět (691. den)",
@@ -1334,7 +1761,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-09T23:45:58.265880+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "„Až mi to Michal Kubal řekne do očí, můžu mu to věřit.“ Kroužková otevřeně o svém odchodu z ČT",
@@ -1354,7 +1781,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-09T23:45:58.265880+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Husák a další buržoazní nacionalisté. Jak komunisté zneužili strach z národovectví v boji o moc",
@@ -1382,7 +1809,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-09T23:45:58.265880+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Pattinson loví pedofily. Dobrý úmysl se však ve filmu Primetime zvrhne v samolibou honbu za senzací",
@@ -1397,7 +1824,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-09T23:45:58.265880+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Co by přinesla státní banka na hypotéky? Analyzujeme Babišův nápad",
@@ -1414,7 +1841,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-09T23:45:58.265880+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Ze svátků komerce má Praha drobné. Brno na vánočních trzích vydělává desítky milionů",
@@ -1431,7 +1858,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-09T23:45:58.265880+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Vývoj bojů (1748. den): Počet ruských útoků v listopadu klesl o 40 procent, není za tím jen počasí",
@@ -1447,7 +1874,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-08T20:59:45.704071+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Mám podporu premiéra, říká ministr Zůna. Rezignovat po Pavlově kritice odmítá",
@@ -1464,7 +1891,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-08T20:59:45.704071+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Protiprávní jednání Košíku muselo být mimořádně rozsáhlé, komentuje advokát vysokou pokutu",
@@ -1479,7 +1906,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-08T20:59:45.704071+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Pointa N: Kdo se zastane svobody slova a kdo pomůže Babišovi?",
@@ -1496,7 +1923,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-08T20:59:45.704071+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "ODS je v krizi. Strana podle průzkumu spadla pod deset procent",
@@ -1514,7 +1941,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-08T20:59:45.704071+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "K prvním příznakům cukrovky nepatří jen žízeň a časté močení, ale také mravenčení v nohách, upozorňuje lékař",
@@ -1545,7 +1972,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-08T20:59:45.704071+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Babišova nejbližší kolegyně na odchodu: Tünde Bartha řekla, že končí",
@@ -1561,7 +1988,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-08T20:59:45.704071+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Láska futurologická: Jak budou vypadat naše vztahy v roce 2050?",
@@ -1580,7 +2007,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-08T20:59:45.704071+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Hackeři pronikli na Portál občana přes chybu známou od roku 2023. Stát ji neopravil",
@@ -1639,7 +2066,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-08T20:59:45.704071+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "„Stehlík si vybral cestu.“ Vládní politici hájí Klempíře",
@@ -1689,7 +2116,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-08T20:59:45.704071+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Na Slovensku uhořelo za dva roky 14 dětí. Nemuselo to tak být",
@@ -1705,7 +2132,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-08T20:59:45.704071+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Pane Babiši, ve vězení mi chlapi říkali, že by vám to tam prospělo, protože byste se musel zastavit, říká kněz Heryán",
@@ -1739,7 +2166,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-08T20:59:45.704071+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Je český film Boží? Pro část tuzemské produkce je největším úspěchem samo uvedení do kin",
@@ -1753,7 +2180,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-08T20:59:45.704071+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Odkladiště přistěhovalců. Pět zemí EU i Trump posílají migranty do rovníkové Afriky",
@@ -1770,7 +2197,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-08T20:59:45.704071+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Slunce jménem Uli. Už zítra může mít Německo prvního krajně pravicového premiéra",
@@ -1784,7 +2211,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-07T22:16:00.896985+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Vývoj bojů (1747. den): Velitel ukrajinské armády popsal nejtěžší úseky fronty. „Máme recept na zlepšení,“ tvrdí",
@@ -1802,7 +2229,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-07T22:16:00.896985+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Pointa N: Babiš Klempířovi ukázal, jak se dělá politika",
@@ -1823,7 +2250,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-07T22:16:00.896985+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Producent Šlajer ke Klempířovi: „Problém na straně pana ministra je, že to pravděpodobně vůbec nechápe“",
@@ -1842,7 +2269,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-07T22:16:00.896985+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "„Naštval jsem ministra svým výrokem.“ Historik Stehlík popisuje bleskové odvolání z čela Památníku Lidice",
@@ -1878,7 +2305,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-07T22:16:00.896985+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Koláček z kauzy Mostecké uhelné nepůjde do vězení. Soud mu zmírnil trest",
@@ -1907,7 +2334,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-07T22:16:00.896985+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Bombardéry, špionážní letouny a drony. Jak se proměnila role letectva od druhé světové války po současnost",
@@ -1924,7 +2351,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-07T22:16:00.896985+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Kondom si sundal, ale trestný čin to není. Soud Feriho znovu zprostil obžaloby ze znásilnění sedmnáctileté dívky",
@@ -1955,7 +2382,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-07T22:16:00.896985+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Spravedlivý trest, nebo krutá pomsta? Proč popravčí četa v USA zastřelila armádního psychiatra. Trumpův svět (689. den)",
@@ -1973,7 +2400,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-07T22:16:00.896985+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "S Babišovou misí ve Vietnamu pomáhá muž, který si chtěl dělit miliony s Vojtěchem Filipem",
@@ -2001,7 +2428,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-07T22:16:00.896985+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Okamura nepřiznal vilu, dostal pokutu. Žádá její snížení",
@@ -2033,7 +2460,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-07T22:16:00.896985+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Běhá nám tady spousta hodných holčiček a chlapečků. A není to jednoznačně dobře ani špatně, říká spisovatelka",
@@ -2049,7 +2476,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-07T22:16:00.896985+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "„Nejsem rebel.“ Plaga o změnách v přijímačkách i pomoci Ukrajině",
@@ -2116,7 +2543,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-06T17:32:27.324152+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Šťastné a přepálené! Obrazem z pražských vánočních trhů",
@@ -2148,7 +2575,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-06T17:32:27.324152+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Stoikové měli úplně jinou představu o mužnosti než svalnatého Marca Aurelia, říká italský filozof",
@@ -2181,7 +2608,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-06T17:32:27.324152+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Jak se z Ejzenštejna stal Ejzenstín. Příběh megalomana ve Stalinových službách",
@@ -2198,7 +2625,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-06T17:32:27.324152+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Barefoot není pro každého. Při výběru bot se dívejte na 3D flexibilitu, radí fyzioterapeutka",
@@ -2242,7 +2669,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-05T17:36:07.686238+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Superstar hledejte na internetu. Rappeři Calin a Viktor Sheen přijeli autobusem do plné O2 areny",
@@ -2257,7 +2684,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-05T17:36:07.686238+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Útěk do Česka pro mě byl druhá šance na život, líčí afghánský spolupracovník NATO",
@@ -2274,7 +2701,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-05T17:36:07.686238+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Češi pořád řeší, jestli jsou Východ, nebo Západ. Pro Němce je to dávno vyřešené, říká politolog",
@@ -2291,7 +2718,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-05T17:36:07.686238+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Scrollující generace objevuje nit, pletací jehlice a háčky: proč jsou babičkovské záliby znovu v módě?",
@@ -2323,7 +2750,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-05T17:36:07.686238+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Policie chtěla novináře překvapit, říká jejich právnička k zabavení telefonů. Oba se brání u soudu",
@@ -2388,7 +2815,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-05T17:36:07.686238+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Vývoj bojů (1744. den): Ukrajinci našli recept na to, jak postupovat v zóně smrti. Problém je, že ne každá jednotka to zvládne",
@@ -2404,7 +2831,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T17:31:31.340343+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "V Sarově to muselo být velké, jinak by nic nezveřejnili. Nás chrání vzdálenost, soudí jaderná expertka",
@@ -2419,7 +2846,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T17:31:31.340343+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Deváťákům pomohou k přijímačkám nová videa. Plaga slibuje rychlé a úderné lekce",
@@ -2452,7 +2879,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T17:31:31.340343+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Zůna je teď hromosvod, ale problém naší obrany je hlubší. A vznikl dlouho před ním",
@@ -2489,7 +2916,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T17:31:31.340343+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Sto dolarů investovaných do Buffettovy firmy přineslo za šedesát let přes šest milionů dolarů",
@@ -2502,7 +2929,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T17:31:31.340343+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Horáková: Trvalo mi hodiny, než mi došlo, proč se cítím špinavá. Než mi Ringo Čech nabídl orální sex, bavili jsme se o jeho vnukovi",
@@ -2521,7 +2948,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T17:31:31.340343+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Šéf KRNAP nastoupil a už smí v parku střílet trofejní zvěř. „Mám to k jubileu,“ vysvětlil",
@@ -2551,7 +2978,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T17:31:31.340343+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "K ruským tvrzením musíme být obezřetní, jadernou havárii už bychom ale zachytili, říká šéf bezpečnostního úřadu",
@@ -2568,7 +2995,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T17:31:31.340343+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Co víme o havárii v Sarově, „ruském Los Alamos“, a proč o ní vůbec něco víme",
@@ -2583,7 +3010,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T17:31:31.340343+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Babiš obvinil Deník N, že lže o výběru šéfa ÚOHS. A hned jeho informace potvrdil",
@@ -2599,7 +3026,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T17:31:31.340343+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "„Musí trávit více času řízením rezortu.“ Babiš po jednání s prezidentem zkritizoval Zůnu",
@@ -2634,7 +3061,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T17:31:31.340343+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "„Čistá podlost.“ Ruský seriál oslavuje masového vraha a ukazuje, že u Putina nastala stalinova éra",
@@ -2651,7 +3078,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T17:31:31.340343+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Vánoce na streamech: Nový Harry Potter, návrat Tarantina, spin-off Krále Tulsy i britský král",
@@ -2668,7 +3095,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T17:31:31.340343+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Babiš i Motoristé se k výhře prolhali. Máme alternativu, říká předseda TOP 09",
@@ -2719,7 +3146,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T08:47:15.732814+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "„Monet, to je jen oko. Ale – dobrý bože – jaké oko!“ Před sto lety zemřel vládce barev a světla",
@@ -2733,7 +3160,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T08:47:15.732814+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Rodinu, nebo Oscara? Dva nové české filmy drásavě vyprávějí o osudových životních volbách",
@@ -2749,7 +3176,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T08:47:15.732814+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Od ohluchnutí na jedno ucho přes továrnu na klobouky ke skládání moderní hudby, která dobyla Ameriku",
@@ -2781,7 +3208,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T08:47:15.732814+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Na ztracené přátelství nemusíme zapomenout. Pět rad, jak se vyrovnat s jeho koncem",
@@ -2856,7 +3283,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T08:47:15.732814+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Pavel ve frontálním útoku na Zůnu: Ponižující video, ztratil důvěru, oslabuje obranyschopnost",
@@ -2905,7 +3332,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T08:47:15.732814+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Studenti koleje Jednota protestují proti zdlouhavé rekonstrukci. Slevu nakonec dostanou",
@@ -2950,7 +3377,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T08:47:15.732814+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Může společnost fungovat, když většina z nás přestane číst a psát?",
@@ -2968,7 +3395,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T08:47:15.732814+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Firma získala zakázky od SZÚ. Teď její jednatel řídí IT reformu celého veřejného zdraví",
@@ -3015,7 +3442,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T08:47:15.732814+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Trestat děti od třinácti let? Co chybí v politické debatě o dětské kriminalitě",
@@ -3042,7 +3469,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T08:47:15.732814+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Velká oběť obchodu s chudobou v Broumově? „Neviditelné“ děti",
@@ -3090,7 +3517,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T08:47:15.732814+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Připoutejte se. Ruská eskalace je nevyhnutelná",
@@ -3106,7 +3533,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T08:47:15.732814+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Nač chce Elon Musk milion satelitů? A chce ho doopravdy? A jestli ano, může ho mít?",
@@ -3121,7 +3548,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-04T08:47:15.732814+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Policie zasahuje u podnikatele Iva Rittiga",
@@ -3149,7 +3576,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-03T10:48:32.656097+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Nový výpočet, nové možnosti i změny u výchovného. Jak se promění důchody v příštím roce?",
@@ -3164,7 +3591,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-03T10:48:32.656097+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Pražská národní galerie novou surrealistickou výstavou ukazuje, že není zas tak zakletá",
@@ -3180,7 +3607,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-03T10:48:32.656097+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Do jeskyně s Ivanem Burajem. Nová etapa Divadla v Dlouhé začala jinak, ale slibně",
@@ -3194,7 +3621,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-03T10:48:32.656097+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Proč Češi milovali Ferdáčka z Vídně a čím se poslední korunovaný český král zapsal do jejich srdcí",
@@ -3258,7 +3685,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-03T10:48:32.656097+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Nejsem fanatik, je to pragmatismus. Bývalý závodník vysvětluje, kolik stojí servis elektromobilu",
@@ -3273,7 +3700,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-03T10:48:32.656097+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Pointa N: Víc muslimských migrantů, i když je SPD u moci? Okamura řeší problém",
@@ -3309,7 +3736,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-03T10:48:32.656097+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Na rezortu práce končí vlivní úředníci. Kvůli superdávce zasáhl Babiš",
@@ -3497,7 +3924,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-03T10:48:32.656097+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Povolí Česko popírání genocidy? Rizika by byla mimořádná",
@@ -3511,7 +3938,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-03T10:48:32.656097+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Šalinkarta za 1200 korun pro Brňany? Plány města mohou narazit u soudu",
@@ -3542,7 +3969,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-03T10:48:32.656097+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Léky na recept do boxů? Proč je to právě v Česku rizikové",
@@ -3573,7 +4000,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-03T10:48:32.656097+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Speciální pedagožka: Na psychiatrii byly děti, které o sobě nikdy neslyšely nic hezkého. Uznání od vrstevníků si cenily nejvíc",
@@ -3606,7 +4033,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-02T06:17:04.754098+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Se Slováky jako rovný s rovným, ale pod taktovkou Prahy",
@@ -3637,7 +4064,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-02T06:17:04.754098+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Babiš prodal vilu ve Francii. Podívejte se na unikátní mapu premiérových nemovitostí na Riviéře",
@@ -3721,7 +4148,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-02T06:17:04.754098+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "„Babiš Zůnu ani nebránil.“ Proč se prezident pustil do ministra obrany a jak se k tomu staví premiér",
@@ -3793,7 +4220,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-02T06:17:04.754098+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Banky našlehaly atraktivní úroky, pěnu ale získá jen minimum klientů",
@@ -3807,7 +4234,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-02T06:17:04.754098+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Éra „s válečným zločincem se nemluví“ skončila. Evropa nyní hledá, čeho bude chtít dosáhnout v jednáních s Ruskem",
@@ -3839,7 +4266,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-02T06:17:04.754098+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Komu fandí americký prezident? V Evropě má tři favority. Trumpův svět (683. den)",
@@ -3919,7 +4346,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-02T06:17:04.754098+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Tři vyprodané O2 areny, drsný zjev a statisíce fanoušků. Kdo je fenomén českého macho rapu PTK?",
@@ -3933,7 +4360,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-02T06:17:04.754098+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Méně matematiky, jiné testy nanečisto. Co se mění u přijímaček",
@@ -4009,7 +4436,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-30T21:46:13.197345+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Vrtěti psem: Konzervativní revoluce po roce. Jak trumpovci mění Česko",
@@ -4028,7 +4455,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-30T21:46:13.197345+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Válka s Íránem zanechala v Perském zálivu trvalé jizvy. Nejlépe z ní vyšel Omán",
@@ -4092,7 +4519,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-30T21:46:13.197345+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Prezident, jenž „hrál s veřejnými miliardami monopoly“, postrčil část země ke krachu a sebe k vězení",
@@ -4120,7 +4547,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-30T21:46:13.197345+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Paradox u demokratů. Favoritem na prezidenta je senátor, který odmítá kandidovat. Trumpův svět (680.–682. den)",
@@ -4160,7 +4587,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-30T21:46:13.197345+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Novým poradcem pro národní bezpečnost bude Landovský",
@@ -4227,7 +4654,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-30T21:46:13.197345+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Zvrat nepřišel. Ve Španělsku zvítězila pravice, k moci míří i radikální strana Vox",
@@ -4256,7 +4683,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-30T21:46:13.197345+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Nestačí říct, že to nejde. Neslyšící narážejí na odmítnutí běžně, může to být diskriminace",
@@ -4270,7 +4697,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-30T21:46:13.197345+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Spíte v pokoji se čtyřiceti lidmi, cestou si klidně dáte kávu. Šli jsme s moderními poutníky do Compostely",
@@ -4355,7 +4782,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-29T17:16:50.614034+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Za sedmero horami a sedmero řekami se zabíjejí draci. Skvělá fantasy je dílem pětaosmdesátiletého autora",
@@ -4369,7 +4796,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-29T17:16:50.614034+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Súdán nám ukazuje, co přijde po rozpadu liberálního světového řádu",
@@ -4385,7 +4812,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-29T17:16:50.614034+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Samotu jsem proměnila ve svoji superschopnost, dnes už nechci být sama, říká Ema Müller",
@@ -4465,7 +4892,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-28T17:14:50.137570+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Nestačí se dívat na to, kdo uklízí. Podívejme se konečně i na to, jak moc na to myslí",
@@ -4496,7 +4923,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-28T17:14:50.137570+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Vývoj bojů (1737. den): Gripeny s raketami Meteor dorazí v lednu, spolu s nimi i první reálná hrozba pro ruská letadla",
@@ -4544,7 +4971,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-27T18:33:15.894013+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Pointa N: Co Rajchl a ředitel KRNAP ukázali o Babišově schopnosti vládnout",
@@ -4561,7 +4988,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-27T18:33:15.894013+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Záchody bez stropu, ve sprchách padala suť. Studenti pražské koleje bydlí na staveništi",
@@ -4691,7 +5118,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-27T18:33:15.894013+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Bára Stárek: Můžeme slavit demokracii a zároveň být naštvaní na systém. Rajchlovi asi vadilo, že jsem holka a mám názor",
@@ -4713,7 +5140,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-27T18:33:15.894013+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "4.36? Vyšlo to tak, překvapivé jednání jsem ocenila, říká motoristická poslankyně k rušení poplatků",
@@ -4748,7 +5175,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-27T18:33:15.894013+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Prezident poděkoval „vrahům, drogovým dealerům a zločincům všech tvarů, velikostí a barev“. Trumpův svět (679. den)",
@@ -4798,7 +5225,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-27T18:33:15.894013+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Víkend bez politiky: Jak vybrat kuchařku, která obdarovaného opravdu potěší",
@@ -4862,7 +5289,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-27T18:33:15.894013+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Jako teprve druhá žena u nás získala doktorát z matematiky, život ale její cestu nasměroval jinam",
@@ -4893,7 +5320,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-27T18:33:15.894013+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Babišův dvojí metr u střetu zájmů: o zemědělství nehlasuje, ve zdravotnictví dává úkoly",
@@ -4938,7 +5365,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-27T18:33:15.894013+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Pointa N: Motoristická argumentační jízda aneb Klempíř říká jen to, co se mu hodí",
@@ -4960,7 +5387,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-27T18:33:15.894013+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Snímá nám obličej, stěžují si zaměstnanci SZÚ na nový systém u vstupu. O změně nevěděli",
@@ -5061,7 +5488,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-26T18:42:24.162087+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Kdy je rodičovství „dost dobré“?",
@@ -5094,7 +5521,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-26T18:42:24.162087+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Lítačka za 4750 korun, šalinkarta za 1200. Proč chce Praha zdražit a Brno zlevnit MHD?",
@@ -5129,7 +5556,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-26T18:42:24.162087+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Placené funkce za příspěvky? Jak polský ministr vnitra financoval svou kampaň",
@@ -5267,7 +5694,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-26T18:42:24.162087+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Válečná stezka: Rusko ztrácí dvakrát víc vojáků než verbuje. Polsko chce obranu NATO na ukrajinském nebi",
@@ -5378,7 +5805,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-25T18:53:13.524561+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Vojtěch s Plagou couvají se stravovací vyhláškou. Jídelny mají omezit sladké nápoje i omáčky z prášku",
@@ -5424,7 +5851,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-25T18:53:13.524561+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "„Diskriminační,“ kritizují výrobci nová pravidla pro názvy potravin. Ministerstvo je hájí ochranou spotřebitelů",
@@ -5476,7 +5903,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-25T18:53:13.524561+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Zdislava Pokorná z Deníku N se stala osobností roku v Křišťálové lupě. Uspěla i s podcastovou sérií Tykačův svět",
@@ -5700,7 +6127,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-24T19:47:09.034171+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Vrtěti psem: Všichni proti Babišovi. Porazí ANO superkoalice?",
@@ -5723,7 +6150,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-24T19:47:09.034171+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Pointa N: Že na sloučení ODS a TOP 09 ještě nenastal čas? Včera bylo pozdě",
@@ -5755,7 +6182,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-24T19:47:09.034171+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Rusko v Pobaltí používá taktiku nacistů vůči Československu. Jsou to metody čistokrevného zla, říká expert",
@@ -5853,7 +6280,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-24T19:47:09.034171+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Až příští rok. Francouzská prokuratura odkládá rozhodnutí o Babišových realitních nákupech",
@@ -5907,7 +6334,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-24T19:47:09.034171+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Když vám zemře dítě, láska k němu nezmizí, říká Megan Garcia. Její syn si vzal život po komunikaci s AI chatbotem",
@@ -6036,7 +6463,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-23T20:41:34.328343+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Akcie Nvidie rychle rostou. Návrat zakladatele přišel po velkém tlaku americké vlády",
@@ -6052,7 +6479,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-23T20:41:34.328343+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "„Nůž do zad voličů.“ Proč lídr izraelské opozice Eisenkot jedná s Netanjahuovou stranou?",
@@ -6104,7 +6531,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-23T20:41:34.328343+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Nejblíže k zombie viru má onemocnění, které známe staletí. Co nás chrání před skutečnou apokalypsou?",
@@ -6118,7 +6545,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-23T20:41:34.328343+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Trump na tiskovce předvedl, jak těžké to budou mít republikáni v prezidentských volbách. Trumpův svět (672. den)",
@@ -6180,7 +6607,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-23T20:41:34.328343+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Na to, že to v českém umění bude jako před rokem 1989, si prý máme zvykat, říká umělec Jakub Jansa",
@@ -6243,7 +6670,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-23T20:41:34.328343+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Hyrox spojuje běh a sílu, ve světě je to sportovní hit. Závodník radí, jak na něj trénovat: Chyby vidím v každé posilovně",
@@ -6257,7 +6684,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-23T20:41:34.328343+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Netanjahu opět tlačí Trumpa do útoku proti Íránu. Teherán se nedá zlomit vojenskou silou, říká expert",
@@ -6290,7 +6717,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-22T16:45:54.206958+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Největší matematická záhada i díky AI padla. Vědci nemají jasno, jestli máme jásat",
@@ -6305,7 +6732,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-22T16:45:54.206958+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Benda, stínová vláda a mladí proti „strejcům“: co všechno může změnit pondělní sněm ODS",
@@ -6389,7 +6816,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-21T16:28:44.957773+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Kreatin u teenagerů? Bezpečný, ale zřídka nezbytný. Striktní zákaz nedoporučuji, radí odborník Šindelář",
@@ -6478,7 +6905,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-21T16:28:44.957773+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Vývoj bojů (1730. den): V Polsku dopadly ruské střely s plochou dráhou letu, u Bulharska a Rumunska ruské drony potápějí lodě",
@@ -6543,7 +6970,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-20T17:24:21.710726+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Rusko pravděpodobně postupuje salámovou metodou, říká bezpečnostní expert k ruským střelám v Polsku",
@@ -6582,7 +7009,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-20T17:24:21.710726+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Osadníci přišli v den voleb a už zůstali. Reportáž o realitě beduínů na Západním břehu",
@@ -6681,7 +7108,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-20T17:24:21.710726+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Putinovi dali najevo, že jeho místo je u vedlejšího stolu, vysvětluje bývalý hradní protokolář Forejt",
@@ -6810,7 +7237,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-20T17:24:21.710726+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Vývoj bojů (1729. den): Ukrajinci zasáhli železniční most na Krym. Zničit ho bude těžší než ten silniční",
@@ -6840,7 +7267,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-19T17:49:10.490980+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Co plánuje nové vedení Prahy a kde mohou nastat první střety? Popisujeme, kdo a jak povládne hlavnímu městu",
@@ -6887,7 +7314,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-19T17:49:10.490980+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Odpověď na čínský summit „tří králů“ najdeme v Berlíně. Tohle je Evropa",
@@ -6923,7 +7350,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-19T17:49:10.490980+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Návaly horka, suchost pochvy i psychika. Všechno, co by muži měli vědět o perimenopauze a menopauze",
@@ -6960,7 +7387,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-19T17:49:10.490980+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Masivní propouštění úředníků? Data ukazují, kteří ministři poslechli Tünde Bartha nejvíce",
@@ -7040,7 +7467,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-19T17:49:10.490980+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Opravdu je Andrej Babiš jiný než dřív?",
@@ -7056,7 +7483,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-19T17:49:10.490980+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Je šokující, že soud našel chyby ve více než polovině okrsků, říká právník ke zrušeným volbám na Žďársku",
@@ -7350,7 +7777,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-19T17:49:10.490980+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "„Žádné ústavní pojistky nebudou.“ Macinka odmítá Havlíčkovy úvahy o garancích pro ČT a rozhlas",
@@ -7501,7 +7928,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-18T17:40:09.083073+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Babiš chce protibalistickou obranu rychle. Má to dvě velká „ale“",
@@ -7563,7 +7990,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-18T17:40:09.083073+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Tisův česko-slovenský březen 1939: jedněm stát zanikl a druhým vznikl",
@@ -7630,7 +8057,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-18T17:40:09.083073+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Koupil jsem si vlastní terminál Starlinku a telefonní čísla si píšu na papír. Ani to ale nemusí stačit",
@@ -7645,7 +8072,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-18T17:40:09.083073+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "„Poor boys snad najdou svý mužství.“ Nový muzikál ukazuje toxicitu českého rapu",
@@ -7725,7 +8152,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-17T17:58:23.139550+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Vývoj bojů (1727. den): Ukrajincům se to podařilo – silniční část Krymského mostu je zničena. Co to znamená pro Krym a válku?",
@@ -7941,7 +8368,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-16T19:01:05.212438+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Akční Babiš v Izraeli vybírá protibalistickou obranu. Navzdory záměru, který právě schválil",
@@ -8001,7 +8428,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-16T19:01:05.212438+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Na Západě to byla kolonizace, u nás přirozený vývoj. Čína překresluje vlastní historii",
@@ -8016,7 +8443,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-16T19:01:05.212438+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Ruský špion a nejhledanější muž Evropy tvrdí, že pomohl sesadit rakouského kancléře",
@@ -8050,7 +8477,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-16T19:01:05.212438+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Hranice s Ruskem není zavřená. Každý den přes ni jezdí plné autobusy, říká polská novinářka",
@@ -8149,7 +8576,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-16T19:01:05.212438+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "ANO s blížícím se kolapsem vůdce pravděpodobně zanikne, ale nejsmutnější je neschopnost opozice, říká Halík",
@@ -8341,7 +8768,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-15T15:57:25.861798+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "„Stáhněte Klempířův zákon, odvolejte Okamuru.“ Zaplněná Letná chce od Babiše konkrétní kroky",
@@ -8634,7 +9061,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-13T16:50:34.187129+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Evropský hlavolam: komu Putin na jednáních nezabouchne dveře? Lídři zvažují tři možnosti",
@@ -8698,7 +9125,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-13T16:50:34.187129+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Nepostradatelná Nvidia. V čem spočívá výjimečnost firmy, kterou musel opustit Jensen Huang?",
@@ -8713,7 +9140,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-13T16:50:34.187129+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Průhledný a zpomalený. iOS 27 ukazuje, jak moc Apple dává přednost kráse před funkcí",
@@ -8727,7 +9154,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-13T16:50:34.187129+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Pád šéfa Nvidie může být příležitostí k restartu. Ve firmě panoval Huangův kult, popisují zaměstnanci",
@@ -8814,7 +9241,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-13T16:50:34.187129+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Právník, konzervativec a „homo politicus“. Kdo je nový šéf ODS v Brně",
@@ -8976,7 +9403,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-13T16:50:34.187129+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Pointa N: SPD podle Havlíčka není proti Ukrajině. Snad se to dozví i Okamura",
@@ -8997,7 +9424,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-13T16:50:34.187129+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Kmotr AI po milostném skandálu rezignoval. Analytici popisují, kde je pro Nvidii největší riziko",
@@ -9050,7 +9477,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-12T17:12:56.994781+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Nepochopitelný obrat. Nemohu uvěřit, co se děje, hodnotí návrh vlády o jídelnách šéfka zdravotního úřadu",
@@ -9509,7 +9936,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-11T16:44:56.261921+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Teror v Krakově odhalil patologii současné polské politiky a části médií",
@@ -9713,7 +10140,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-11T16:44:56.261921+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Vlivný šéf ÚOHS Mlsna přišel o bezpečnostní prověrku. Chce se bránit",
@@ -10056,7 +10483,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-10T16:39:46.072381+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "A Jakub žije? Krakovský policista se probral z kómatu a hned se ptal na kolegu",
@@ -10392,7 +10819,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-09T19:18:15.318014+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "„Nejsme mužatky. Jak to mohl vypustit z úst?“ České sportovkyně kritizují Macinku",
@@ -10408,7 +10835,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-09T19:18:15.318014+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Nový šéf krkonošského parku pod tlakem. Po kritice studentů končí s výukou",
@@ -10472,7 +10899,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-09T19:18:15.318014+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Z největšího radikála udělal nového šéfa své kanceláře. Připravte se na poslední dva roky s prezidentem. Trumpův svět (658. den)",
@@ -10690,7 +11117,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-07T19:43:06.646929+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Čínský špion odletěl z Česka. Vláda čeká, jestli teď Peking propustí zadržovaného Čecha",
@@ -10803,7 +11230,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-07T15:15:37.186168+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Vývoj bojů (1716. den): Nová kapitola války budoucnosti u Lymanu. Rusové ukázali, jak zastavili velký útok pozemních dronů",
@@ -11037,7 +11464,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-06T16:27:57.964768+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Mešita, jaká ve světě nemá obdoby. Vede ji žena, která říká, proč islám stále nechápeme",
@@ -11549,7 +11976,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-05T16:57:50.191921+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Pavel Němec je geniální advokát, říká bývalý šéf PVZP, který pozval exministra i s manželkou za peníze pojišťovny do Švýcarska",
@@ -11712,7 +12139,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-04T16:39:52.183135+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Trump k porážce republikánů zásadně přispěl. Ti se podle toho začnou chovat, říká historik Lukeš",
@@ -11831,7 +12258,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-04T16:39:52.183135+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Trump dostal od Američanů facku století",
@@ -11904,7 +12331,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-04T16:39:52.183135+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Výsledky uznám, ale být na volebních lístcích já, drtivě bychom vyhráli. Trumpův svět (653. den)",
@@ -12209,7 +12636,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-04T16:39:52.183135+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Jak nedopadnout jako Francie? Sedm ekonomických rad pro české politiky",
@@ -12282,7 +12709,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-03T16:42:26.259880+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Vrtěti psem: Komu skutečně věří a proč chybuje? Takto vládne Babiš 2.0",
@@ -12303,7 +12730,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-03T16:42:26.259880+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "S rovností bude vládě nově radit zakladatel Tea Party. „Chyběl tam pohled rakouské ekonomické školy,“ říká",
@@ -12477,7 +12904,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-03T16:42:26.259880+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "ANO v některých městech doplácí na vládní rušení poplatků. V Brně i jinde ale dohody s opozicí platí",
@@ -12849,7 +13276,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-02T18:57:34.755324+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Fico má vysoký plat, ale nestačí na životní styl, který vede",
@@ -12923,7 +13350,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-02T18:57:34.755324+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Zaplatíme investiční boom všichni? Nepohodlné pravdy o ekonomice umělé inteligence",
@@ -12957,7 +13384,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-02T18:57:34.755324+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Začít ve čtyřech letech, trénovat šestkrát týdně. Nový film ukazuje, co obnáší vrcholové krasobruslení",
@@ -13026,7 +13453,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-01T15:33:25.273336+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "V zajetí nekonečného přerušování. Mozek jsme naučili reagovat už i na upozornění, která vůbec nejsou pro nás, říká vědec",
@@ -13042,7 +13469,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-11-01T15:33:25.273336+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "„To aby ten pískot nebyl tak hlasitý.“ Dnešní udílení kulturních státních cen proběhne bez publika a médií",
@@ -13131,7 +13558,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-10-31T19:37:19.988235+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Jak budou vypadat světová ekonomika a akciové trhy v roce 2050. USA budou menší, jejich burza možná ne",
@@ -13203,7 +13630,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-10-31T14:53:36.583941+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Čtyři české galerie slaví svá kulatá výročí: zvou do cizích pokojíčků i k sázení stromů",
@@ -13235,7 +13662,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-10-30T20:15:08.403357+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "ANO zřejmě skončí na radnici Faltýnkova města. Pocítí to i tenisový boss Černošek",
@@ -13265,7 +13692,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-10-30T20:15:08.403357+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Vývoj bojů (1709. den): Nová statistika ukazuje, že kurská operace i Krynky skončily pro Ukrajince katastrofou",
@@ -13333,7 +13760,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-10-30T20:15:08.403357+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Z Cambridge na Albertov: Příběhy českých vědců, kteří bourají hranice mezi obory",
@@ -13353,7 +13780,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-10-30T20:15:08.403357+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Velkolepě děsivý kyberútok na Binance: z KLDR je hackerská supervelmoc. A není to k smíchu",
@@ -13424,7 +13851,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-10-30T15:25:00.487207+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Doufám, že start ruských hokejistů politici zakážou. Měli to udělat už dávno, říká Hašek",
@@ -13442,7 +13869,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-10-30T15:25:00.487207+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Šťastný: Nemám nic proti tomu, aby Rusové startovali pod neutrální vlajkou",
@@ -13460,7 +13887,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-10-30T15:25:00.487207+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Do voleb zbývá pět dní. Trump musí zachraňovat i tradičně „republikánské“ státy. Trumpův svět (648. den)",
@@ -13494,7 +13921,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-10-30T15:25:00.487207+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Hadamczik k návratu Rusů na mistrovství: „Pokud evropské země z šampionátu odstoupí, Česko nemůže být výjimkou“",
@@ -13512,7 +13939,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-10-30T15:25:00.487207+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Babiš vrací do hry dobrovolné příspěvky pro ČT a ČRo. „Nezávislost tím nezajistí,“ varují experti",
@@ -13589,7 +14016,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-10-30T15:25:00.487207+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Přijde vystřízlivění z AI? Analytici radí, čeho si všímat a co patří mezi bezpečnější alternativy",
@@ -13713,7 +14140,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-10-30T15:25:00.487207+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Úzkosti, klidný spánek i kvalita spermií. S čím vám pomůže ašvaganda? Expert varuje",
@@ -13731,7 +14158,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-10-30T15:25:00.487207+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Pointa N: Jestli chce Babiš splnit slovo, měl by ČT a rozhlas vyslyšet",
@@ -13869,7 +14296,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-10-30T15:25:00.487207+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Revoluce v Londýně. Z rušné Oxford Street vytlačili auta a vznikla pěší zóna, kam nesmí ani cyklistka a koloběžkář",
@@ -14237,7 +14664,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-10-28T20:40:18.738313+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Obrazem: „Nikdy se nedáme!“ Studenti zaplnili centrum Brna na podporu rozhlasu a televize",
@@ -14514,7 +14941,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-10-27T20:18:09.356074+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Pointa N: Jak mediální novela překryla útok na justici",
@@ -14583,7 +15010,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-10-27T15:00:12.866997+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Klempíř odvolá exšéfa ČT z Fondu audiovize. „Nejsem zaskočen ani překvapen,“ reaguje Dvořák",
@@ -14653,7 +15080,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-10-27T15:00:12.866997+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Norsko stojí za h****, chudoba je dnes nejlepší v historii. Výběr posledních výroků prezidenta. Trumpův svět (645. den)",
@@ -14700,7 +15127,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-10-27T15:00:12.866997+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "„Nástroj politického tlaku.“ Expertka popisuje rizika zrušení mediálních poplatků",
@@ -16751,7 +17178,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-10-22T14:12:52.278758+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Válečná stezka: Neskutečný příběh vojáka zachráněného létajícím dronem a co bude po volbách v USA",
@@ -17088,7 +17515,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-10-21T14:13:02.043403+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Do Babišovy lodi teče voda, ale utéct není kam",
@@ -17408,7 +17835,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-10-20T13:56:57.550419+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Velký přehled: bydlení, školy, škrty. Proč mladí napříč Evropou protestují a kdo může získat jejich hlasy",
@@ -19421,7 +19848,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-10-14T14:09:32.735922+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Už se neřeší, že dělám za dva, je z toho norma. Pět věcí, které AI mění v práci",
@@ -19994,7 +20421,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-10-12T18:20:14.616887+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Pointa N: Babiš se chlubil svojí mocí nad Prahou. Téma pro opozici jako dělané",
@@ -21833,7 +22260,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-10-09T15:38:51.542986+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Proslovy Klempíře a Denemarkové ve Frankfurtu? Tyhle věci se tu dějí, říká ředitel české účasti na veletrhu",
@@ -21977,7 +22404,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-10-08T20:57:02.135256+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Vývoj bojů (1687. den): Z hladu tam jedí už i psy. Olešky jsou v pasti geografie a ruské okupace",
@@ -22367,7 +22794,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-10-08T15:56:32.676310+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Trhy jsou vysoko a bojím se, že přijdu o zisky. Mám prodat část akcií? Odpovídá pět odborníků",
@@ -22584,7 +23011,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-10-07T20:53:23.538846+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Předvolební boj o nemocnici. Město ji svěřilo Agelu na 35 let, teď z ní mizí část péče",
@@ -25369,7 +25796,7 @@
       ],
       "feed_url": "https://denikn.cz/sport/feed",
       "first_seen": "2026-09-29T20:19:08.426396+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Odešla žena, která Čechům vysvětlila, že bít děti není normální",
@@ -26104,7 +26531,7 @@
       ],
       "feed_url": "https://denikn.cz/sport/feed",
       "first_seen": "2026-09-25T14:17:22.794471+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Zkažená Paříž, bombardovaný Berlín, Národní divadlo, Austrálie… Životní cesta baletní legendy z Vyškova",
@@ -28580,7 +29007,7 @@
       ],
       "feed_url": "https://denikn.cz/sport/feed",
       "first_seen": "2026-09-16T19:11:34.815854+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "ANO klesá, ztratili i Motoristé. Má se Babiš začít obávat příštích voleb?",
@@ -28615,7 +29042,7 @@
       ],
       "feed_url": "https://denikn.cz/sport/feed",
       "first_seen": "2026-09-16T19:11:34.815854+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Nejde jen o Agrofert. Brusel chce informace o celém Babišově podnikatelském impériu",
@@ -29756,7 +30183,7 @@
       ],
       "feed_url": "https://denikn.cz/sport/feed",
       "first_seen": "2026-09-13T13:31:05.449985+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Na fakultě nás před silovým tréninkem varovali, říká tělovýchovný lékař Dušan Hamar",
@@ -29773,7 +30200,7 @@
       ],
       "feed_url": "https://denikn.cz/sport/feed",
       "first_seen": "2026-09-13T13:31:05.449985+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Doba si žádá ostré songy. Kvietah zpívá o násilí v Gaze i traumatických intimních zážitcích",
@@ -31854,7 +32281,7 @@
       ],
       "feed_url": "https://denikn.cz/sport/feed",
       "first_seen": "2026-09-07T14:34:17.645244+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "„Země chce změnu.“ Sasko-Anhaltsko vyslalo do vlády krajní pravici",
@@ -32586,7 +33013,7 @@
       ],
       "feed_url": "https://denikn.cz/sport/feed",
       "first_seen": "2026-09-03T13:05:49.427029+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Polsko chce, aby EU po útocích v Německu vyhostila více ruských diplomatů a těm zbylým pobyt ztížila",
@@ -32636,7 +33063,7 @@
       ],
       "feed_url": "https://denikn.cz/sport/feed",
       "first_seen": "2026-09-03T13:05:49.427029+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Śmiały sloužil pod čtyřmi vlajkami, jeho osudy odrážejí dějiny východní Evropy první poloviny 20. století",
@@ -32952,7 +33379,7 @@
       ],
       "feed_url": "https://denikn.cz/sport/feed",
       "first_seen": "2026-09-02T13:03:28.699111+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Trumpův svět (589.–590. den): Na setkání G20 dorazil i ruský ministr. „Jsme rádi zadobře se všemi,“ řekl Trump",
@@ -33413,7 +33840,7 @@
       ],
       "feed_url": "https://denikn.cz/sport/feed",
       "first_seen": "2026-09-01T13:46:38.211058+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Babiš se chlubí lepšími nábory do armády. Zkoumali jsme, nakolik těží z práce předchůdců",
@@ -35073,7 +35500,7 @@
       ],
       "feed_url": "https://denikn.cz/sport/feed",
       "first_seen": "2026-08-27T19:19:08.470224+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "„Ariana zhubla, proč taky nehubneš?“ Jak si zachovat čistou hlavu v době extrémních přeměn",
@@ -38030,7 +38457,7 @@
       ],
       "feed_url": "https://denikn.cz/sport/feed",
       "first_seen": "2026-08-14T16:39:26.153082+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "Statistika o uprchlících z Ukrajiny, kterou překrucovali i čeští politici, zanikla. Popisujeme proč",
@@ -38482,7 +38909,7 @@
       ],
       "feed_url": "https://denikn.cz/sport/feed",
       "first_seen": "2026-08-13T09:52:46.399556+00:00",
-      "last_seen": "2026-12-11T02:09:04.451795+00:00"
+      "last_seen": "2026-12-12T01:58:57.728559+00:00"
     },
     {
       "title": "„Ubezpečoval mě, že k sexu nedojde.“ Co stálo za odchodem známého filozofa Komárka z univerzity",
