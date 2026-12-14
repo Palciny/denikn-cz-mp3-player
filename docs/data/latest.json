@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T00:42:52.892501+00:00",
+  "generated_at": "2026-12-14T00:17:55.564403+00:00",
   "sources": [
     "https://denikn.cz/feed",
     "https://denikn.cz/cesko/feed/",
@@ -11,9 +11,9 @@
     "https://denikn.cz/sport/feed",
     "https://denikn.cz/audio/feed"
   ],
-  "count": 8,
-  "total_count": 4991,
-  "latest_day": "2026-12-12",
+  "count": 5,
+  "total_count": 4996,
+  "latest_day": "2026-12-13",
   "categories": [
     "(Ne)připravené Česko",
     "17. listopad",
@@ -391,6 +391,7 @@
     "Životní prostředí"
   ],
   "published_days": [
+    "2026-12-13",
     "2026-12-12",
     "2026-12-11",
     "2026-12-10",
@@ -718,131 +719,82 @@
   ],
   "articles": [
     {
-      "title": "StarDance: Dobro (zase) zvítězilo a ty zlé si (snad) vezme čert",
-      "url": "https://denikn.cz/2288390/stardance-dobro-zase-zvitezilo-a-ty-zle-si-snad-vezme-cert/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2288390-2.mp3",
-      "published": "2026-12-12T21:48:44+00:00",
-      "published_day": "2026-12-12",
+      "title": "Kybernetické útoky mohou mít složité motivy. Anebo také žádné",
+      "url": "https://denikn.cz/2288650/kyberneticke-utoky-mohou-mit-slozite-motivy-anebo-take-zadne/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2288650-1.mp3",
+      "published": "2026-12-13T15:18:08+00:00",
+      "published_day": "2026-12-13",
       "categories": [
-        "Kultura",
-        "Glosa",
-        "Televize",
-        "Veřejnoprávní média"
+        "Věda",
+        "Hackeři a kyberbezpečnost",
+        "Umělá inteligence"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-13T00:42:45.728447+00:00",
-      "last_seen": "2026-12-13T00:42:45.728447+00:00"
+      "first_seen": "2026-12-14T00:17:49.771398+00:00",
+      "last_seen": "2026-12-14T00:17:49.771398+00:00"
     },
     {
-      "title": "Rusko z tragédie v srbské továrně na munici nemá co získat, říká britský expert Edward Lucas",
-      "url": "https://denikn.cz/2288303/rusko-z-tragedie-v-srbske-tovarne-na-munici-nema-co-ziskat-rika-britsky-expert-edward-lucas/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2288303-1-1.mp3",
-      "published": "2026-12-12T18:00:03+00:00",
-      "published_day": "2026-12-12",
+      "title": "Le Pen chce získat Meloni na svou stranu. Stupňuje útoky na Berlín a chce mu klást odpor",
+      "url": "https://denikn.cz/2287515/le-pen-chce-ziskat-meloni-na-svou-stranu-stupnuje-utoky-na-berlin-a-chce-mu-klast-odpor/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2287515-1.mp3",
+      "published": "2026-12-13T10:50:00+00:00",
+      "published_day": "2026-12-13",
       "categories": [
-        "Svět",
-        "Balkán",
-        "Bezpečnost"
+        "Svět"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-13T00:42:45.728447+00:00",
-      "last_seen": "2026-12-13T00:42:45.728447+00:00"
+      "first_seen": "2026-12-14T00:17:49.771398+00:00",
+      "last_seen": "2026-12-14T00:17:49.771398+00:00"
     },
     {
-      "title": "„Větší incident si nepamatuji.“ Výbuch v srbské továrně  nepřežilo jedenáct lidí, přes 1600 je zraněno",
-      "url": "https://denikn.cz/2288132/vetsi-incident-si-nepamatuji-vybuch-v-srbske-tovarne-na-vybusniny-neprezilo-jedenact-lidi-pres-1600-je-zraneno/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2288132-2.mp3",
-      "published": "2026-12-12T14:01:24+00:00",
-      "published_day": "2026-12-12",
+      "title": "Cukroví jako dědictví vídeňské školy. A jak se do Vánoc připletl kapr?",
+      "url": "https://denikn.cz/2285316/cukrovi-jako-dedictvi-videnske-skoly-a-jak-se-do-vanoc-pripletl-kapr/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2285316-1.mp3",
+      "published": "2026-12-13T06:00:00+00:00",
+      "published_day": "2026-12-13",
       "categories": [
-        "Svět",
-        "Balkán",
-        "Bezpečnost"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-13T00:42:45.728447+00:00",
-      "last_seen": "2026-12-13T00:42:45.728447+00:00"
-    },
-    {
-      "title": "Kolik informace unese kousek kovu? Nikdo to neví, my to chceme zjistit, říká český vědec",
-      "url": "https://denikn.cz/2287595/kolik-informace-unese-kousek-kovu-nikdo-to-nevi-my-to-chceme-zjistit-rika-cesky-vedec/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2287595-1.mp3",
-      "published": "2026-12-12T13:04:47+00:00",
-      "published_day": "2026-12-12",
-      "categories": [
-        "Věda"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-13T00:42:45.728447+00:00",
-      "last_seen": "2026-12-13T00:42:45.728447+00:00"
-    },
-    {
-      "title": "„Nechceme ferrari, jen normální život.“ Reportáž ze Sýrie, jež dva roky po Asadovi hledá stabilitu",
-      "url": "https://denikn.cz/2287082/nechceme-ferrari-jen-normalni-zivot-reportaz-ze-syrie-jez-dva-roky-po-asadovi-hleda-stabilitu/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2287082-1.mp3",
-      "published": "2026-12-12T06:07:16+00:00",
-      "published_day": "2026-12-12",
-      "categories": [
-        "Svět",
-        "Arabský svět",
-        "Blízký východ",
-        "Reportáž",
-        "Sýrie"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-13T00:42:45.728447+00:00",
-      "last_seen": "2026-12-13T00:42:45.728447+00:00"
-    },
-    {
-      "title": "„To nám ten boj za lidská prrráva pěkně začíná.“ Charta 77 ožívá v pěti komiksových příbězích",
-      "url": "https://denikn.cz/2276681/to-nam-ten-boj-za-lidska-prrrava-pekne-zacina-charta-77-oziva-v-peti-komiksovych-pribezich/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2276681-1.mp3",
-      "published": "2026-12-12T05:30:00+00:00",
-      "published_day": "2026-12-12",
-      "categories": [
-        "Historie",
-        "Kultura",
-        "Charta 77",
-        "Komiks",
-        "Literatura",
-        "Newsletter live!"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-13T00:42:45.728447+00:00",
-      "last_seen": "2026-12-13T00:42:45.728447+00:00"
-    },
-    {
-      "title": "Patnáct tipů na knižního Ježíška: Máme něco pro všechny členy vaší rodiny od nemluvňat po prarodiče",
-      "url": "https://denikn.cz/2274292/patnact-tipu-na-knizniho-jeziska-mame-neco-pro-vsechny-cleny-vasi-rodiny-od-nemluvnat-po-prarodice/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2274292-1.mp3",
-      "published": "2026-12-12T05:30:00+00:00",
-      "published_day": "2026-12-12",
-      "categories": [
-        "Kultura",
-        "Literatura",
+        "Lifestyle",
+        "Jídlo a gastronomie",
+        "Publicistika",
         "Vánoce"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-13T00:42:45.728447+00:00",
-      "last_seen": "2026-12-13T00:42:45.728447+00:00"
+      "first_seen": "2026-12-14T00:17:49.771398+00:00",
+      "last_seen": "2026-12-14T00:17:49.771398+00:00"
     },
     {
-      "title": "Jak prospívají děti vegani a v čem jsou na tom lépe než jejich vrstevníci, kteří jedí maso? Odpovědi přináší česká studie",
-      "url": "https://denikn.cz/2260503/jak-prospivaji-deti-veganu-a-v-cem-jsou-na-tom-lepe-nez-jejich-vrstevnici-kteri-jedi-maso-odpovedi-prinasi-ceska-studie/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2260503-4.mp3",
-      "published": "2026-12-12T05:00:00+00:00",
-      "published_day": "2026-12-12",
+      "title": "Trump, Musk, Tate i Bonnie Blue. Film Bulvár ukazuje, proč dnes pro pozornost uděláme téměř cokoli",
+      "url": "https://denikn.cz/2282256/trump-musk-tate-i-bonnie-blue-film-bulvar-ukazuje-proc-dnes-udelame-pro-pozornost-temer-cokoli/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2282256-1.mp3",
+      "published": "2026-12-13T05:30:00+00:00",
+      "published_day": "2026-12-13",
       "categories": [
-        "Česko",
-        "Lifestyle",
-        "Rozhovory",
-        "Věda",
-        "Rodina a vztahy",
-        "Zdraví"
+        "Kultura",
+        "Film",
+        "Média",
+        "Plevel",
+        "Sociální sítě"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-13T00:42:45.728447+00:00",
-      "last_seen": "2026-12-13T00:42:45.728447+00:00"
+      "first_seen": "2026-12-14T00:17:49.771398+00:00",
+      "last_seen": "2026-12-14T00:17:49.771398+00:00"
+    },
+    {
+      "title": "Veřejnoprávní utrpení svaté Anežky",
+      "url": "https://denikn.cz/2284619/verejnopravni-utrpeni-svate-anezky/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2284619-1.mp3",
+      "published": "2026-12-13T05:00:00+00:00",
+      "published_day": "2026-12-13",
+      "categories": [
+        "Kultura",
+        "Glosa",
+        "Historie",
+        "Názor",
+        "Televize"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-14T00:17:49.771398+00:00",
+      "last_seen": "2026-12-14T00:17:49.771398+00:00"
     }
   ]
 }
