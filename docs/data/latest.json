@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T00:17:55.564403+00:00",
+  "generated_at": "2026-12-15T05:51:27.892123+00:00",
   "sources": [
     "https://denikn.cz/feed",
     "https://denikn.cz/cesko/feed/",
@@ -11,9 +11,9 @@
     "https://denikn.cz/sport/feed",
     "https://denikn.cz/audio/feed"
   ],
-  "count": 5,
-  "total_count": 4996,
-  "latest_day": "2026-12-13",
+  "count": 1,
+  "total_count": 5019,
+  "latest_day": "2026-12-15",
   "categories": [
     "(Ne)připravené Česko",
     "17. listopad",
@@ -391,6 +391,8 @@
     "Životní prostředí"
   ],
   "published_days": [
+    "2026-12-15",
+    "2026-12-14",
     "2026-12-13",
     "2026-12-12",
     "2026-12-11",
@@ -719,82 +721,22 @@
   ],
   "articles": [
     {
-      "title": "Kybernetické útoky mohou mít složité motivy. Anebo také žádné",
-      "url": "https://denikn.cz/2288650/kyberneticke-utoky-mohou-mit-slozite-motivy-anebo-take-zadne/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2288650-1.mp3",
-      "published": "2026-12-13T15:18:08+00:00",
-      "published_day": "2026-12-13",
+      "title": "„Zlejch starejch dědků je plnej svět.“ Jaký byl rok Oty Klempíře v čele ministerstva kultury",
+      "url": "https://denikn.cz/2285814/zlejch-starejch-dedku-je-plnej-svet-jaky-byl-rok-oty-klempire-v-cele-ministerstva-kultury/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2285814-1.mp3",
+      "published": "2026-12-15T05:30:00+00:00",
+      "published_day": "2026-12-15",
       "categories": [
-        "Věda",
-        "Hackeři a kyberbezpečnost",
-        "Umělá inteligence"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-14T00:17:49.771398+00:00",
-      "last_seen": "2026-12-14T00:17:49.771398+00:00"
-    },
-    {
-      "title": "Le Pen chce získat Meloni na svou stranu. Stupňuje útoky na Berlín a chce mu klást odpor",
-      "url": "https://denikn.cz/2287515/le-pen-chce-ziskat-meloni-na-svou-stranu-stupnuje-utoky-na-berlin-a-chce-mu-klast-odpor/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2287515-1.mp3",
-      "published": "2026-12-13T10:50:00+00:00",
-      "published_day": "2026-12-13",
-      "categories": [
-        "Svět"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-14T00:17:49.771398+00:00",
-      "last_seen": "2026-12-14T00:17:49.771398+00:00"
-    },
-    {
-      "title": "Cukroví jako dědictví vídeňské školy. A jak se do Vánoc připletl kapr?",
-      "url": "https://denikn.cz/2285316/cukrovi-jako-dedictvi-videnske-skoly-a-jak-se-do-vanoc-pripletl-kapr/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2285316-1.mp3",
-      "published": "2026-12-13T06:00:00+00:00",
-      "published_day": "2026-12-13",
-      "categories": [
-        "Lifestyle",
-        "Jídlo a gastronomie",
-        "Publicistika",
-        "Vánoce"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-14T00:17:49.771398+00:00",
-      "last_seen": "2026-12-14T00:17:49.771398+00:00"
-    },
-    {
-      "title": "Trump, Musk, Tate i Bonnie Blue. Film Bulvár ukazuje, proč dnes pro pozornost uděláme téměř cokoli",
-      "url": "https://denikn.cz/2282256/trump-musk-tate-i-bonnie-blue-film-bulvar-ukazuje-proc-dnes-udelame-pro-pozornost-temer-cokoli/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2282256-1.mp3",
-      "published": "2026-12-13T05:30:00+00:00",
-      "published_day": "2026-12-13",
-      "categories": [
+        "Česko",
         "Kultura",
-        "Film",
-        "Média",
-        "Plevel",
-        "Sociální sítě"
+        "Kulturní politika",
+        "Kulturní provoz",
+        "Oto Klempíř",
+        "Vláda Andreje Babiše"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-14T00:17:49.771398+00:00",
-      "last_seen": "2026-12-14T00:17:49.771398+00:00"
-    },
-    {
-      "title": "Veřejnoprávní utrpení svaté Anežky",
-      "url": "https://denikn.cz/2284619/verejnopravni-utrpeni-svate-anezky/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2284619-1.mp3",
-      "published": "2026-12-13T05:00:00+00:00",
-      "published_day": "2026-12-13",
-      "categories": [
-        "Kultura",
-        "Glosa",
-        "Historie",
-        "Názor",
-        "Televize"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-14T00:17:49.771398+00:00",
-      "last_seen": "2026-12-14T00:17:49.771398+00:00"
+      "first_seen": "2026-12-15T05:51:16.397561+00:00",
+      "last_seen": "2026-12-15T05:51:16.397561+00:00"
     }
   ]
 }
