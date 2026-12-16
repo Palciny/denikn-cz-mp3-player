@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T05:51:27.892123+00:00",
+  "generated_at": "2026-12-16T03:59:33.285176+00:00",
   "sources": [
     "https://denikn.cz/feed",
     "https://denikn.cz/cesko/feed/",
@@ -11,8 +11,8 @@
     "https://denikn.cz/sport/feed",
     "https://denikn.cz/audio/feed"
   ],
-  "count": 1,
-  "total_count": 5019,
+  "count": 13,
+  "total_count": 5031,
   "latest_day": "2026-12-15",
   "categories": [
     "(Ne)připravené Česko",
@@ -721,6 +721,205 @@
   ],
   "articles": [
     {
+      "title": "Pointa N: Zašel kraj hejtmana Bělici příliš daleko?",
+      "url": "https://denikn.cz/2290649/pointa-n-zasel-kraj-hejtmana-belici-prilis-daleko/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2290649-1.mp3",
+      "published": "2026-12-15T18:22:07+00:00",
+      "published_day": "2026-12-15",
+      "categories": [
+        "Česko",
+        "Komentáře",
+        "Názor",
+        "Pointa N"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-16T03:59:23.293105+00:00",
+      "last_seen": "2026-12-16T03:59:23.293105+00:00"
+    },
+    {
+      "title": "Vývoj bojů (1755. den): Ukrajina bojuje proti iskanderům už na zemi – ničí odpalovací zařízení a drony dopadají na továrny",
+      "url": "https://denikn.cz/2290930/vyvoj-boju-1755-den-ukrajina-bojuje-proti-iskanderum-uz-na-zemi-nici-odpalovaci-zarizeni-a-drony-dopadaji-na-tovarny/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2290930-1.mp3",
+      "published": "2026-12-15T17:48:33+00:00",
+      "published_day": "2026-12-15",
+      "categories": [
+        "Komentáře",
+        "Svět",
+        "Ruská válka na Ukrajině",
+        "Rusko",
+        "Ukrajina",
+        "Vývoj bojů"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-16T03:59:23.293105+00:00",
+      "last_seen": "2026-12-16T03:59:23.293105+00:00"
+    },
+    {
+      "title": "Chtěla jsem zachránit otce, on zachránil mě, popisuje katastrofu žena z Bariče",
+      "url": "https://denikn.cz/2291119/chtela-jsem-zachranit-otce-on-zachranil-me-popisuje-katastrofu-zena-z-barice/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2291119-1.mp3",
+      "published": "2026-12-15T16:34:27+00:00",
+      "published_day": "2026-12-15",
+      "categories": [
+        "Svět",
+        "Balkán"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-16T03:59:23.293105+00:00",
+      "last_seen": "2026-12-16T03:59:23.293105+00:00"
+    },
+    {
+      "title": "Má ODS produktový, nebo vztahový problém? Návrat ke kořenům už straně stačit nebude",
+      "url": "https://denikn.cz/2289533/ma-ods-produktovy-nebo-vztahovy-problem-navrat-ke-korenum-uz-strane-stacit-nebude/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2289533-1.mp3",
+      "published": "2026-12-15T15:39:44+00:00",
+      "published_day": "2026-12-15",
+      "categories": [
+        "Komentáře",
+        "Názor",
+        "ODS"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-16T03:59:23.293105+00:00",
+      "last_seen": "2026-12-16T03:59:23.293105+00:00"
+    },
+    {
+      "title": "„Zasáhne to všechny děti. Systém se začne pomalu hroutit zevnitř.“ Ředitel školy kritizuje novelu o inkluzi",
+      "url": "https://denikn.cz/2287489/zasahne-to-vsechny-deti-system-se-zacne-pomalu-hroutit-zevnitr-reditel-skoly-kritizuje-novelu-o-inkluzi/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2287489-1.mp3",
+      "published": "2026-12-15T14:26:54+00:00",
+      "published_day": "2026-12-15",
+      "categories": [
+        "Česko",
+        "Rozhovory",
+        "Motoristé sobě",
+        "Školství",
+        "Vláda Andreje Babiše"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-16T03:59:23.293105+00:00",
+      "last_seen": "2026-12-16T03:59:23.293105+00:00"
+    },
+    {
+      "title": "Evropané se pustili do Putina, Trump jednání G20 uťal a rozjel večírek. Trumpův svět (697. den)",
+      "url": "https://denikn.cz/2290492/evropane-se-pustili-do-putina-trump-jednani-g20-utal-a-rozjel-vecirek-trumpuv-svet-697-den/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2290492-1-3.mp3",
+      "published": "2026-12-15T10:30:23+00:00",
+      "published_day": "2026-12-15",
+      "categories": [
+        "Svět",
+        "Donald Trump",
+        "Newsletter Trumpův svět",
+        "USA",
+        "Vladimir Putin"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-16T03:59:23.293105+00:00",
+      "last_seen": "2026-12-16T03:59:23.293105+00:00"
+    },
+    {
+      "title": "Bezpečnost země po roce vlády: země je rukojmím proruských voličů SPD, kabinet sází na kouřovou clonu",
+      "url": "https://denikn.cz/2287206/bezpecnost-zeme-po-roce-vlady-zeme-je-rukojmim-proruskych-volicu-spd-kabinet-sazi-na-kourovou-clonu/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2287206-1.mp3",
+      "published": "2026-12-15T10:30:07+00:00",
+      "published_day": "2026-12-15",
+      "categories": [
+        "Česko",
+        "Analýza",
+        "Armáda ČR",
+        "Bezpečnost",
+        "Dezinformace",
+        "Hackeři a kyberbezpečnost"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-16T03:59:23.293105+00:00",
+      "last_seen": "2026-12-16T03:59:23.293105+00:00"
+    },
+    {
+      "title": "Rozvědka řeší, kdo stojí za tajemnou firmou, která dostala miliardový tendr v Sýrii",
+      "url": "https://denikn.cz/2289285/rozvedka-resi-kdo-stoji-za-tajemnou-firmou-ktera-dostala-miliardovy-tendr-v-syrii/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2289285-1.mp3",
+      "published": "2026-12-15T10:26:34+00:00",
+      "published_day": "2026-12-15",
+      "categories": [
+        "Česko"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-16T03:59:23.293105+00:00",
+      "last_seen": "2026-12-16T03:59:23.293105+00:00"
+    },
+    {
+      "title": "Tak zase potřebujete nějakýho nácka? Mě to neuráží, směje se herec Jankovský. V životě hraje pestřejší role",
+      "url": "https://denikn.cz/2286706/tak-zase-potrebujete-nejakyho-nacka-me-to-neurazi-smeje-se-herec-jankovsky-v-zivote-hraje-pestrejsi-role/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2286706-1-2.mp3",
+      "published": "2026-12-15T09:17:37+00:00",
+      "published_day": "2026-12-15",
+      "categories": [
+        "Kultura",
+        "Lifestyle",
+        "Rozhovory",
+        "Divadlo",
+        "Film",
+        "Hudba",
+        "Publicistika",
+        "Rodina a vztahy",
+        "Televize"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-16T03:59:23.293105+00:00",
+      "last_seen": "2026-12-16T03:59:23.293105+00:00"
+    },
+    {
+      "title": "„Hračky s AI jsou nebezpečný experiment na dětech.“ Nekupujte je, upozorňují pediatři a dětští psychiatři",
+      "url": "https://denikn.cz/2289442/hracky-s-ai-jsou-nebezpecny-experiment-na-detech-nekupujte-je-upozornuji-pediatri-a-detsti-psychiatri/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2289442-1.mp3",
+      "published": "2026-12-15T09:00:00+00:00",
+      "published_day": "2026-12-15",
+      "categories": [
+        "Lifestyle",
+        "Duševní zdraví",
+        "Publicistika",
+        "Rodina a vztahy",
+        "Umělá inteligence",
+        "Zdraví"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-16T03:59:23.293105+00:00",
+      "last_seen": "2026-12-16T03:59:23.293105+00:00"
+    },
+    {
+      "title": "Energie zdražují, stále na nich ale můžete ušetřit tisíce korun. Co je pro to potřeba udělat?",
+      "url": "https://denikn.cz/2272076/energie-zdrazuji-stale-na-nich-ale-muzete-usetrit-tisice-korun-co-je-pro-to-potreba-udelat/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2272076-1.mp3",
+      "published": "2026-12-15T08:51:00+00:00",
+      "published_day": "2026-12-15",
+      "categories": [
+        "Ekonomika",
+        "Energetika",
+        "Osobní finance"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-16T03:59:23.293105+00:00",
+      "last_seen": "2026-12-16T03:59:23.293105+00:00"
+    },
+    {
+      "title": "U některých postav budou diváci žasnout, říká Nvotová o hercích, jež vybrala do seriálu o vraždě Jána Kuciaka",
+      "url": "https://denikn.cz/2289299/u-nekterych-postav-budou-divaci-zasnout-rika-nvotova-o-hercich-jez-vybrala-do-serialu-o-vrazde-jana-kuciaka/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2289299-1.mp3",
+      "published": "2026-12-15T08:22:56+00:00",
+      "published_day": "2026-12-15",
+      "categories": [
+        "Kultura",
+        "Slovensko",
+        "Televize",
+        "Veřejnoprávní média",
+        "Vražda novináře Kuciaka"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-16T03:59:23.293105+00:00",
+      "last_seen": "2026-12-16T03:59:23.293105+00:00"
+    },
+    {
       "title": "„Zlejch starejch dědků je plnej svět.“ Jaký byl rok Oty Klempíře v čele ministerstva kultury",
       "url": "https://denikn.cz/2285814/zlejch-starejch-dedku-je-plnej-svet-jaky-byl-rok-oty-klempire-v-cele-ministerstva-kultury/",
       "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2285814-1.mp3",
@@ -736,7 +935,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-15T05:51:16.397561+00:00",
-      "last_seen": "2026-12-15T05:51:16.397561+00:00"
+      "last_seen": "2026-12-16T03:59:23.293105+00:00"
     }
   ]
 }
