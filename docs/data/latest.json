@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T15:28:51.884039+00:00",
+  "generated_at": "2026-12-17T20:07:48.192829+00:00",
   "sources": [
     "https://denikn.cz/feed",
     "https://denikn.cz/cesko/feed/",
@@ -11,8 +11,8 @@
     "https://denikn.cz/sport/feed",
     "https://denikn.cz/audio/feed"
   ],
-  "count": 14,
-  "total_count": 5064,
+  "count": 22,
+  "total_count": 5072,
   "latest_day": "2026-12-17",
   "categories": [
     "(Ne)připravené Česko",
@@ -723,6 +723,132 @@
   ],
   "articles": [
     {
+      "title": "Měnit svět k lepšímu dá hodně práce. Ale není důvod to vzdávat",
+      "url": "https://denikn.cz/2291229/menit-svet-k-lepsimu-da-hodne-prace-ale-neni-duvod-to-vzdavat/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2291229-1.mp3",
+      "published": "2026-12-17T17:58:43+00:00",
+      "published_day": "2026-12-17",
+      "categories": [
+        "Komentáře"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-17T20:07:41.893450+00:00",
+      "last_seen": "2026-12-17T20:07:41.893450+00:00"
+    },
+    {
+      "title": "Pointa N: Kratomová otočka, která překvapila i ministry",
+      "url": "https://denikn.cz/2293597/pointa-n-kratomova-otocka-ktera-prekvapila-i-ministry/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2293597-1.mp3",
+      "published": "2026-12-17T17:30:02+00:00",
+      "published_day": "2026-12-17",
+      "categories": [
+        "Česko",
+        "Komentáře",
+        "Názor",
+        "Pointa N"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-17T20:07:41.893450+00:00",
+      "last_seen": "2026-12-17T20:07:41.893450+00:00"
+    },
+    {
+      "title": "Vývoj bojů (1757. den): Ukrajinské zajatce po největší výměně čeká doma rodina, Rusy výslechy a možná i návrat na frontu",
+      "url": "https://denikn.cz/2293295/vyvoj-boju-1757-den-ukrajinske-zajatce-po-nejvetsi-vymene-ceka-doma-rodina-rusy-vyslechy-a-mozna-i-navrat-na-frontu/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2293295-1.mp3",
+      "published": "2026-12-17T17:17:16+00:00",
+      "published_day": "2026-12-17",
+      "categories": [
+        "Komentáře",
+        "Svět",
+        "Ruská válka na Ukrajině",
+        "Rusko",
+        "Ukrajina",
+        "Vývoj bojů"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-17T20:07:41.893450+00:00",
+      "last_seen": "2026-12-17T20:07:41.893450+00:00"
+    },
+    {
+      "title": "Účtenky ještě nevyhazujte. Na získání tisíců od zdravotní pojišťovny zbývají poslední dny",
+      "url": "https://denikn.cz/2293367/uctenky-jeste-nevyhazujte-na-ziskani-tisicu-od-zdravotni-pojistovny-zbyvaji-posledni-dny/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2293367-1.mp3",
+      "published": "2026-12-17T16:40:09+00:00",
+      "published_day": "2026-12-17",
+      "categories": [
+        "Česko",
+        "Zdravotnictví"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-17T20:07:41.893450+00:00",
+      "last_seen": "2026-12-17T20:07:41.893450+00:00"
+    },
+    {
+      "title": "Přátelství je pro politiku důležitější než pravda. Hannah Arendt znala provokativní odpověď do časů, kdy spolu lidé nechtějí mluvit",
+      "url": "https://denikn.cz/2292928/pratelstvi-je-pro-politiku-dulezitejsi-nez-pravda-hannah-arendt-znala-provokativni-odpoved-do-casu-kdy-spolu-lide-nechteji-mluvit/",
+      "mp3_url": "https://static.novydenik.com/2026/12/uspod-17-12-full.mp3",
+      "published": "2026-12-17T16:25:18+00:00",
+      "published_day": "2026-12-17",
+      "categories": [
+        "Audio",
+        "Podcast Amerika, bejby",
+        "Podcasty N",
+        "Amerika bejby"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-17T20:07:41.893450+00:00",
+      "last_seen": "2026-12-17T20:07:41.893450+00:00"
+    },
+    {
+      "title": "Tajná síť Legoland: Evropané bojují proti ruské agresi aktivněji, než bylo dosud známo",
+      "url": "https://denikn.cz/2293057/tajna-sit-legoland-evropane-bojuji-proti-ruske-agresi-aktivneji-nez-bylo-dosud-znamo/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2293057-1.mp3",
+      "published": "2026-12-17T16:09:18+00:00",
+      "published_day": "2026-12-17",
+      "categories": [
+        "Svět",
+        "Británie",
+        "Evropská unie",
+        "Ruská válka na Ukrajině",
+        "Tohle je Evropa"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-17T20:07:41.893450+00:00",
+      "last_seen": "2026-12-17T20:07:41.893450+00:00"
+    },
+    {
+      "title": "Většina žen neodkládá mateřství kvůli kariéře. Nemohou najít partnera, říká gynekoložka Glosová",
+      "url": "https://denikn.cz/2282963/vetsina-zen-neodklada-materstvi-kvuli-kariere-nemohou-najit-partnera-rika-gynekolozka-glosova/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2282963-1.mp3",
+      "published": "2026-12-17T16:00:01+00:00",
+      "published_day": "2026-12-17",
+      "categories": [
+        "Česko",
+        "Rozhovory",
+        "Medicína – můj osud",
+        "Zdraví",
+        "Zdravotnictví"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-17T20:07:41.893450+00:00",
+      "last_seen": "2026-12-17T20:07:41.893450+00:00"
+    },
+    {
+      "title": "Ropa padá. Válku hned neukončí, ale Putinovi zkazí klidné spaní",
+      "url": "https://denikn.cz/2292867/ropa-pada-valku-hned-neukonci-ale-putinovi-zkazi-klidne-spani/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2292867-1.mp3",
+      "published": "2026-12-17T15:44:29+00:00",
+      "published_day": "2026-12-17",
+      "categories": [
+        "Svět",
+        "Energetika",
+        "Rusko"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-17T20:07:41.893450+00:00",
+      "last_seen": "2026-12-17T20:07:41.893450+00:00"
+    },
+    {
       "title": "Místo vědců průmyslníci a zastánci uhlí. Víme, kdo bude Červenému radit s životním prostředím",
       "url": "https://denikn.cz/2293257/misto-vedcu-prumyslnici-a-zastanci-uhli-vime-kdo-bude-cervenemu-radit-s-zivotnim-prostredim/",
       "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2293257-2.mp3",
@@ -736,7 +862,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-17T15:28:42.542767+00:00",
-      "last_seen": "2026-12-17T15:28:42.542767+00:00"
+      "last_seen": "2026-12-17T20:07:41.893450+00:00"
     },
     {
       "title": "Rok s Babišem. Deset textů, které vám o jeho vládě řeknou skoro vše",
@@ -751,7 +877,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-17T15:28:42.542767+00:00",
-      "last_seen": "2026-12-17T15:28:42.542767+00:00"
+      "last_seen": "2026-12-17T20:07:41.893450+00:00"
     },
     {
       "title": "Kancelář pro remigraci, omezení veřejnoprávních médií. AfD už překresluje Sasko-Anhaltsko",
@@ -765,7 +891,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-17T15:28:42.542767+00:00",
-      "last_seen": "2026-12-17T15:28:42.542767+00:00"
+      "last_seen": "2026-12-17T20:07:41.893450+00:00"
     },
     {
       "title": "Vládneme pro sebe. Velký přehled rozhodnutí, ze kterých těží premiér",
@@ -780,7 +906,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-17T15:28:42.542767+00:00",
-      "last_seen": "2026-12-17T15:28:42.542767+00:00"
+      "last_seen": "2026-12-17T20:07:41.893450+00:00"
     },
     {
       "title": "Babiš řídí státní nemocnice, které konkurují jeho klinikám. Tento byznys mu přitom platí stát",
@@ -793,7 +919,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-17T15:28:42.542767+00:00",
-      "last_seen": "2026-12-17T15:28:42.542767+00:00"
+      "last_seen": "2026-12-17T20:07:41.893450+00:00"
     },
     {
       "title": "Diktatura rudého upíra. Režim Nicolae Ceaușesca byl plný bídy a krutosti, ale i paradoxů",
@@ -806,7 +932,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-17T15:28:42.542767+00:00",
-      "last_seen": "2026-12-17T15:28:42.542767+00:00"
+      "last_seen": "2026-12-17T20:07:41.893450+00:00"
     },
     {
       "title": "Při výběru dárků se držme dopisu Ježíškovi. Překvapení by mohlo dítě spíše zklamat, říká psycholožka",
@@ -822,7 +948,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-17T15:28:42.542767+00:00",
-      "last_seen": "2026-12-17T15:28:42.542767+00:00"
+      "last_seen": "2026-12-17T20:07:41.893450+00:00"
     },
     {
       "title": "Trump na poslední chvíli vetoval zákon o Epsteinových spisech. Trumpův svět (699. den)",
@@ -840,7 +966,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-17T15:28:42.542767+00:00",
-      "last_seen": "2026-12-17T15:28:42.542767+00:00"
+      "last_seen": "2026-12-17T20:07:41.893450+00:00"
     },
     {
       "title": "„Fiala byl povýšený, Babiš přidává důchodcům.“ Ptali jsme se, jestli se voliči ANO po roce mají líp",
@@ -858,7 +984,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-17T15:28:42.542767+00:00",
-      "last_seen": "2026-12-17T15:28:42.542767+00:00"
+      "last_seen": "2026-12-17T20:07:41.893450+00:00"
     },
     {
       "title": "„Ukončím vás.“ Profesor naléhal na těhotnou podřízenou, aby odstoupila z projektu. Rektor ho hájí",
@@ -873,7 +999,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-17T15:28:42.542767+00:00",
-      "last_seen": "2026-12-17T15:28:42.542767+00:00"
+      "last_seen": "2026-12-17T20:07:41.893450+00:00"
     },
     {
       "title": "Kam před Vánoci za uměním? Osm tipů na prosincové galerijní úkryty před vánočním šílenstvím",
@@ -887,7 +1013,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-17T15:28:42.542767+00:00",
-      "last_seen": "2026-12-17T15:28:42.542767+00:00"
+      "last_seen": "2026-12-17T20:07:41.893450+00:00"
     },
     {
       "title": "R5M: Červený zrušil vědeckou radu | Rusko a Ukrajina si včera vyměnily 502 zajatců z každé strany | Bývalý šéf lidovců Svoboda vystoupil ze strany",
@@ -901,7 +1027,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-17T15:28:42.542767+00:00",
-      "last_seen": "2026-12-17T15:28:42.542767+00:00"
+      "last_seen": "2026-12-17T20:07:41.893450+00:00"
     },
     {
       "title": "Virtuální umělci přebírají kontrolu ve vašich sluchátkách. Kterou AI zpěvačku posloucháte vy?",
@@ -916,7 +1042,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-17T15:28:42.542767+00:00",
-      "last_seen": "2026-12-17T15:28:42.542767+00:00"
+      "last_seen": "2026-12-17T20:07:41.893450+00:00"
     },
     {
       "title": "S kratomem mají zkušenost statisíce Čechů. Co hrozí, až si ho nebudou moct legálně koupit?",
@@ -934,7 +1060,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-17T15:28:42.542767+00:00",
-      "last_seen": "2026-12-17T15:28:42.542767+00:00"
+      "last_seen": "2026-12-17T20:07:41.893450+00:00"
     }
   ]
 }
