@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:48:04.355693+00:00",
+  "generated_at": "2026-12-19T19:25:18.101844+00:00",
   "sources": [
     "https://denikn.cz/feed",
     "https://denikn.cz/cesko/feed/",
@@ -11,8 +11,8 @@
     "https://denikn.cz/sport/feed",
     "https://denikn.cz/audio/feed"
   ],
-  "count": 3,
-  "total_count": 5097,
+  "count": 4,
+  "total_count": 5098,
   "latest_day": "2026-12-19",
   "categories": [
     "(Ne)připravené Česko",
@@ -725,6 +725,25 @@
   ],
   "articles": [
     {
+      "title": "Oceán se začal vylévat na pevninu a my jsme to běželi natáčet. Tomáš Krupa natočil film o lidech, kteří se odmítají vzdát domova",
+      "url": "https://denikn.cz/2291665/ocean-se-zacal-vylevat-na-pevninu-a-my-jsme-to-bezeli-natacet-tomas-krupa-natocil-film-o-lidech-kteri-se-odmitaji-vzdat-domova/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2291665-1.mp3",
+      "published": "2026-12-19T15:27:14+00:00",
+      "published_day": "2026-12-19",
+      "categories": [
+        "Kultura",
+        "Lifestyle",
+        "Dokument",
+        "Klimatická krize",
+        "Počasí",
+        "Příroda",
+        "Rozhovory"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-19T19:25:11.928628+00:00",
+      "last_seen": "2026-12-19T19:25:11.928628+00:00"
+    },
+    {
       "title": "Ministr Červený chce zabavené šelmy vozit do zařízení v Indii, které kritizují ochránci zvířat",
       "url": "https://denikn.cz/2528625/cerveny-chce-spolupracovat-se-zachrannym-centrem-v-indii-zarizeni-proveruje-tamni-nejvyssi-soud/",
       "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2528625-4.mp3",
@@ -740,7 +759,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-19T14:47:57.412931+00:00",
-      "last_seen": "2026-12-19T14:47:57.412931+00:00"
+      "last_seen": "2026-12-19T19:25:11.928628+00:00"
     },
     {
       "title": "Příběh J. K. Rowling od „hubené náruče chudoby“ k miliardovým ziskům. Kolik zaplatí za své transfobní výroky?",
@@ -756,7 +775,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-19T14:47:57.412931+00:00",
-      "last_seen": "2026-12-19T14:47:57.412931+00:00"
+      "last_seen": "2026-12-19T19:25:11.928628+00:00"
     },
     {
       "title": "Kdy vánoční tradici opustit, kdy ponechat a proč nad tím vůbec přemýšlet",
@@ -772,7 +791,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-19T14:47:57.412931+00:00",
-      "last_seen": "2026-12-19T14:47:57.412931+00:00"
+      "last_seen": "2026-12-19T19:25:11.928628+00:00"
     }
   ]
 }
