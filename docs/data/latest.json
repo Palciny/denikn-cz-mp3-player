@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T14:57:07.584128+00:00",
+  "generated_at": "2026-12-20T19:41:23.560053+00:00",
   "sources": [
     "https://denikn.cz/feed",
     "https://denikn.cz/cesko/feed/",
@@ -11,8 +11,8 @@
     "https://denikn.cz/sport/feed",
     "https://denikn.cz/audio/feed"
   ],
-  "count": 7,
-  "total_count": 5105,
+  "count": 8,
+  "total_count": 5106,
   "latest_day": "2026-12-20",
   "categories": [
     "(Ne)připravené Česko",
@@ -726,6 +726,22 @@
   ],
   "articles": [
     {
+      "title": "Emoce cizího člověka nepoznáme podle zkřížených paží ani sahání na ucho, říká psycholog Vybíral o neverbální komunikaci",
+      "url": "https://denikn.cz/2294205/emoce-ciziho-cloveka-nepozname-podle-zkrizenych-pazi-ani-sahani-na-ucho-rika-psycholog-vybiral-o-neverbalni-komunikaci/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2294205-1.mp3",
+      "published": "2026-12-20T15:06:18+00:00",
+      "published_day": "2026-12-20",
+      "categories": [
+        "Lifestyle",
+        "Duševní zdraví",
+        "Rodina a vztahy",
+        "Rozhovory"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-20T19:41:15.608666+00:00",
+      "last_seen": "2026-12-20T19:41:15.608666+00:00"
+    },
+    {
       "title": "„Probíhal mezi námi spor.“ Oblíbený brněnský klub Music Lab končí, JAMU mu vypověděla smlouvu",
       "url": "https://denikn.cz/2340583/probihal-mezi-nami-spor-oblibeny-brnensky-klub-music-lab-konci-jamu-mu-vypovedela-najem/",
       "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2340583-1-1.mp3",
@@ -742,7 +758,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-20T14:56:59.936644+00:00",
-      "last_seen": "2026-12-20T14:56:59.936644+00:00"
+      "last_seen": "2026-12-20T19:41:15.608666+00:00"
     },
     {
       "title": "Špetka fyziky, aby vás politici nemohli tak snadno klamat. Jak se bránit raketám",
@@ -757,7 +773,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-20T14:56:59.936644+00:00",
-      "last_seen": "2026-12-20T14:56:59.936644+00:00"
+      "last_seen": "2026-12-20T19:41:15.608666+00:00"
     },
     {
       "title": "Vánoční trhák za moskytiérou. Jak se z Louskáčka stal bizarní folklor (a proč s tím nejde vůbec nic dělat)",
@@ -774,7 +790,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-20T14:56:59.936644+00:00",
-      "last_seen": "2026-12-20T14:56:59.936644+00:00"
+      "last_seen": "2026-12-20T19:41:15.608666+00:00"
     },
     {
       "title": "Zůna chce dát Strnadově firmě zakázku až za 5,5 miliardy bez soutěže. O obchod se přitom hlásil další zájemce",
@@ -792,7 +808,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-20T14:56:59.936644+00:00",
-      "last_seen": "2026-12-20T14:56:59.936644+00:00"
+      "last_seen": "2026-12-20T19:41:15.608666+00:00"
     },
     {
       "title": "Statisíce křesťanů podepsaly petici za zrušení jednoho z nejlepších seriálů roku. Tělo letos nemá konkurenci",
@@ -809,7 +825,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-20T14:56:59.936644+00:00",
-      "last_seen": "2026-12-20T14:56:59.936644+00:00"
+      "last_seen": "2026-12-20T19:41:15.608666+00:00"
     },
     {
       "title": "Byty plné pokojovek a kavárny s dobrou wifi. Co zbyde mileniálům, když odstraníte všechny filtry?",
@@ -826,7 +842,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-20T14:56:59.936644+00:00",
-      "last_seen": "2026-12-20T14:56:59.936644+00:00"
+      "last_seen": "2026-12-20T19:41:15.608666+00:00"
     },
     {
       "title": "Škoda nebude „tak strašná“, s pojistkami se nepočítá. Jak Babiš vyjednává o financování ČT a rozhlasu",
@@ -842,7 +858,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-20T14:56:59.936644+00:00",
-      "last_seen": "2026-12-20T14:56:59.936644+00:00"
+      "last_seen": "2026-12-20T19:41:15.608666+00:00"
     }
   ]
 }
