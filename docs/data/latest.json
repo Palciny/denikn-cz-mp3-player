@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:25:18.101844+00:00",
+  "generated_at": "2026-12-20T14:57:07.584128+00:00",
   "sources": [
     "https://denikn.cz/feed",
     "https://denikn.cz/cesko/feed/",
@@ -11,9 +11,9 @@
     "https://denikn.cz/sport/feed",
     "https://denikn.cz/audio/feed"
   ],
-  "count": 4,
-  "total_count": 5098,
-  "latest_day": "2026-12-19",
+  "count": 7,
+  "total_count": 5105,
+  "latest_day": "2026-12-20",
   "categories": [
     "(Ne)připravené Česko",
     "17. listopad",
@@ -391,6 +391,7 @@
     "Životní prostředí"
   ],
   "published_days": [
+    "2026-12-20",
     "2026-12-19",
     "2026-12-18",
     "2026-12-17",
@@ -725,73 +726,123 @@
   ],
   "articles": [
     {
-      "title": "Oceán se začal vylévat na pevninu a my jsme to běželi natáčet. Tomáš Krupa natočil film o lidech, kteří se odmítají vzdát domova",
-      "url": "https://denikn.cz/2291665/ocean-se-zacal-vylevat-na-pevninu-a-my-jsme-to-bezeli-natacet-tomas-krupa-natocil-film-o-lidech-kteri-se-odmitaji-vzdat-domova/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2291665-1.mp3",
-      "published": "2026-12-19T15:27:14+00:00",
-      "published_day": "2026-12-19",
-      "categories": [
-        "Kultura",
-        "Lifestyle",
-        "Dokument",
-        "Klimatická krize",
-        "Počasí",
-        "Příroda",
-        "Rozhovory"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-19T19:25:11.928628+00:00",
-      "last_seen": "2026-12-19T19:25:11.928628+00:00"
-    },
-    {
-      "title": "Ministr Červený chce zabavené šelmy vozit do zařízení v Indii, které kritizují ochránci zvířat",
-      "url": "https://denikn.cz/2528625/cerveny-chce-spolupracovat-se-zachrannym-centrem-v-indii-zarizeni-proveruje-tamni-nejvyssi-soud/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2528625-4.mp3",
-      "published": "2026-12-19T08:31:27+00:00",
-      "published_day": "2026-12-19",
+      "title": "„Probíhal mezi námi spor.“ Oblíbený brněnský klub Music Lab končí, JAMU mu vypověděla smlouvu",
+      "url": "https://denikn.cz/2340583/probihal-mezi-nami-spor-oblibeny-brnensky-klub-music-lab-konci-jamu-mu-vypovedela-najem/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2340583-1-1.mp3",
+      "published": "2026-12-20T11:35:47+00:00",
+      "published_day": "2026-12-20",
       "categories": [
         "Česko",
-        "Indie",
-        "Motoristé sobě",
-        "Vláda Andreje Babiše",
-        "Životní prostředí",
-        "Zvířata"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-19T14:47:57.412931+00:00",
-      "last_seen": "2026-12-19T19:25:11.928628+00:00"
-    },
-    {
-      "title": "Příběh J. K. Rowling od „hubené náruče chudoby“ k miliardovým ziskům. Kolik zaplatí za své transfobní výroky?",
-      "url": "https://denikn.cz/2284128/pribeh-j-k-rowling-od-hubene-naruce-chudoby-k-miliardovym-ziskum-kolik-zaplati-za-sve-transfobni-vyroky/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2284128-1.mp3",
-      "published": "2026-12-19T05:30:00+00:00",
-      "published_day": "2026-12-19",
-      "categories": [
         "Kultura",
-        "Literatura",
-        "Newsletter live!",
-        "Televize"
+        "Brno",
+        "Hudba",
+        "Kulturní provoz",
+        "Regiony",
+        "Školství"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-19T14:47:57.412931+00:00",
-      "last_seen": "2026-12-19T19:25:11.928628+00:00"
+      "first_seen": "2026-12-20T14:56:59.936644+00:00",
+      "last_seen": "2026-12-20T14:56:59.936644+00:00"
     },
     {
-      "title": "Kdy vánoční tradici opustit, kdy ponechat a proč nad tím vůbec přemýšlet",
-      "url": "https://denikn.cz/2362158/kdy-vanocni-tradici-opustit-kdy-ponechat-a-proc-nad-tim-vubec-premyslet/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2362158-1-2.mp3",
-      "published": "2026-12-19T05:00:00+00:00",
-      "published_day": "2026-12-19",
+      "title": "Špetka fyziky, aby vás politici nemohli tak snadno klamat. Jak se bránit raketám",
+      "url": "https://denikn.cz/2273898/spetka-fyziky-aby-vas-politici-nemohli-tak-snadno-klamat-jak-se-branit-raketam/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2273898-1.mp3",
+      "published": "2026-12-20T10:11:09+00:00",
+      "published_day": "2026-12-20",
       "categories": [
-        "Kontext N",
-        "Rodina a vztahy",
-        "Rozhovory",
+        "Česko",
+        "Andrej Babiš",
+        "Armáda ČR"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-20T14:56:59.936644+00:00",
+      "last_seen": "2026-12-20T14:56:59.936644+00:00"
+    },
+    {
+      "title": "Vánoční trhák za moskytiérou. Jak se z Louskáčka stal bizarní folklor (a proč s tím nejde vůbec nic dělat)",
+      "url": "https://denikn.cz/2348981/vanocni-trhak-za-moskytierou-jak-se-z-louskacka-stal-bizarni-folklor-a-proc-s-tim-nejde-vubec-nic-delat/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2348981-1.mp3",
+      "published": "2026-12-20T09:00:00+00:00",
+      "published_day": "2026-12-20",
+      "categories": [
+        "Komentáře",
+        "Kultura",
+        "Divadlo",
+        "Tanec",
         "Vánoce"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-19T14:47:57.412931+00:00",
-      "last_seen": "2026-12-19T19:25:11.928628+00:00"
+      "first_seen": "2026-12-20T14:56:59.936644+00:00",
+      "last_seen": "2026-12-20T14:56:59.936644+00:00"
+    },
+    {
+      "title": "Zůna chce dát Strnadově firmě zakázku až za 5,5 miliardy bez soutěže. O obchod se přitom hlásil další zájemce",
+      "url": "https://denikn.cz/2293588/zuna-chce-dat-strnadove-firme-zakazku-az-za-55-miliardy-bez-souteze-o-obchod-se-pritom-hlasil-dalsi-zajemce/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2293588-2.mp3",
+      "published": "2026-12-20T08:03:55+00:00",
+      "published_day": "2026-12-20",
+      "categories": [
+        "Česko",
+        "Armáda ČR",
+        "Byznys",
+        "Investigativa",
+        "SPD",
+        "Vláda Andreje Babiše"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-20T14:56:59.936644+00:00",
+      "last_seen": "2026-12-20T14:56:59.936644+00:00"
+    },
+    {
+      "title": "Statisíce křesťanů podepsaly petici za zrušení jednoho z nejlepších seriálů roku. Tělo letos nemá konkurenci",
+      "url": "https://denikn.cz/2304765/statisice-krestanu-podepsaly-petici-za-zruseni-jednoho-z-nejlepsich-serialu-roku-telo-letos-nema-konkurenci/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2304765-2.mp3",
+      "published": "2026-12-20T05:30:00+00:00",
+      "published_day": "2026-12-20",
+      "categories": [
+        "Kultura",
+        "Náboženství",
+        "Plevel",
+        "Rodina a vztahy",
+        "Televize"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-20T14:56:59.936644+00:00",
+      "last_seen": "2026-12-20T14:56:59.936644+00:00"
+    },
+    {
+      "title": "Byty plné pokojovek a kavárny s dobrou wifi. Co zbyde mileniálům, když odstraníte všechny filtry?",
+      "url": "https://denikn.cz/2271135/monstery-designove-byty-a-dokonalost-z-instagramu-co-zbyde-milenialum-kdyz-odstranite-vsechny-filtry/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2271135-2.mp3",
+      "published": "2026-12-20T05:30:00+00:00",
+      "published_day": "2026-12-20",
+      "categories": [
+        "Kultura",
+        "Literatura",
+        "Rodina a vztahy",
+        "Sociální sítě",
+        "Trh práce"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-20T14:56:59.936644+00:00",
+      "last_seen": "2026-12-20T14:56:59.936644+00:00"
+    },
+    {
+      "title": "Škoda nebude „tak strašná“, s pojistkami se nepočítá. Jak Babiš vyjednává o financování ČT a rozhlasu",
+      "url": "https://denikn.cz/2291821/skoda-nebude-tak-strasna-s-pojistkami-se-nepocita-jak-babis-vyjednava-o-financovani-ct-a-rozhlasu/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2291821-1.mp3",
+      "published": "2026-12-20T05:00:00+00:00",
+      "published_day": "2026-12-20",
+      "categories": [
+        "Česko",
+        "Média",
+        "Veřejnoprávní média",
+        "Vláda Andreje Babiše"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-20T14:56:59.936644+00:00",
+      "last_seen": "2026-12-20T14:56:59.936644+00:00"
     }
   ]
 }
