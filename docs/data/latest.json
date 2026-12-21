@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:41:23.560053+00:00",
+  "generated_at": "2026-12-21T18:21:27.987946+00:00",
   "sources": [
     "https://denikn.cz/feed",
     "https://denikn.cz/cesko/feed/",
@@ -11,9 +11,9 @@
     "https://denikn.cz/sport/feed",
     "https://denikn.cz/audio/feed"
   ],
-  "count": 8,
-  "total_count": 5106,
-  "latest_day": "2026-12-20",
+  "count": 17,
+  "total_count": 5123,
+  "latest_day": "2026-12-21",
   "categories": [
     "(Ne)připravené Česko",
     "17. listopad",
@@ -368,6 +368,7 @@
     "Zimní sporty",
     "Zkušenosti českých rodičů",
     "Zlínský kraj",
+    "Zneužívání v církvi",
     "Zpravodajské služby",
     "Zvířata",
     "Zákulisí moci",
@@ -391,6 +392,7 @@
     "Životní prostředí"
   ],
   "published_days": [
+    "2026-12-21",
     "2026-12-20",
     "2026-12-19",
     "2026-12-18",
@@ -726,139 +728,277 @@
   ],
   "articles": [
     {
-      "title": "Emoce cizího člověka nepoznáme podle zkřížených paží ani sahání na ucho, říká psycholog Vybíral o neverbální komunikaci",
-      "url": "https://denikn.cz/2294205/emoce-ciziho-cloveka-nepozname-podle-zkrizenych-pazi-ani-sahani-na-ucho-rika-psycholog-vybiral-o-neverbalni-komunikaci/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2294205-1.mp3",
-      "published": "2026-12-20T15:06:18+00:00",
-      "published_day": "2026-12-20",
-      "categories": [
-        "Lifestyle",
-        "Duševní zdraví",
-        "Rodina a vztahy",
-        "Rozhovory"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-20T19:41:15.608666+00:00",
-      "last_seen": "2026-12-20T19:41:15.608666+00:00"
-    },
-    {
-      "title": "„Probíhal mezi námi spor.“ Oblíbený brněnský klub Music Lab končí, JAMU mu vypověděla smlouvu",
-      "url": "https://denikn.cz/2340583/probihal-mezi-nami-spor-oblibeny-brnensky-klub-music-lab-konci-jamu-mu-vypovedela-najem/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2340583-1-1.mp3",
-      "published": "2026-12-20T11:35:47+00:00",
-      "published_day": "2026-12-20",
-      "categories": [
-        "Česko",
-        "Kultura",
-        "Brno",
-        "Hudba",
-        "Kulturní provoz",
-        "Regiony",
-        "Školství"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-20T14:56:59.936644+00:00",
-      "last_seen": "2026-12-20T19:41:15.608666+00:00"
-    },
-    {
-      "title": "Špetka fyziky, aby vás politici nemohli tak snadno klamat. Jak se bránit raketám",
-      "url": "https://denikn.cz/2273898/spetka-fyziky-aby-vas-politici-nemohli-tak-snadno-klamat-jak-se-branit-raketam/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2273898-1.mp3",
-      "published": "2026-12-20T10:11:09+00:00",
-      "published_day": "2026-12-20",
-      "categories": [
-        "Česko",
-        "Andrej Babiš",
-        "Armáda ČR"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-20T14:56:59.936644+00:00",
-      "last_seen": "2026-12-20T19:41:15.608666+00:00"
-    },
-    {
-      "title": "Vánoční trhák za moskytiérou. Jak se z Louskáčka stal bizarní folklor (a proč s tím nejde vůbec nic dělat)",
-      "url": "https://denikn.cz/2348981/vanocni-trhak-za-moskytierou-jak-se-z-louskacka-stal-bizarni-folklor-a-proc-s-tim-nejde-vubec-nic-delat/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2348981-1.mp3",
-      "published": "2026-12-20T09:00:00+00:00",
-      "published_day": "2026-12-20",
+      "title": "Pointa N: Je mimo mísu Babiš, nebo odvolaný šéf kyberúřadu?",
+      "url": "https://denikn.cz/2530525/pointa-n-je-mimo-misu-babis-nebo-odvolany-sef-kyberuradu/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2530525-1.mp3",
+      "published": "2026-12-21T17:14:13+00:00",
+      "published_day": "2026-12-21",
       "categories": [
         "Komentáře",
-        "Kultura",
-        "Divadlo",
-        "Tanec",
-        "Vánoce"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-20T14:56:59.936644+00:00",
-      "last_seen": "2026-12-20T19:41:15.608666+00:00"
-    },
-    {
-      "title": "Zůna chce dát Strnadově firmě zakázku až za 5,5 miliardy bez soutěže. O obchod se přitom hlásil další zájemce",
-      "url": "https://denikn.cz/2293588/zuna-chce-dat-strnadove-firme-zakazku-az-za-55-miliardy-bez-souteze-o-obchod-se-pritom-hlasil-dalsi-zajemce/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2293588-2.mp3",
-      "published": "2026-12-20T08:03:55+00:00",
-      "published_day": "2026-12-20",
-      "categories": [
-        "Česko",
-        "Armáda ČR",
-        "Byznys",
-        "Investigativa",
-        "SPD",
-        "Vláda Andreje Babiše"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-20T14:56:59.936644+00:00",
-      "last_seen": "2026-12-20T19:41:15.608666+00:00"
-    },
-    {
-      "title": "Statisíce křesťanů podepsaly petici za zrušení jednoho z nejlepších seriálů roku. Tělo letos nemá konkurenci",
-      "url": "https://denikn.cz/2304765/statisice-krestanu-podepsaly-petici-za-zruseni-jednoho-z-nejlepsich-serialu-roku-telo-letos-nema-konkurenci/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2304765-2.mp3",
-      "published": "2026-12-20T05:30:00+00:00",
-      "published_day": "2026-12-20",
-      "categories": [
-        "Kultura",
-        "Náboženství",
-        "Plevel",
-        "Rodina a vztahy",
-        "Televize"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-20T14:56:59.936644+00:00",
-      "last_seen": "2026-12-20T19:41:15.608666+00:00"
-    },
-    {
-      "title": "Byty plné pokojovek a kavárny s dobrou wifi. Co zbyde mileniálům, když odstraníte všechny filtry?",
-      "url": "https://denikn.cz/2271135/monstery-designove-byty-a-dokonalost-z-instagramu-co-zbyde-milenialum-kdyz-odstranite-vsechny-filtry/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2271135-2.mp3",
-      "published": "2026-12-20T05:30:00+00:00",
-      "published_day": "2026-12-20",
-      "categories": [
-        "Kultura",
-        "Literatura",
-        "Rodina a vztahy",
-        "Sociální sítě",
-        "Trh práce"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-20T14:56:59.936644+00:00",
-      "last_seen": "2026-12-20T19:41:15.608666+00:00"
-    },
-    {
-      "title": "Škoda nebude „tak strašná“, s pojistkami se nepočítá. Jak Babiš vyjednává o financování ČT a rozhlasu",
-      "url": "https://denikn.cz/2291821/skoda-nebude-tak-strasna-s-pojistkami-se-nepocita-jak-babis-vyjednava-o-financovani-ct-a-rozhlasu/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2291821-1.mp3",
-      "published": "2026-12-20T05:00:00+00:00",
-      "published_day": "2026-12-20",
-      "categories": [
-        "Česko",
-        "Média",
+        "Hackeři a kyberbezpečnost",
+        "Názor",
+        "Pointa N",
         "Veřejnoprávní média",
         "Vláda Andreje Babiše"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-20T14:56:59.936644+00:00",
-      "last_seen": "2026-12-20T19:41:15.608666+00:00"
+      "first_seen": "2026-12-21T18:21:18.440844+00:00",
+      "last_seen": "2026-12-21T18:21:18.440844+00:00"
+    },
+    {
+      "title": "Dva Rusové se chlubí vražděním leteckými pumami. Touha po slávě zatmívá pud sebezáchovy",
+      "url": "https://denikn.cz/2529995/dva-rusove-se-chlubi-vrazdenim-leteckymi-pumami-touha-po-slave-zatmiva-pud-sebezachovy/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2529995-1.mp3",
+      "published": "2026-12-21T16:41:22+00:00",
+      "published_day": "2026-12-21",
+      "categories": [
+        "Svět",
+        "Ruská válka na Ukrajině",
+        "Rusko",
+        "Ukrajina"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-21T18:21:18.440844+00:00",
+      "last_seen": "2026-12-21T18:21:18.440844+00:00"
+    },
+    {
+      "title": "Ve Finsku Wolt musí za pracovníky platit odvody. V Česku se nic nemění",
+      "url": "https://denikn.cz/2529934/ve-finsku-wolt-musi-za-pracovniky-platit-odvody-v-cesku-se-nic-nemeni/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2529934-1.mp3",
+      "published": "2026-12-21T16:03:08+00:00",
+      "published_day": "2026-12-21",
+      "categories": [
+        "Ekonomika",
+        "Byznys",
+        "Trh práce",
+        "Veřejné finance"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-21T18:21:18.440844+00:00",
+      "last_seen": "2026-12-21T18:21:18.440844+00:00"
+    },
+    {
+      "title": "„Našeho skvělého pana faráře nebude nikdo dehonestovat.“ Režisér Látal natočil film o sexuálním zneužívání v církvi",
+      "url": "https://denikn.cz/2289638/naseho-skveleho-pana-farare-nebude-nikdo-dehonestovat-reziser-latal-natocil-film-o-sexualnim-zneuzivani-v-cirkvi/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2289638-1.mp3",
+      "published": "2026-12-21T15:20:40+00:00",
+      "published_day": "2026-12-21",
+      "categories": [
+        "Česko",
+        "Kultura",
+        "Rozhovory",
+        "Film",
+        "Lidská práva",
+        "Náboženství",
+        "Publicistika",
+        "Zneužívání v církvi"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-21T18:21:18.440844+00:00",
+      "last_seen": "2026-12-21T18:21:18.440844+00:00"
+    },
+    {
+      "title": "Stromek špičkou dolů a rituály proti zlým silám. Jak se proměňovaly vánoční zvyky",
+      "url": "https://denikn.cz/2529909/stromek-spickou-dolu-a-ritualy-proti-zlym-silam-jak-se-promenovaly-vanocni-zvyky/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2529909-2.mp3",
+      "published": "2026-12-21T15:03:46+00:00",
+      "published_day": "2026-12-21",
+      "categories": [
+        "Česko",
+        "Lifestyle",
+        "Náboženství"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-21T18:21:18.440844+00:00",
+      "last_seen": "2026-12-21T18:21:18.440844+00:00"
+    },
+    {
+      "title": "Druhý pár očí, nebo nová autorita? Jak se mění lékařské rozhodování, když do něj vstoupí umělá inteligence",
+      "url": "https://denikn.cz/2529682/druhy-par-oci-nebo-nova-autorita-jak-se-meni-lekarske-rozhodovani-kdyz-do-nej-vstoupi-umela-inteligence/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2529682-1.mp3",
+      "published": "2026-12-21T14:44:50+00:00",
+      "published_day": "2026-12-21",
+      "categories": [
+        "Věda",
+        "Umělá inteligence",
+        "Zdravotnictví"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-21T18:21:18.440844+00:00",
+      "last_seen": "2026-12-21T18:21:18.440844+00:00"
+    },
+    {
+      "title": "Odpálilo srbskou továrnu Rusko? Expertka vysvětluje, co by tím Kreml získal",
+      "url": "https://denikn.cz/2530026/odpalilo-srbskou-tovarnu-rusko-expertka-vysvetluje-co-by-tim-kreml-ziskal/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2530026-1-1.mp3",
+      "published": "2026-12-21T14:28:46+00:00",
+      "published_day": "2026-12-21",
+      "categories": [
+        "Svět",
+        "Balkán",
+        "Bezpečnost",
+        "Rozhovory",
+        "Rusko"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-21T18:21:18.440844+00:00",
+      "last_seen": "2026-12-21T18:21:18.440844+00:00"
+    },
+    {
+      "title": "Vláda odvolala šéfa NÚKIB. „Úřad měl být mnohem aktivnější,“ tvrdí Babiš po kyberútoku",
+      "url": "https://denikn.cz/2530306/vlada-odvolala-sefa-nukib-mel-byt-mnohem-aktivnejsi-tvrdi-babis-po-kyberutoku/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2530306-2.mp3",
+      "published": "2026-12-21T13:51:25+00:00",
+      "published_day": "2026-12-21",
+      "categories": [
+        "Česko",
+        "Andrej Babiš",
+        "Hackeři a kyberbezpečnost",
+        "Vláda Andreje Babiše"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-21T18:21:18.440844+00:00",
+      "last_seen": "2026-12-21T18:21:18.440844+00:00"
+    },
+    {
+      "title": "Policie chce doklady k penězům na dražbu Soukupových budov. Vyšetřování se protáhne",
+      "url": "https://denikn.cz/2529870/policie-chce-doklady-k-penezum-na-drazbu-soukupovych-budov-vysetrovani-se-protahne/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2529870-1.mp3",
+      "published": "2026-12-21T13:22:39+00:00",
+      "published_day": "2026-12-21",
+      "categories": [
+        "Česko",
+        "Investigativa",
+        "Praha",
+        "Zákulisí moci"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-21T18:21:18.440844+00:00",
+      "last_seen": "2026-12-21T18:21:18.440844+00:00"
+    },
+    {
+      "title": "OSN bude po desetiletích bez generálního tajemníka. USA a Rusko se spojily proti favoritce",
+      "url": "https://denikn.cz/2530153/osn-bude-po-desetiletich-bez-generalniho-tajemnika-usa-a-rusko-se-spojily-proti-favoritce/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2530153-1.mp3",
+      "published": "2026-12-21T13:15:02+00:00",
+      "published_day": "2026-12-21",
+      "categories": [
+        "Svět"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-21T18:21:18.440844+00:00",
+      "last_seen": "2026-12-21T18:21:18.440844+00:00"
+    },
+    {
+      "title": "Nové pozice, méně rutiny a větší důraz na duševní zdraví. Jak se příští rok promění práce v českých firmách?",
+      "url": "https://denikn.cz/2284541/nove-pozice-mene-rutiny-a-vetsi-duraz-na-dusevni-zdravi-jak-se-pristi-rok-promeni-prace-v-ceskych-firmach/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2284541-1.mp3",
+      "published": "2026-12-21T11:49:32+00:00",
+      "published_day": "2026-12-21",
+      "categories": [
+        "Ekonomika",
+        "Trh práce"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-21T18:21:18.440844+00:00",
+      "last_seen": "2026-12-21T18:21:18.440844+00:00"
+    },
+    {
+      "title": "Faustové Putinova Ruska. Jakou cenu má blízkost k moci?",
+      "url": "https://denikn.cz/2529856/faustove-putinova-ruska-jakou-cenu-ma-blizkost-k-moci/",
+      "mp3_url": "https://static.novydenik.com/2026/12/rASPOL-21-12-full.mp3",
+      "published": "2026-12-21T11:21:12+00:00",
+      "published_day": "2026-12-21",
+      "categories": [
+        "Audio",
+        "Podcast Romancov & spol.",
+        "Podcasty N",
+        "Romancov & spol.",
+        "Ruská válka na Ukrajině",
+        "Rusko",
+        "Vladimir Putin"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-21T18:21:18.440844+00:00",
+      "last_seen": "2026-12-21T18:21:18.440844+00:00"
+    },
+    {
+      "title": "Konzervativci vypískali Vance. Ten zkouší novou strategii. Trumpův svět (701.–703. den)",
+      "url": "https://denikn.cz/2529809/konzervativci-vypiskali-vance-ten-zkousi-novou-strategii-trumpuv-svet-701-703-den/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2529809-1-1.mp3",
+      "published": "2026-12-21T10:10:25+00:00",
+      "published_day": "2026-12-21",
+      "categories": [
+        "Komentáře",
+        "Svět",
+        "Donald Trump",
+        "Newsletter Trumpův svět"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-21T18:21:18.440844+00:00",
+      "last_seen": "2026-12-21T18:21:18.440844+00:00"
+    },
+    {
+      "title": "TikToku nemůžeme podléhat. Doobjednáte zboží a za měsíc už virál nebude, říká ředitel drogerie DM",
+      "url": "https://denikn.cz/2288696/tiktoku-nemuzeme-podlehat-doobjednate-zbozi-a-za-mesic-uz-viral-nebude-rika-reditel-drogerie-dm/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2288696-1.mp3",
+      "published": "2026-12-21T09:25:10+00:00",
+      "published_day": "2026-12-21",
+      "categories": [
+        "Ekonomika",
+        "Byznys",
+        "Rozhovory",
+        "Trh práce"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-21T18:21:18.440844+00:00",
+      "last_seen": "2026-12-21T18:21:18.440844+00:00"
+    },
+    {
+      "title": "Blade Runner 2099 za hodně vděčí Praze a Čechům, příběhově ale bohužel za předchůdci zaostává",
+      "url": "https://denikn.cz/2528870/blade-runner-2099-za-skvely-vizual-vdeci-praze-a-cechum-pribehove-ale-bohuzel-za-predchudci-zaostava/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2528870-1.mp3",
+      "published": "2026-12-21T05:30:00+00:00",
+      "published_day": "2026-12-21",
+      "categories": [
+        "Kultura",
+        "Televize"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-21T18:21:18.440844+00:00",
+      "last_seen": "2026-12-21T18:21:18.440844+00:00"
+    },
+    {
+      "title": "Co nás ještě zvedne ze židle?",
+      "url": "https://denikn.cz/2314907/co-nas-jeste-zvedne-ze-zidle/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2314907-1.mp3",
+      "published": "2026-12-21T05:04:13+00:00",
+      "published_day": "2026-12-21",
+      "categories": [
+        "Komentáře",
+        "Názor",
+        "Německo"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-21T18:21:18.440844+00:00",
+      "last_seen": "2026-12-21T18:21:18.440844+00:00"
+    },
+    {
+      "title": "Kellnerová přesouvá podíly za miliardy z PPF mimo rodinný holding",
+      "url": "https://denikn.cz/2293370/kellnerova-presouva-podily-za-miliardy-z-ppf-mimo-rodinny-holding/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2293370-1.mp3",
+      "published": "2026-12-21T05:02:20+00:00",
+      "published_day": "2026-12-21",
+      "categories": [
+        "Ekonomika",
+        "Byznys",
+        "Investigativa",
+        "Renáta Kellnerová",
+        "Zákulisí moci"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-21T18:21:18.440844+00:00",
+      "last_seen": "2026-12-21T18:21:18.440844+00:00"
     }
   ]
 }
