@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:59:43.637745+00:00",
+  "generated_at": "2026-12-24T21:04:02.736342+00:00",
   "sources": [
     "https://denikn.cz/feed",
     "https://denikn.cz/cesko/feed/",
@@ -11,8 +11,8 @@
     "https://denikn.cz/sport/feed",
     "https://denikn.cz/audio/feed"
   ],
-  "count": 2,
-  "total_count": 5176,
+  "count": 4,
+  "total_count": 5178,
   "latest_day": "2026-12-24",
   "categories": [
     "(Ne)připravené Česko",
@@ -731,6 +731,39 @@
   ],
   "articles": [
     {
+      "title": "Nová štědrovečerní pohádka Krakonoš a básník: Hoď tam sojku a loupežníky, jsou přece Vánoce",
+      "url": "https://denikn.cz/2293061/nova-stedrovecerni-pohadka-krakonos-a-basnik-hod-tam-sojku-a-loupezniky-jsou-prece-vanoce/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2293061-1.mp3",
+      "published": "2026-12-24T20:06:37+00:00",
+      "published_day": "2026-12-24",
+      "categories": [
+        "Kultura",
+        "Televize",
+        "Vánoce"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-24T21:03:54.655119+00:00",
+      "last_seen": "2026-12-24T21:03:54.655119+00:00"
+    },
+    {
+      "title": "„Pomáhá nám to nějak si poskládat život.“ Jak váleční uprchlíci pomocí divadla oživují obávané místo",
+      "url": "https://denikn.cz/2530280/pomaha-nam-to-nejak-si-poskladat-zivot-jak-valecni-uprchlici-pomoci-divadla-ozivuji-obavane-misto/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2530280-1.mp3",
+      "published": "2026-12-24T17:08:46+00:00",
+      "published_day": "2026-12-24",
+      "categories": [
+        "Česko",
+        "Kultura",
+        "Brno",
+        "Jihomoravský kraj",
+        "Regiony",
+        "Ruská válka na Ukrajině"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-24T21:03:54.655119+00:00",
+      "last_seen": "2026-12-24T21:03:54.655119+00:00"
+    },
+    {
       "title": "Chceme zpátky tradiční rodinu, ale málokdo se ptá, zda lidem takový život vůbec vyhovoval, říká historička",
       "url": "https://denikn.cz/2531367/chceme-zpatky-tradicni-rodinu-ale-malokdo-se-pta-zda-lidem-takovy-zivot-vubec-vyhovoval-rika-historicka/",
       "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2531367-1.mp3",
@@ -745,7 +778,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-24T15:59:33.850711+00:00",
-      "last_seen": "2026-12-24T15:59:33.850711+00:00"
+      "last_seen": "2026-12-24T21:03:54.655119+00:00"
     },
     {
       "title": "Jsem vřískající pasáček vepřů, říká herec a písničkář Vladimír Javorský",
@@ -763,7 +796,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-24T15:59:33.850711+00:00",
-      "last_seen": "2026-12-24T15:59:33.850711+00:00"
+      "last_seen": "2026-12-24T21:03:54.655119+00:00"
     }
   ]
 }
