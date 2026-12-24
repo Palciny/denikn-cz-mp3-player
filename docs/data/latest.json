@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:05:22.879633+00:00",
+  "generated_at": "2026-12-24T15:59:43.637745+00:00",
   "sources": [
     "https://denikn.cz/feed",
     "https://denikn.cz/cesko/feed/",
@@ -11,9 +11,9 @@
     "https://denikn.cz/sport/feed",
     "https://denikn.cz/audio/feed"
   ],
-  "count": 13,
-  "total_count": 5168,
-  "latest_day": "2026-12-23",
+  "count": 2,
+  "total_count": 5176,
+  "latest_day": "2026-12-24",
   "categories": [
     "(Ne)připravené Česko",
     "17. listopad",
@@ -392,6 +392,7 @@
     "Životní prostředí"
   ],
   "published_days": [
+    "2026-12-24",
     "2026-12-23",
     "2026-12-22",
     "2026-12-21",
@@ -730,212 +731,39 @@
   ],
   "articles": [
     {
-      "title": "Chtěla jít na čtyři hodiny do práce. Češi jí začali vysvětlovat smysl mateřství",
-      "url": "https://denikn.cz/2532450/chtela-jit-na-ctyri-hodiny-do-prace-cesi-ji-zacali-vysvetlovat-smysl-materstvi/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2532450-1.mp3",
-      "published": "2026-12-23T15:05:57+00:00",
-      "published_day": "2026-12-23",
+      "title": "Chceme zpátky tradiční rodinu, ale málokdo se ptá, zda lidem takový život vůbec vyhovoval, říká historička",
+      "url": "https://denikn.cz/2531367/chceme-zpatky-tradicni-rodinu-ale-malokdo-se-pta-zda-lidem-takovy-zivot-vubec-vyhovoval-rika-historicka/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2531367-1.mp3",
+      "published": "2026-12-24T07:53:55+00:00",
+      "published_day": "2026-12-24",
       "categories": [
-        "Česko",
-        "Ekonomika",
-        "Rozhovory",
+        "Historie",
+        "Lifestyle",
+        "Publicistika",
         "Rodina a vztahy",
-        "Trh práce"
+        "Rozhovory"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-23T16:05:14.795806+00:00",
-      "last_seen": "2026-12-23T16:05:14.795806+00:00"
+      "first_seen": "2026-12-24T15:59:33.850711+00:00",
+      "last_seen": "2026-12-24T15:59:33.850711+00:00"
     },
     {
-      "title": "Srbskou továrnu zřejmě odpálily ruské drony. Útoky se ještě zhorší, míní experti",
-      "url": "https://denikn.cz/2532389/srbskou-tovarnu-zrejme-odpalily-ruske-drony-utoky-se-jeste-zhorsi-mini-experti/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2532389-1.mp3",
-      "published": "2026-12-23T15:00:46+00:00",
-      "published_day": "2026-12-23",
-      "categories": [
-        "Svět",
-        "Balkán",
-        "Bezpečnost",
-        "Rusko"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-23T16:05:14.795806+00:00",
-      "last_seen": "2026-12-23T16:05:14.795806+00:00"
-    },
-    {
-      "title": "Vojáci OSN v Libanonu končí, válka ne. Reportáž z jihu země, který se loučí s modrými přilbami",
-      "url": "https://denikn.cz/2532303/vojaci-osn-v-libanonu-konci-valka-ne-reportaz-z-jihu-zeme-ktery-se-louci-s-modrymi-prilbami/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2532303-1.mp3",
-      "published": "2026-12-23T14:47:10+00:00",
-      "published_day": "2026-12-23",
-      "categories": [
-        "Svět",
-        "Analýza",
-        "Arabský svět",
-        "Blízký východ",
-        "Izrael",
-        "Reportáž"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-23T16:05:14.795806+00:00",
-      "last_seen": "2026-12-23T16:05:14.795806+00:00"
-    },
-    {
-      "title": "„Ředitel nás nepřesvědčil.“ Chudárkovi podřízení kritizují výsledky jednání s Babišem",
-      "url": "https://denikn.cz/2531876/reditel-nas-nepresvedcil-chudarkovi-podrizeni-kritizuji-vysledky-jednani-s-babisem/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2531876-1.mp3",
-      "published": "2026-12-23T13:07:39+00:00",
-      "published_day": "2026-12-23",
-      "categories": [
-        "Česko",
-        "Andrej Babiš",
-        "Média",
-        "Veřejnoprávní média",
-        "Vláda Andreje Babiše"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-23T16:05:14.795806+00:00",
-      "last_seen": "2026-12-23T16:05:14.795806+00:00"
-    },
-    {
-      "title": "Britský král jede na půl plynu. Opouští některé tradice monarchie, rodinných se snaží držet",
-      "url": "https://denikn.cz/2532522/britsky-kral-jede-na-pul-plynu-opousti-nektere-tradice-monarchie-rodinnych-se-snazi-drzet/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2532522-1.mp3",
-      "published": "2026-12-23T12:31:31+00:00",
-      "published_day": "2026-12-23",
-      "categories": [
-        "Svět",
-        "Británie"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-23T16:05:14.795806+00:00",
-      "last_seen": "2026-12-23T16:05:14.795806+00:00"
-    },
-    {
-      "title": "V Číně zemřela žena na MERS. Virus je ve srovnání s covidem méně nakažlivý, zato smrtelnější",
-      "url": "https://denikn.cz/2532343/v-cine-zemrela-zena-na-mers-virus-je-ve-srovnani-s-covidem-mene-nakazlivy-zato-smrtelnejsi/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2532343-1.mp3",
-      "published": "2026-12-23T11:45:21+00:00",
-      "published_day": "2026-12-23",
-      "categories": [
-        "Svět",
-        "Věda",
-        "Čína",
-        "Zdraví"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-23T16:05:14.795806+00:00",
-      "last_seen": "2026-12-23T16:05:14.795806+00:00"
-    },
-    {
-      "title": "Brad Pitt, David Fincher a Quentin Tarantino vytvořili společný (ne)zdar s Cliffem Boothem",
-      "url": "https://denikn.cz/2531537/brad-pitt-david-fincher-a-quentin-tarantino-vytvorili-spolecny-nezdar-s-cliffem-boothem/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2531537-1.mp3",
-      "published": "2026-12-23T10:25:02+00:00",
-      "published_day": "2026-12-23",
+      "title": "Jsem vřískající pasáček vepřů, říká herec a písničkář Vladimír Javorský",
+      "url": "https://denikn.cz/2284727/jsem-vriskajici-pasacek-vepru-rika-herec-a-pisnickar-vladimir-javorsky/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2284727-1.mp3",
+      "published": "2026-12-24T05:30:00+00:00",
+      "published_day": "2026-12-24",
       "categories": [
         "Kultura",
-        "Film",
-        "Televize"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-23T16:05:14.795806+00:00",
-      "last_seen": "2026-12-23T16:05:14.795806+00:00"
-    },
-    {
-      "title": "Rekordně slabý americký Kongres skončil. Prezident mezitím přijal Eizenkota. Trumpův svět (705. den)",
-      "url": "https://denikn.cz/2532356/rekordne-slaby-americky-kongres-skoncil-prezident-mezitim-prijal-eizenkota-trumpuv-svet-705-den/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2532356-1-1.mp3",
-      "published": "2026-12-23T10:24:16+00:00",
-      "published_day": "2026-12-23",
-      "categories": [
-        "Komentáře",
-        "Svět",
-        "Donald Trump",
-        "Newsletter Trumpův svět",
-        "USA"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-23T16:05:14.795806+00:00",
-      "last_seen": "2026-12-23T16:05:14.795806+00:00"
-    },
-    {
-      "title": "Lidé nejvíce litovali času stráveného na sociálních sítích. Jsou to prázdné kalorie internetu, říká psycholog",
-      "url": "https://denikn.cz/2529824/lide-nejvice-litovali-casu-straveneho-na-socialnich-sitich-jsou-to-prazdne-kalorie-internetu-rika-psycholog/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2529824-1.mp3",
-      "published": "2026-12-23T09:00:00+00:00",
-      "published_day": "2026-12-23",
-      "categories": [
         "Lifestyle",
-        "Sociální sítě",
-        "Technologie",
-        "Zdraví"
+        "Divadlo",
+        "Hudba",
+        "Publicistika",
+        "Rozhovory"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-23T16:05:14.795806+00:00",
-      "last_seen": "2026-12-23T16:05:14.795806+00:00"
-    },
-    {
-      "title": "Spolupracovnice Mrázové hájila Tykačův projekt. Spolek, který vede, z něj pak získal miliony",
-      "url": "https://denikn.cz/2531328/spolupracovnice-mrazove-hajila-tykacuv-projekt-spolek-ktery-vede-z-nej-pak-ziskal-miliony/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2531328-1.mp3",
-      "published": "2026-12-23T07:53:00+00:00",
-      "published_day": "2026-12-23",
-      "categories": [
-        "Česko",
-        "Tykačův svět",
-        "Vláda Andreje Babiše"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-23T16:05:14.795806+00:00",
-      "last_seen": "2026-12-23T16:05:14.795806+00:00"
-    },
-    {
-      "title": "„Nemám na jídlo a bydlení a půjčuju si u kamarádek.“ Lidé si Babišovi stěžují na superdávku",
-      "url": "https://denikn.cz/2531862/nemam-na-jidlo-a-bydleni-a-pujcuju-si-u-kamaradek-lide-si-babisovi-stezuji-na-superdavku/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2531862-2.mp3",
-      "published": "2026-12-23T05:12:13+00:00",
-      "published_day": "2026-12-23",
-      "categories": [
-        "Česko",
-        "Ekonomika",
-        "Sociální politika",
-        "Vláda Andreje Babiše",
-        "Vláda Petra Fialy"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-23T16:05:14.795806+00:00",
-      "last_seen": "2026-12-23T16:05:14.795806+00:00"
-    },
-    {
-      "title": "Vyjednat nižší cenu pro koupi bytu je teď snazší. O kolik jsou prodávající ochotni slevit?",
-      "url": "https://denikn.cz/2293372/kupujicim-roste-sance-na-slevu-hlasi-realitaci-kolik-lze-srazit-z-nabizene-ceny-bytu/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2293372-2.mp3",
-      "published": "2026-12-23T05:00:00+00:00",
-      "published_day": "2026-12-23",
-      "categories": [
-        "Ekonomika",
-        "Krize bydlení a nemovitosti",
-        "Osobní finance"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-23T16:05:14.795806+00:00",
-      "last_seen": "2026-12-23T16:05:14.795806+00:00"
-    },
-    {
-      "title": "SpaceX si připsal další historický úspěch: přistál s prvním i druhým stupněm rakety",
-      "url": "https://denikn.cz/2532179/spacex-zapsal-dalsi-historicky-uspech-pri-navratu-zachytil-prvni-i-druhy-stupen-rakety/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2532179-3.mp3",
-      "published": "2026-12-23T01:02:21+00:00",
-      "published_day": "2026-12-23",
-      "categories": [
-        "Věda",
-        "USA",
-        "Vesmír"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-23T16:05:14.795806+00:00",
-      "last_seen": "2026-12-23T16:05:14.795806+00:00"
+      "first_seen": "2026-12-24T15:59:33.850711+00:00",
+      "last_seen": "2026-12-24T15:59:33.850711+00:00"
     }
   ]
 }
