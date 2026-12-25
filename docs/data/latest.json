@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T21:04:02.736342+00:00",
+  "generated_at": "2026-12-25T16:04:16.343467+00:00",
   "sources": [
     "https://denikn.cz/feed",
     "https://denikn.cz/cesko/feed/",
@@ -11,12 +11,13 @@
     "https://denikn.cz/sport/feed",
     "https://denikn.cz/audio/feed"
   ],
-  "count": 4,
-  "total_count": 5178,
-  "latest_day": "2026-12-24",
+  "count": 3,
+  "total_count": 5181,
+  "latest_day": "2026-12-25",
   "categories": [
     "(Ne)připravené Česko",
     "17. listopad",
+    "2026",
     "250 let USA",
     "28. říjen",
     "Afrika",
@@ -392,6 +393,7 @@
     "Životní prostředí"
   ],
   "published_days": [
+    "2026-12-25",
     "2026-12-24",
     "2026-12-23",
     "2026-12-22",
@@ -731,72 +733,55 @@
   ],
   "articles": [
     {
-      "title": "Nová štědrovečerní pohádka Krakonoš a básník: Hoď tam sojku a loupežníky, jsou přece Vánoce",
-      "url": "https://denikn.cz/2293061/nova-stedrovecerni-pohadka-krakonos-a-basnik-hod-tam-sojku-a-loupezniky-jsou-prece-vanoce/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2293061-1.mp3",
-      "published": "2026-12-24T20:06:37+00:00",
-      "published_day": "2026-12-24",
+      "title": "Tati, můžu být ruský voják? O Putinově převýchově s mužem, který vrací domů ukrajinské děti odvezené do Ruska",
+      "url": "https://denikn.cz/2285949/tati-muzu-byt-rusky-vojak-o-putinove-prevychove-s-muzem-ktery-vraci-domu-ukrajinske-deti-odvezene-do-ruska/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2285949-1.mp3",
+      "published": "2026-12-25T12:15:07+00:00",
+      "published_day": "2026-12-25",
       "categories": [
-        "Kultura",
-        "Televize",
-        "Vánoce"
+        "Rozhovory",
+        "Svět",
+        "Ruská válka na Ukrajině",
+        "Rusko",
+        "Ukrajina"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-24T21:03:54.655119+00:00",
-      "last_seen": "2026-12-24T21:03:54.655119+00:00"
+      "first_seen": "2026-12-25T16:04:09.895612+00:00",
+      "last_seen": "2026-12-25T16:04:09.895612+00:00"
     },
     {
-      "title": "„Pomáhá nám to nějak si poskládat život.“ Jak váleční uprchlíci pomocí divadla oživují obávané místo",
-      "url": "https://denikn.cz/2530280/pomaha-nam-to-nejak-si-poskladat-zivot-jak-valecni-uprchlici-pomoci-divadla-ozivuji-obavane-misto/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2530280-1.mp3",
-      "published": "2026-12-24T17:08:46+00:00",
-      "published_day": "2026-12-24",
+      "title": "Deset magazínových rozhovorů roku: fyzioterapeut o bolesti, psycholog o overthinkingu a ornitolog o krmení ptáků",
+      "url": "https://denikn.cz/2293195/deset-magazinovych-rozhovoru-roku-fyzioterapeut-o-bolesti-psycholog-o-overthinkingu-a-ornitolog-o-krmeni-ptaku/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2293195-1.mp3",
+      "published": "2026-12-25T06:00:00+00:00",
+      "published_day": "2026-12-25",
       "categories": [
-        "Česko",
-        "Kultura",
-        "Brno",
-        "Jihomoravský kraj",
-        "Regiony",
-        "Ruská válka na Ukrajině"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-24T21:03:54.655119+00:00",
-      "last_seen": "2026-12-24T21:03:54.655119+00:00"
-    },
-    {
-      "title": "Chceme zpátky tradiční rodinu, ale málokdo se ptá, zda lidem takový život vůbec vyhovoval, říká historička",
-      "url": "https://denikn.cz/2531367/chceme-zpatky-tradicni-rodinu-ale-malokdo-se-pta-zda-lidem-takovy-zivot-vubec-vyhovoval-rika-historicka/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2531367-1.mp3",
-      "published": "2026-12-24T07:53:55+00:00",
-      "published_day": "2026-12-24",
-      "categories": [
-        "Historie",
         "Lifestyle",
+        "Rozhovory",
+        "2026",
+        "Duševní zdraví",
         "Publicistika",
-        "Rodina a vztahy",
-        "Rozhovory"
+        "Sociální sítě",
+        "Zdraví",
+        "Zvířata"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-24T15:59:33.850711+00:00",
-      "last_seen": "2026-12-24T21:03:54.655119+00:00"
+      "first_seen": "2026-12-25T16:04:09.895612+00:00",
+      "last_seen": "2026-12-25T16:04:09.895612+00:00"
     },
     {
-      "title": "Jsem vřískající pasáček vepřů, říká herec a písničkář Vladimír Javorský",
-      "url": "https://denikn.cz/2284727/jsem-vriskajici-pasacek-vepru-rika-herec-a-pisnickar-vladimir-javorsky/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2284727-1.mp3",
-      "published": "2026-12-24T05:30:00+00:00",
-      "published_day": "2026-12-24",
+      "title": "Nová seriálová dobrodružství Harryho Pottera právě dnes startují. Které kontroverze děsí právě vás?",
+      "url": "https://denikn.cz/2283818/novy-harry-potter-je-tady-ktere-kontroverze-desi-prave-vas/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2283818-1.mp3",
+      "published": "2026-12-25T05:30:00+00:00",
+      "published_day": "2026-12-25",
       "categories": [
         "Kultura",
-        "Lifestyle",
-        "Divadlo",
-        "Hudba",
-        "Publicistika",
-        "Rozhovory"
+        "Televize"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-24T15:59:33.850711+00:00",
-      "last_seen": "2026-12-24T21:03:54.655119+00:00"
+      "first_seen": "2026-12-25T16:04:09.895612+00:00",
+      "last_seen": "2026-12-25T16:04:09.895612+00:00"
     }
   ]
 }
