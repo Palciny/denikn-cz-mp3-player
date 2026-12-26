@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:04:16.343467+00:00",
+  "generated_at": "2026-12-26T15:24:15.426151+00:00",
   "sources": [
     "https://denikn.cz/feed",
     "https://denikn.cz/cesko/feed/",
@@ -12,8 +12,8 @@
     "https://denikn.cz/audio/feed"
   ],
   "count": 3,
-  "total_count": 5181,
-  "latest_day": "2026-12-25",
+  "total_count": 5186,
+  "latest_day": "2026-12-26",
   "categories": [
     "(Ne)připravené Česko",
     "17. listopad",
@@ -393,6 +393,7 @@
     "Životní prostředí"
   ],
   "published_days": [
+    "2026-12-26",
     "2026-12-25",
     "2026-12-24",
     "2026-12-23",
@@ -733,55 +734,52 @@
   ],
   "articles": [
     {
-      "title": "Tati, můžu být ruský voják? O Putinově převýchově s mužem, který vrací domů ukrajinské děti odvezené do Ruska",
-      "url": "https://denikn.cz/2285949/tati-muzu-byt-rusky-vojak-o-putinove-prevychove-s-muzem-ktery-vraci-domu-ukrajinske-deti-odvezene-do-ruska/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2285949-1.mp3",
-      "published": "2026-12-25T12:15:07+00:00",
-      "published_day": "2026-12-25",
-      "categories": [
-        "Rozhovory",
-        "Svět",
-        "Ruská válka na Ukrajině",
-        "Rusko",
-        "Ukrajina"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-25T16:04:09.895612+00:00",
-      "last_seen": "2026-12-25T16:04:09.895612+00:00"
-    },
-    {
-      "title": "Deset magazínových rozhovorů roku: fyzioterapeut o bolesti, psycholog o overthinkingu a ornitolog o krmení ptáků",
-      "url": "https://denikn.cz/2293195/deset-magazinovych-rozhovoru-roku-fyzioterapeut-o-bolesti-psycholog-o-overthinkingu-a-ornitolog-o-krmeni-ptaku/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2293195-1.mp3",
-      "published": "2026-12-25T06:00:00+00:00",
-      "published_day": "2026-12-25",
+      "title": "„Speciální ženský protein je jen marketing.“ Nutriční terapeutka Vágnerová rozebírá sedm mýtů o ženském zdraví",
+      "url": "https://denikn.cz/2530136/specialni-zensky-protein-je-jen-marketing-nutricni-terapeutka-vagnerova-rozebira-sedm-mytu-o-zenskem-zdravi/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2530136-1.mp3",
+      "published": "2026-12-26T15:14:35+00:00",
+      "published_day": "2026-12-26",
       "categories": [
         "Lifestyle",
-        "Rozhovory",
-        "2026",
-        "Duševní zdraví",
-        "Publicistika",
-        "Sociální sítě",
-        "Zdraví",
-        "Zvířata"
+        "Jídlo a gastronomie",
+        "Výživa",
+        "Zdraví"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-25T16:04:09.895612+00:00",
-      "last_seen": "2026-12-25T16:04:09.895612+00:00"
+      "first_seen": "2026-12-26T15:24:08.924053+00:00",
+      "last_seen": "2026-12-26T15:24:08.924053+00:00"
     },
     {
-      "title": "Nová seriálová dobrodružství Harryho Pottera právě dnes startují. Které kontroverze děsí právě vás?",
-      "url": "https://denikn.cz/2283818/novy-harry-potter-je-tady-ktere-kontroverze-desi-prave-vas/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2283818-1.mp3",
-      "published": "2026-12-25T05:30:00+00:00",
-      "published_day": "2026-12-25",
+      "title": "Turbulentní rok ve světě i v peněžence. Výběr ekonomických textů Deníku N, ke kterým se vyplatí vrátit",
+      "url": "https://denikn.cz/2528547/turbulentni-rok-ve-svete-i-v-penezence-vyber-ekonomickych-textu-deniku-n-ke-kterym-se-vyplati-vratit/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2528547-1.mp3",
+      "published": "2026-12-26T10:55:22+00:00",
+      "published_day": "2026-12-26",
       "categories": [
-        "Kultura",
-        "Televize"
+        "Ekonomika"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-25T16:04:09.895612+00:00",
-      "last_seen": "2026-12-25T16:04:09.895612+00:00"
+      "first_seen": "2026-12-26T15:24:08.924053+00:00",
+      "last_seen": "2026-12-26T15:24:08.924053+00:00"
+    },
+    {
+      "title": "„Babička mi tou zavařeninou říkala, že mě má ráda.“ Proč Ameriku fascinuje česká kulinářská bible",
+      "url": "https://denikn.cz/2289146/babicka-mi-tou-zavareninou-rikala-ze-me-ma-rada-proc-ameriku-fascinuje-ceska-kulinarska-bible/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2289146-1.mp3",
+      "published": "2026-12-26T05:30:00+00:00",
+      "published_day": "2026-12-26",
+      "categories": [
+        "Česko",
+        "Kultura",
+        "Lifestyle",
+        "Rozhovory",
+        "Jídlo a gastronomie",
+        "Publicistika",
+        "Rodina a vztahy"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-26T15:24:08.924053+00:00",
+      "last_seen": "2026-12-26T15:24:08.924053+00:00"
     }
   ]
 }
