@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:47:59.139531+00:00",
+  "generated_at": "2026-12-27T15:46:49.752250+00:00",
   "sources": [
     "https://denikn.cz/feed",
     "https://denikn.cz/cesko/feed/",
@@ -11,9 +11,9 @@
     "https://denikn.cz/sport/feed",
     "https://denikn.cz/audio/feed"
   ],
-  "count": 3,
-  "total_count": 5186,
-  "latest_day": "2026-12-26",
+  "count": 7,
+  "total_count": 5194,
+  "latest_day": "2026-12-27",
   "categories": [
     "(Ne)připravené Česko",
     "17. listopad",
@@ -393,6 +393,7 @@
     "Životní prostředí"
   ],
   "published_days": [
+    "2026-12-27",
     "2026-12-26",
     "2026-12-25",
     "2026-12-24",
@@ -734,52 +735,116 @@
   ],
   "articles": [
     {
-      "title": "„Speciální ženský protein je jen marketing.“ Nutriční terapeutka Vágnerová rozebírá sedm mýtů o ženském zdraví",
-      "url": "https://denikn.cz/2530136/specialni-zensky-protein-je-jen-marketing-nutricni-terapeutka-vagnerova-rozebira-sedm-mytu-o-zenskem-zdravi/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2530136-1.mp3",
-      "published": "2026-12-26T15:14:35+00:00",
-      "published_day": "2026-12-26",
+      "title": "Jak se vyznat ve složitém světě? Pomůže vám 10 komentářů, které jsme letos vydali",
+      "url": "https://denikn.cz/2277621/jak-se-vyznat-ve-slozitem-svete-pomuze-vam-10-komentaru-ktere-jsme-letos-vydali/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2277621-1.mp3",
+      "published": "2026-12-27T14:03:47+00:00",
+      "published_day": "2026-12-27",
+      "categories": [
+        "Komentáře",
+        "Názor"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-27T15:46:40.756267+00:00",
+      "last_seen": "2026-12-27T15:46:40.756267+00:00"
+    },
+    {
+      "title": "Deset článků o vědě roku 2026: kreatin, botanika pro kriminalisty, elektrody ve vlasech a okna vesmíru dokořán",
+      "url": "https://denikn.cz/2529560/deset-clanku-o-vede-roku-2026-kreatin-botanika-pro-kriminalisty-elektrody-ve-vlasech-a-okna-vesmiru-dokoran/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2529560-1.mp3",
+      "published": "2026-12-27T06:50:42+00:00",
+      "published_day": "2026-12-27",
+      "categories": [
+        "Věda",
+        "2026",
+        "Klimatická krize",
+        "Matematika",
+        "Umělá inteligence",
+        "Vesmír"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-27T15:46:40.756267+00:00",
+      "last_seen": "2026-12-27T15:46:40.756267+00:00"
+    },
+    {
+      "title": "Léky na hubnutí, tradwives i manosféra v deseti nejvýraznějších lifestylových textech",
+      "url": "https://denikn.cz/2531533/leky-na-hubnuti-tradwives-i-manosfera-v-deseti-nejvyraznejsich-lifestylovych-textech/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2531533-1.mp3",
+      "published": "2026-12-27T06:00:00+00:00",
+      "published_day": "2026-12-27",
       "categories": [
         "Lifestyle",
-        "Jídlo a gastronomie",
-        "Výživa",
+        "2026",
+        "Publicistika"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-27T15:46:40.756267+00:00",
+      "last_seen": "2026-12-27T15:46:40.756267+00:00"
+    },
+    {
+      "title": "Japonsko neudrželo krok s dobou. Budiž pochváleno",
+      "url": "https://denikn.cz/2276398/japonsko-neudrzelo-krok-s-dobou-budiz-pochvaleno/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2276398-1.mp3",
+      "published": "2026-12-27T06:00:00+00:00",
+      "published_day": "2026-12-27",
+      "categories": [
+        "Kontext N",
+        "Esej",
+        "Technologie",
+        "Umělá inteligence"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-27T15:46:40.756267+00:00",
+      "last_seen": "2026-12-27T15:46:40.756267+00:00"
+    },
+    {
+      "title": "„Nikoho už dnes nezajímají vymyšlené příběhy.“ Jaký byl filmový (a televizní) rok 2026",
+      "url": "https://denikn.cz/2528794/nikoho-uz-dnes-nezajimaji-vymyslene-pribehy-jaky-byl-filmovy-a-televizni-rok-2026/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2528794-1.mp3",
+      "published": "2026-12-27T05:30:00+00:00",
+      "published_day": "2026-12-27",
+      "categories": [
+        "Kultura",
+        "2026",
+        "Film",
+        "Televize"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-27T15:46:40.756267+00:00",
+      "last_seen": "2026-12-27T15:46:40.756267+00:00"
+    },
+    {
+      "title": "Co když se eutanazie vymkne kontrole? S osamělostí a stářím si nevíme rady, varuje Bellová v novém románu",
+      "url": "https://denikn.cz/2290049/co-kdyz-se-eutanazie-vymkne-kontrole-s-osamelosti-a-starim-si-nevime-rady-varuje-bellova-v-novem-romanu/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2290049-1.mp3",
+      "published": "2026-12-27T05:30:00+00:00",
+      "published_day": "2026-12-27",
+      "categories": [
+        "Kultura",
+        "Literatura",
+        "Stáří",
         "Zdraví"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-26T15:24:08.924053+00:00",
-      "last_seen": "2026-12-26T19:47:52.950202+00:00"
+      "first_seen": "2026-12-27T15:46:40.756267+00:00",
+      "last_seen": "2026-12-27T15:46:40.756267+00:00"
     },
     {
-      "title": "Turbulentní rok ve světě i v peněžence. Výběr ekonomických textů Deníku N, ke kterým se vyplatí vrátit",
-      "url": "https://denikn.cz/2528547/turbulentni-rok-ve-svete-i-v-penezence-vyber-ekonomickych-textu-deniku-n-ke-kterym-se-vyplati-vratit/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2528547-1.mp3",
-      "published": "2026-12-26T10:55:22+00:00",
-      "published_day": "2026-12-26",
+      "title": "Jak zkrotit nezastavitelnou umělou inteligenci",
+      "url": "https://denikn.cz/2276382/jak-zkrotit-nezastavitelnou-umelou-inteligenci/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2276382-1.mp3",
+      "published": "2026-12-27T05:00:00+00:00",
+      "published_day": "2026-12-27",
       "categories": [
-        "Ekonomika"
+        "Kontext N",
+        "Esej",
+        "Názor",
+        "Technologie",
+        "Umělá inteligence"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-26T15:24:08.924053+00:00",
-      "last_seen": "2026-12-26T19:47:52.950202+00:00"
-    },
-    {
-      "title": "„Babička mi tou zavařeninou říkala, že mě má ráda.“ Proč Ameriku fascinuje česká kulinářská bible",
-      "url": "https://denikn.cz/2289146/babicka-mi-tou-zavareninou-rikala-ze-me-ma-rada-proc-ameriku-fascinuje-ceska-kulinarska-bible/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2289146-1.mp3",
-      "published": "2026-12-26T05:30:00+00:00",
-      "published_day": "2026-12-26",
-      "categories": [
-        "Česko",
-        "Kultura",
-        "Lifestyle",
-        "Rozhovory",
-        "Jídlo a gastronomie",
-        "Publicistika",
-        "Rodina a vztahy"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-26T15:24:08.924053+00:00",
-      "last_seen": "2026-12-26T19:47:52.950202+00:00"
+      "first_seen": "2026-12-27T15:46:40.756267+00:00",
+      "last_seen": "2026-12-27T15:46:40.756267+00:00"
     }
   ]
 }
