@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:46:49.752250+00:00",
+  "generated_at": "2026-12-27T20:15:40.983587+00:00",
   "sources": [
     "https://denikn.cz/feed",
     "https://denikn.cz/cesko/feed/",
@@ -11,8 +11,8 @@
     "https://denikn.cz/sport/feed",
     "https://denikn.cz/audio/feed"
   ],
-  "count": 7,
-  "total_count": 5194,
+  "count": 8,
+  "total_count": 5195,
   "latest_day": "2026-12-27",
   "categories": [
     "(Ne)připravené Česko",
@@ -735,6 +735,25 @@
   ],
   "articles": [
     {
+      "title": "První, co jsme všichni v životě uviděli, nejspíš bylo měkké vlídné červené světlo. Částečný součet 52/2026",
+      "url": "https://denikn.cz/2534318/prvni-co-jsme-vsichni-v-zivote-uvideli-nejspis-bylo-mekke-vlidne-cervene-svetlo-castecny-soucet-52-2026/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2534318-1.mp3",
+      "published": "2026-12-27T17:03:43+00:00",
+      "published_day": "2026-12-27",
+      "categories": [
+        "Věda",
+        "Částečný součet",
+        "Matematika",
+        "Technologie",
+        "Umělá inteligence",
+        "Vesmír",
+        "Zdravotnictví"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-27T20:15:34.997813+00:00",
+      "last_seen": "2026-12-27T20:15:34.997813+00:00"
+    },
+    {
       "title": "Jak se vyznat ve složitém světě? Pomůže vám 10 komentářů, které jsme letos vydali",
       "url": "https://denikn.cz/2277621/jak-se-vyznat-ve-slozitem-svete-pomuze-vam-10-komentaru-ktere-jsme-letos-vydali/",
       "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2277621-1.mp3",
@@ -746,7 +765,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-27T15:46:40.756267+00:00",
-      "last_seen": "2026-12-27T15:46:40.756267+00:00"
+      "last_seen": "2026-12-27T20:15:34.997813+00:00"
     },
     {
       "title": "Deset článků o vědě roku 2026: kreatin, botanika pro kriminalisty, elektrody ve vlasech a okna vesmíru dokořán",
@@ -764,7 +783,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-27T15:46:40.756267+00:00",
-      "last_seen": "2026-12-27T15:46:40.756267+00:00"
+      "last_seen": "2026-12-27T20:15:34.997813+00:00"
     },
     {
       "title": "Léky na hubnutí, tradwives i manosféra v deseti nejvýraznějších lifestylových textech",
@@ -779,7 +798,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-27T15:46:40.756267+00:00",
-      "last_seen": "2026-12-27T15:46:40.756267+00:00"
+      "last_seen": "2026-12-27T20:15:34.997813+00:00"
     },
     {
       "title": "Japonsko neudrželo krok s dobou. Budiž pochváleno",
@@ -795,7 +814,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-27T15:46:40.756267+00:00",
-      "last_seen": "2026-12-27T15:46:40.756267+00:00"
+      "last_seen": "2026-12-27T20:15:34.997813+00:00"
     },
     {
       "title": "„Nikoho už dnes nezajímají vymyšlené příběhy.“ Jaký byl filmový (a televizní) rok 2026",
@@ -811,7 +830,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-27T15:46:40.756267+00:00",
-      "last_seen": "2026-12-27T15:46:40.756267+00:00"
+      "last_seen": "2026-12-27T20:15:34.997813+00:00"
     },
     {
       "title": "Co když se eutanazie vymkne kontrole? S osamělostí a stářím si nevíme rady, varuje Bellová v novém románu",
@@ -827,7 +846,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-27T15:46:40.756267+00:00",
-      "last_seen": "2026-12-27T15:46:40.756267+00:00"
+      "last_seen": "2026-12-27T20:15:34.997813+00:00"
     },
     {
       "title": "Jak zkrotit nezastavitelnou umělou inteligenci",
@@ -844,7 +863,7 @@
       ],
       "feed_url": "https://denikn.cz/feed",
       "first_seen": "2026-12-27T15:46:40.756267+00:00",
-      "last_seen": "2026-12-27T15:46:40.756267+00:00"
+      "last_seen": "2026-12-27T20:15:34.997813+00:00"
     }
   ]
 }
