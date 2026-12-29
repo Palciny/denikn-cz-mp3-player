@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:34:27.189713+00:00",
+  "generated_at": "2026-12-29T16:52:13.619065+00:00",
   "sources": [
     "https://denikn.cz/feed",
     "https://denikn.cz/cesko/feed/",
@@ -11,9 +11,9 @@
     "https://denikn.cz/sport/feed",
     "https://denikn.cz/audio/feed"
   ],
-  "count": 18,
-  "total_count": 5213,
-  "latest_day": "2026-12-28",
+  "count": 16,
+  "total_count": 5229,
+  "latest_day": "2026-12-29",
   "categories": [
     "(Ne)připravené Česko",
     "17. listopad",
@@ -394,6 +394,7 @@
     "Životní prostředí"
   ],
   "published_days": [
+    "2026-12-29",
     "2026-12-28",
     "2026-12-27",
     "2026-12-26",
@@ -737,306 +738,265 @@
   ],
   "articles": [
     {
-      "title": "Sedm výzev pro opozici. Co čeká na Babišovy vyzývatele, než se jej pokusí porazit?",
-      "url": "https://denikn.cz/2529714/sedm-vyzev-pro-opozici-co-ceka-na-babisovy-vyzyvatele-nez-se-jej-pokusi-porazit/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2529714-1.mp3",
-      "published": "2026-12-28T17:30:17+00:00",
-      "published_day": "2026-12-28",
+      "title": "Íránské déjà vu. Nad Kubou se vznáší stín amerického osvobozování, Teherán si dál diktuje podmínky",
+      "url": "https://denikn.cz/2535663/iranske-deja-vu-nad-kubou-se-vznasi-stin-americkeho-osvobozovani-teheran-si-dal-diktuje-podminky/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2535663-1.mp3",
+      "published": "2026-12-29T16:29:32+00:00",
+      "published_day": "2026-12-29",
       "categories": [
-        "Česko",
-        "Analýza",
-        "KDU-ČSL",
-        "ODS",
-        "Piráti",
-        "Sněm TOP 09",
-        "Sněmovna",
-        "STAN",
-        "Vláda Andreje Babiše"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-28T19:34:18.244833+00:00",
-      "last_seen": "2026-12-28T19:34:18.244833+00:00"
-    },
-    {
-      "title": "Česko přišlo o prvenství ve vývozu hraček. I když možná jen na papíře",
-      "url": "https://denikn.cz/2534814/cesko-prislo-o-prvenstvi-ve-vyvozu-hracek-i-kdyz-mozna-jen-na-papire/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2534814-1-1.mp3",
-      "published": "2026-12-28T15:30:19+00:00",
-      "published_day": "2026-12-28",
-      "categories": [
-        "Ekonomika",
-        "Byznys",
-        "Rodina a vztahy"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-28T19:34:18.244833+00:00",
-      "last_seen": "2026-12-28T19:34:18.244833+00:00"
-    },
-    {
-      "title": "Srbští studenti triumfovali i v prezidentských volbách. Ale vyhráno nemají ani s novou hlavou státu",
-      "url": "https://denikn.cz/2534610/srbsti-studenti-triumfovali-i-v-prezidentskych-volbach-ale-vyhrano-nemaji-ani-s-novou-hlavou-statu/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2534610-1.mp3",
-      "published": "2026-12-28T14:11:19+00:00",
-      "published_day": "2026-12-28",
-      "categories": [
-        "Svět",
-        "Balkán"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-28T19:34:18.244833+00:00",
-      "last_seen": "2026-12-28T19:34:18.244833+00:00"
-    },
-    {
-      "title": "Bezpečnostní komunita: Trumpova argumentace je na vodě, Kuba není pro USA akutní hrozbou",
-      "url": "https://denikn.cz/2534641/bezpecnostni-komunita-trumpova-argumentace-je-na-vode-kuba-neni-pro-usa-akutni-hrozbou/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2534641-2.mp3",
-      "published": "2026-12-28T13:35:57+00:00",
-      "published_day": "2026-12-28",
-      "categories": [
-        "Česko",
-        "Svět",
-        "Donald Trump",
-        "Latinská Amerika",
-        "USA"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-28T19:34:18.244833+00:00",
-      "last_seen": "2026-12-28T19:34:18.244833+00:00"
-    },
-    {
-      "title": "Opozice zpochybňuje legitimitu zásahu USA na Kubě. Hrad i Babiš zatím mlčí",
-      "url": "https://denikn.cz/2534688/opozice-zpochybnuje-legitimitu-zasahu-usa-na-kube-hrad-i-babis-zatim-mlci/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2534688-4.mp3",
-      "published": "2026-12-28T11:29:19+00:00",
-      "published_day": "2026-12-28",
-      "categories": [
-        "Česko",
-        "Andrej Babiš",
-        "USA",
-        "Vláda Andreje Babiše"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-28T19:34:18.244833+00:00",
-      "last_seen": "2026-12-28T19:34:18.244833+00:00"
-    },
-    {
-      "title": "Kuba Ameriku neohrožuje. Proč na ni tedy Trump zaútočil?",
-      "url": "https://denikn.cz/2534691/kuba-ameriku-neohrozuje-proc-na-ni-tedy-trump-zautocil/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2534691-4.mp3",
-      "published": "2026-12-28T11:22:38+00:00",
-      "published_day": "2026-12-28",
-      "categories": [
-        "Svět",
-        "Donald Trump",
-        "Latinská Amerika",
-        "USA"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-28T19:34:18.244833+00:00",
-      "last_seen": "2026-12-28T19:34:18.244833+00:00"
-    },
-    {
-      "title": "Fico se po „tajném příletu“ do Moskvy postavil vedle Putina",
-      "url": "https://denikn.cz/2534719/fico-se-po-tajnem-priletu-do-moskvy-postavil-vedle-putina/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2534719-2.mp3",
-      "published": "2026-12-28T11:21:38+00:00",
-      "published_day": "2026-12-28",
-      "categories": [
-        "Svět",
-        "Robert Fico",
-        "Rusko",
-        "Slovensko",
-        "Vladimir Putin"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-28T19:34:18.244833+00:00",
-      "last_seen": "2026-12-28T19:34:18.244833+00:00"
-    },
-    {
-      "title": "Senioři by měli o akcích uvažovat už jen v letáku? To je velký omyl",
-      "url": "https://denikn.cz/2283355/seniori-by-meli-o-akcich-uvazovat-uz-jen-v-letaku-to-je-velky-omyl/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2283355-1.mp3",
-      "published": "2026-12-28T11:18:12+00:00",
-      "published_day": "2026-12-28",
-      "categories": [
-        "Komentáře"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-28T19:34:18.244833+00:00",
-      "last_seen": "2026-12-28T19:34:18.244833+00:00"
-    },
-    {
-      "title": "Zásilkovně unikla osobní data. Co teď hrozí jejím klientům?",
-      "url": "https://denikn.cz/2534619/zasilkovne-unikla-osobni-data-co-ted-hrozi-jejim-klientum/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2534619-3.mp3",
-      "published": "2026-12-28T09:29:29+00:00",
-      "published_day": "2026-12-28",
-      "categories": [
-        "Česko",
-        "Hackeři a kyberbezpečnost"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-28T19:34:18.244833+00:00",
-      "last_seen": "2026-12-28T19:34:18.244833+00:00"
-    },
-    {
-      "title": "Jak se ze dřeva, uhlí a ropy postupně staly strategické suroviny?",
-      "url": "https://denikn.cz/2531911/jak-se-ze-dreva-uhli-a-ropy-postupne-staly-strategicke-suroviny/",
-      "mp3_url": "https://static.novydenik.com/2026/12/rASPOL-28-12-full-1.mp3",
-      "published": "2026-12-28T08:37:18+00:00",
-      "published_day": "2026-12-28",
-      "categories": [
-        "Audio",
-        "Podcast Romancov & spol.",
-        "Podcasty N",
-        "Romancov & spol."
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-28T19:34:18.244833+00:00",
-      "last_seen": "2026-12-28T19:34:18.244833+00:00"
-    },
-    {
-      "title": "Americký útok na Kubu: co zatím víme",
-      "url": "https://denikn.cz/2534570/americky-utok-na-kubu-co-zatim-vime/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2534570-1.mp3",
-      "published": "2026-12-28T08:28:40+00:00",
-      "published_day": "2026-12-28",
-      "categories": [
-        "Svět",
-        "Latinská Amerika",
-        "USA"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-28T19:34:18.244833+00:00",
-      "last_seen": "2026-12-28T19:34:18.244833+00:00"
-    },
-    {
-      "title": "Muniční iniciativu zrušíme, důchodcům přidáme, daně nezvedneme. Jak vláda plní své sliby?",
-      "url": "https://denikn.cz/2278097/municni-iniciativu-zrusime-duchodcum-pridame-dane-nezvedneme-jak-vlada-plni-sve-sliby/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2278097-1.mp3",
-      "published": "2026-12-28T06:30:11+00:00",
-      "published_day": "2026-12-28",
-      "categories": [
-        "Ekonomika",
-        "Armáda ČR",
-        "Doprava",
-        "Důchody",
-        "Krize bydlení a nemovitosti",
-        "Osobní finance",
-        "Sociální politika",
-        "Veřejné finance",
-        "Vláda Andreje Babiše"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-28T19:34:18.244833+00:00",
-      "last_seen": "2026-12-28T19:34:18.244833+00:00"
-    },
-    {
-      "title": "Proč ztroskotal plán na svržení íránského režimu",
-      "url": "https://denikn.cz/2528309/proc-ztroskotal-plan-na-svrzeni-iranskeho-rezimu/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2528309-1.mp3",
-      "published": "2026-12-28T06:00:00+00:00",
-      "published_day": "2026-12-28",
-      "categories": [
-        "Kontext N",
         "Svět",
         "Americko-íránský konflikt",
         "Blízký východ",
         "Donald Trump",
-        "Írán",
-        "Izrael",
+        "Írán"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-29T16:52:03.913165+00:00",
+      "last_seen": "2026-12-29T16:52:03.913165+00:00"
+    },
+    {
+      "title": "Kellnerová vyčlenila podíly z PPF jen pro sebe. Známe jejich hodnotu",
+      "url": "https://denikn.cz/2535438/kellnerova-vyclenila-podily-z-ppf-jen-pro-sebe-zname-jejich-hodnotu/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2535438-1.mp3",
+      "published": "2026-12-29T15:57:58+00:00",
+      "published_day": "2026-12-29",
+      "categories": [
+        "Česko",
+        "Ekonomika",
+        "Investigativa",
+        "Renáta Kellnerová",
+        "Zákulisí moci"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-29T16:52:03.913165+00:00",
+      "last_seen": "2026-12-29T16:52:03.913165+00:00"
+    },
+    {
+      "title": "Zní to šíleně, ale většina Kubánců má z amerického bombardování radost, říká aktivistka z domácího vězení",
+      "url": "https://denikn.cz/2535534/zni-to-silene-ale-vetsina-kubancu-ma-z-americkeho-bombardovani-radost-rika-aktivistka-z-domaciho-vezeni/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2535534-1.mp3",
+      "published": "2026-12-29T14:49:40+00:00",
+      "published_day": "2026-12-29",
+      "categories": [
+        "Svět",
+        "Donald Trump",
+        "Latinská Amerika",
+        "Rozhovory",
         "USA"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-28T19:34:18.244833+00:00",
-      "last_seen": "2026-12-28T19:34:18.244833+00:00"
+      "first_seen": "2026-12-29T16:52:03.913165+00:00",
+      "last_seen": "2026-12-29T16:52:03.913165+00:00"
     },
     {
-      "title": "Literární rok 2026: království za knihu pod čtyři stovky, čeští vítězové i poklady z pozůstalostí",
-      "url": "https://denikn.cz/2294294/literarni-rok-2026-kralovstvi-za-knihu-pod-ctyri-stovky-cesti-literarni-vitezove-i-poklady-z-pozustalosti/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2294294-1.mp3",
-      "published": "2026-12-28T05:30:00+00:00",
-      "published_day": "2026-12-28",
+      "title": "Víme, že je to správně. Nevíme proč. Jak umělá inteligence mění vědu",
+      "url": "https://denikn.cz/2535502/vime-ze-je-to-spravne-nevime-proc-jak-umela-inteligence-meni-vedu/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2535502-1.mp3",
+      "published": "2026-12-29T13:26:50+00:00",
+      "published_day": "2026-12-29",
       "categories": [
-        "Kultura",
-        "2026",
-        "Literatura"
+        "Věda",
+        "Umělá inteligence"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-28T19:34:18.244833+00:00",
-      "last_seen": "2026-12-28T19:34:18.244833+00:00"
+      "first_seen": "2026-12-29T16:52:03.913165+00:00",
+      "last_seen": "2026-12-29T16:52:03.913165+00:00"
     },
     {
-      "title": "Deset kulturních článků roku 2026: Čím nás zaujali Klempíř, Putin, Calin a Helena Vondráčková",
-      "url": "https://denikn.cz/2290518/deset-kulturnich-clanku-roku-2026-cim-nas-zaujali-klempir-putin-calin-a-helena-vondrackova/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2290518-1.mp3",
-      "published": "2026-12-28T05:30:00+00:00",
-      "published_day": "2026-12-28",
+      "title": "Co když vám hackeři ukradnou peníze? A je lepší vybrat si teď hotovost? Otázky a odpovědi k vlně kyberútoků",
+      "url": "https://denikn.cz/2535544/co-kdyz-hackeri-ukradnou-vase-penize-a-je-lepsi-vybrat-si-ted-hotovost-otazky-a-odpovedi-k-vlne-kyberutoku/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2535544-2.mp3",
+      "published": "2026-12-29T12:59:35+00:00",
+      "published_day": "2026-12-29",
+      "categories": [
+        "Česko",
+        "Ekonomika",
+        "Hackeři a kyberbezpečnost"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-29T16:52:03.913165+00:00",
+      "last_seen": "2026-12-29T16:52:03.913165+00:00"
+    },
+    {
+      "title": "„Ani se nechci angažovat.“ Europatriot dopadl stejně jako další Babišovy nápady",
+      "url": "https://denikn.cz/2532416/ani-se-nechci-angazovat-europatriot-dopadl-stejne-jako-dalsi-babisovy-napady/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2532416-1.mp3",
+      "published": "2026-12-29T10:04:41+00:00",
+      "published_day": "2026-12-29",
+      "categories": [
+        "Česko",
+        "Analýza",
+        "Andrej Babiš",
+        "Armáda ČR",
+        "Vláda Andreje Babiše"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-29T16:52:03.913165+00:00",
+      "last_seen": "2026-12-29T16:52:03.913165+00:00"
+    },
+    {
+      "title": "Vítěz s výhradami. Šéfa jednoho z nejvlivnějších soudů v Česku vybírali devět hodin",
+      "url": "https://denikn.cz/2535324/vitez-s-vyhradami-sefa-jednoho-z-nejvlivnejsich-soudu-v-cesku-vybirali-devet-hodin/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2535324-1.mp3",
+      "published": "2026-12-29T09:48:45+00:00",
+      "published_day": "2026-12-29",
+      "categories": [
+        "Česko",
+        "Justice",
+        "Vláda Andreje Babiše"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-29T16:52:03.913165+00:00",
+      "last_seen": "2026-12-29T16:52:03.913165+00:00"
+    },
+    {
+      "title": "Zachrání Evropu francouzské jaderné zbraně?",
+      "url": "https://denikn.cz/2531409/zachrani-evropu-francouzske-jaderne-zbrane/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2531409-1.mp3",
+      "published": "2026-12-29T08:00:00+00:00",
+      "published_day": "2026-12-29",
+      "categories": [
+        "Kontext N",
+        "Svět",
+        "Bezpečnost",
+        "Donald Trump",
+        "Francie",
+        "USA"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-29T16:52:03.913165+00:00",
+      "last_seen": "2026-12-29T16:52:03.913165+00:00"
+    },
+    {
+      "title": "Rodinný dům i nástavbu vily navrhl starostově rodině architekt spojený s klíčovým developerem",
+      "url": "https://denikn.cz/2290338/rodinny-dum-i-nastavbu-vily-navrhl-starostove-rodine-architekt-spojeny-s-klicovym-developerem/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2290338-1.mp3",
+      "published": "2026-12-29T07:54:37+00:00",
+      "published_day": "2026-12-29",
+      "categories": [
+        "Česko",
+        "Investigativa",
+        "Praha"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-29T16:52:03.913165+00:00",
+      "last_seen": "2026-12-29T16:52:03.913165+00:00"
+    },
+    {
+      "title": "Ekonomika v recesi (už zase), nejistota v ulicích. Mileiův hospodářský experiment ztrácí dech",
+      "url": "https://denikn.cz/2529860/ekonomika-v-recesi-uz-zase-nejistota-v-ulicich-mileiuv-hospodarsky-experiment-ztraci-dech/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2529860-1.mp3",
+      "published": "2026-12-29T07:00:00+00:00",
+      "published_day": "2026-12-29",
+      "categories": [
+        "Ekonomika",
+        "Svět",
+        "Latinská Amerika"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-29T16:52:03.913165+00:00",
+      "last_seen": "2026-12-29T16:52:03.913165+00:00"
+    },
+    {
+      "title": "Věra Jirousová i nová Julie. Udělujeme ceny pro nejlepší divadlo roku 2026. A přidáváme tři tipy",
+      "url": "https://denikn.cz/2291068/vera-jirousova-i-nova-julie-udelujeme-ceny-pro-nejlepsi-divadlo-roku-2026-a-pridavame-tri-tipy/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2291068-1.mp3",
+      "published": "2026-12-29T05:30:00+00:00",
+      "published_day": "2026-12-29",
       "categories": [
         "Kultura",
         "2026",
+        "Divadlo"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-29T16:52:03.913165+00:00",
+      "last_seen": "2026-12-29T16:52:03.913165+00:00"
+    },
+    {
+      "title": "Umělá inteligence 2026: nadlidské pexeso, akcelerace vývoje, dvě a půl miliardy uživatelů",
+      "url": "https://denikn.cz/2534941/umela-inteligence-2026-nadlidske-pexeso-akcelerace-vyvoje-dve-a-pul-miliardy-uzivatelu/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2534941-1.mp3",
+      "published": "2026-12-29T05:30:00+00:00",
+      "published_day": "2026-12-29",
+      "categories": [
+        "Věda",
+        "2026",
+        "Čína",
+        "Hackeři a kyberbezpečnost",
+        "Matematika",
+        "Umělá inteligence",
+        "USA"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-29T16:52:03.913165+00:00",
+      "last_seen": "2026-12-29T16:52:03.913165+00:00"
+    },
+    {
+      "title": "Ultimátní souhrn, co všechno jsme letos v kultuře prožívali: Klempíře, Farnou, Odysseu a ještě mnohem víc",
+      "url": "https://denikn.cz/2290501/ultimatni-souhrn-co-vsechno-jsme-letos-v-kulture-prozivali-klempire-farnou-odysseu-a-jeste-mnohem-vic/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2290501-1.mp3",
+      "published": "2026-12-29T05:30:00+00:00",
+      "published_day": "2026-12-29",
+      "categories": [
+        "Kultura",
+        "2026",
+        "Divadlo",
+        "Festivaly",
         "Film",
         "Hudba",
         "Kulturní provoz",
         "Literatura",
-        "Oto Klempíř"
+        "Oto Klempíř",
+        "Televize",
+        "Výtvarné umění"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-28T19:34:18.244833+00:00",
-      "last_seen": "2026-12-28T19:34:18.244833+00:00"
+      "first_seen": "2026-12-29T16:52:03.913165+00:00",
+      "last_seen": "2026-12-29T16:52:03.913165+00:00"
     },
     {
-      "title": "Žádný návrat do normálu nás nečeká. Svět je jako jednosměrná dálnice do neznáma, říká historik Adam Tooze",
-      "url": "https://denikn.cz/2289100/cekame-ze-krize-jednou-musi-skoncit-proc-by-ale-mely-jedeme-po-dalnici-do-neznama-rika-historik-adam-tooze/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2289100-1-1.mp3",
-      "published": "2026-12-28T05:00:00+00:00",
-      "published_day": "2026-12-28",
-      "categories": [
-        "Kontext N",
-        "Čína",
-        "Evropská unie",
-        "Historie",
-        "Klimatická krize",
-        "Rozhovory",
-        "Technologie",
-        "USA"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-28T19:34:18.244833+00:00",
-      "last_seen": "2026-12-28T19:34:18.244833+00:00"
-    },
-    {
-      "title": "Vědecké události 2026: rok nedokončených revolucí od Artemis po Riemanna",
-      "url": "https://denikn.cz/2529696/vedecke-udalosti-2026-rok-nedokoncenych-revoluci-od-artemis-po-riemanna/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2529696-1.mp3",
-      "published": "2026-12-28T05:00:00+00:00",
-      "published_day": "2026-12-28",
+      "title": "Spolupráce jako cesta k řešení: Co přinesly humanitní a sociální vědy v roce 2026",
+      "url": "https://denikn.cz/2310231/spoluprace-jako-cesta-k-reseni-co-prinesly-humanitni-a-socialni-vedy-v-roce-2026/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2310231-1.mp3",
+      "published": "2026-12-29T05:10:00+00:00",
+      "published_day": "2026-12-29",
       "categories": [
         "Věda",
-        "Klimatická krize",
-        "Matematika",
-        "Technologie",
-        "Umělá inteligence",
-        "Vesmír"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-28T19:34:18.244833+00:00",
-      "last_seen": "2026-12-28T19:34:18.244833+00:00"
-    },
-    {
-      "title": "Sestřelit ruské letadlo, nezabíjet generálovu dceru, žádná ropná krize není. Nejprovokativnější myšlenky ve světových rozhovorech roku",
-      "url": "https://denikn.cz/2531374/sestrelit-ruske-letadlo-nezabijet-generalovu-dceru-zadna-ropna-krize-neni-nejprovokativnejsi-myslenky-ve-svetovych-rozhovorech-roku/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2531374-1.mp3",
-      "published": "2026-12-28T05:00:00+00:00",
-      "published_day": "2026-12-28",
-      "categories": [
-        "Rozhovory",
-        "Svět",
         "2026"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-28T19:34:18.244833+00:00",
-      "last_seen": "2026-12-28T19:34:18.244833+00:00"
+      "first_seen": "2026-12-29T16:52:03.913165+00:00",
+      "last_seen": "2026-12-29T16:52:03.913165+00:00"
+    },
+    {
+      "title": "Proč věda dosud nevyřešila otázku vědomí. Tajemství hraní i organismus zkázy. Připomeňte si nejzajímavější texty z přílohy Kontext N",
+      "url": "https://denikn.cz/2531980/proc-veda-dosud-nevyresila-otazku-vedomi-tajemstvi-hrani-i-organismus-zkazy-pripomente-si-nejzajimavejsi-texty-z-prilohy-kontext-n/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2531980-1.mp3",
+      "published": "2026-12-29T05:00:00+00:00",
+      "published_day": "2026-12-29",
+      "categories": [
+        "Kontext N"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-29T16:52:03.913165+00:00",
+      "last_seen": "2026-12-29T16:52:03.913165+00:00"
+    },
+    {
+      "title": "Praha se podřídila autům. Z ulic jsou jen silnice, čekat na okruhy je výmluva, říká autor patnáctiminutového města Moreno",
+      "url": "https://denikn.cz/2279878/praha-se-podridila-autum-z-ulic-jsou-jen-silnice-cekat-na-okruhy-je-vymluva-rika-autor-patnactiminutoveho-mesta-moreno/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2279878-1.mp3",
+      "published": "2026-12-29T05:00:00+00:00",
+      "published_day": "2026-12-29",
+      "categories": [
+        "Česko",
+        "Kontext N",
+        "Doprava",
+        "Praha",
+        "Rozhovory"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-29T16:52:03.913165+00:00",
+      "last_seen": "2026-12-29T16:52:03.913165+00:00"
     }
   ]
 }
