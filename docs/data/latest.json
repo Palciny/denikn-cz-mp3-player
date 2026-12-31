@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:40:38.709845+00:00",
+  "generated_at": "2026-12-31T16:53:02.135137+00:00",
   "sources": [
     "https://denikn.cz/feed",
     "https://denikn.cz/cesko/feed/",
@@ -11,13 +11,14 @@
     "https://denikn.cz/sport/feed",
     "https://denikn.cz/audio/feed"
   ],
-  "count": 15,
-  "total_count": 5249,
-  "latest_day": "2026-12-30",
+  "count": 3,
+  "total_count": 5253,
+  "latest_day": "2026-12-31",
   "categories": [
     "(Ne)připravené Česko",
     "17. listopad",
     "2026",
+    "2027",
     "250 let USA",
     "28. říjen",
     "Afrika",
@@ -394,6 +395,7 @@
     "Životní prostředí"
   ],
   "published_days": [
+    "2026-12-31",
     "2026-12-30",
     "2026-12-29",
     "2026-12-28",
@@ -739,271 +741,54 @@
   ],
   "articles": [
     {
-      "title": "Proč se od J. K. Rowling odvrátili někteří její fanoušci a proč jsem mezi nimi i já",
-      "url": "https://denikn.cz/2535543/proc-se-od-j-k-rowling-odvratili-nekteri-jeji-fanousci-a-proc-jsem-mezi-nimi-i-ja/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2535543-1.mp3",
-      "published": "2026-12-30T16:05:31+00:00",
-      "published_day": "2026-12-30",
+      "title": "Patnáct hodin EU hledala společnou odpověď na útok proti Kubě. Nakonec ani nepojmenovala útočníka",
+      "url": "https://denikn.cz/2536776/patnact-hodin-hledala-eu-spolecnou-odpoved-na-utok-proti-kube-nakonec-ani-nepojmenovala-utocnika/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2536776-2.mp3",
+      "published": "2026-12-31T09:52:29+00:00",
+      "published_day": "2026-12-31",
       "categories": [
         "Komentáře",
-        "Kultura",
-        "Lifestyle",
-        "Británie",
-        "Feminismus",
-        "LGBTQ",
-        "Lidská práva",
-        "Literatura",
-        "Sexuální násilí a obtěžování",
-        "Televize"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-30T16:40:31.358197+00:00",
-      "last_seen": "2026-12-30T16:40:31.358197+00:00"
-    },
-    {
-      "title": "Kolik nás stojí střecha nad hlavou? Deset znepokojivých čísel o bydlení v roce 2026",
-      "url": "https://denikn.cz/2536299/kolik-nas-stoji-strecha-nad-hlavou-deset-cisel-o-bydleni-v-roce-2026/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2536299-2.mp3",
-      "published": "2026-12-30T15:21:59+00:00",
-      "published_day": "2026-12-30",
-      "categories": [
-        "Česko",
-        "Ekonomika",
-        "Krize bydlení a nemovitosti"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-30T16:40:31.358197+00:00",
-      "last_seen": "2026-12-30T16:40:31.358197+00:00"
-    },
-    {
-      "title": "Alarmující situace ve válkou zmítaném Súdánu. Hrozí vtáhnout další zemi, varuje OSN",
-      "url": "https://denikn.cz/2536162/alarmujici-situace-ve-valkou-zmitanem-sudanu-hrozi-vtahnout-dalsi-zemi-varuje-osn/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2536162-1.mp3",
-      "published": "2026-12-30T14:40:32+00:00",
-      "published_day": "2026-12-30",
-      "categories": [
-        "Svět",
-        "Afrika"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-30T16:40:31.358197+00:00",
-      "last_seen": "2026-12-30T16:40:31.358197+00:00"
-    },
-    {
-      "title": "„Demokracii v Rusku nikdo nechce.“ Může ale tato země nebýt nebezpečná? Rozhovor s autorem knihy Diagnóza: Rusko",
-      "url": "https://denikn.cz/2291731/demokracii-v-rusku-nikdo-nechce-muze-ale-tato-zeme-nebyt-nebezpecna-rozhovor-s-autorem-knihy-diagnoza-rusko/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2291731-1.mp3",
-      "published": "2026-12-30T14:03:37+00:00",
-      "published_day": "2026-12-30",
-      "categories": [
-        "Rozhovory",
-        "Svět",
-        "Jak přemýšlí Putinovo Rusko",
-        "Rusko"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-30T16:40:31.358197+00:00",
-      "last_seen": "2026-12-30T16:40:31.358197+00:00"
-    },
-    {
-      "title": "Málo deště, dětí i ropy. Šest grafů ukazuje, co Česko trápí a co ho čeká",
-      "url": "https://denikn.cz/2535741/malo-deste-deti-i-ropy-sest-grafu-ukazuje-co-cesko-trapi-a-co-ho-ceka/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2535741-1.mp3",
-      "published": "2026-12-30T13:33:28+00:00",
-      "published_day": "2026-12-30",
-      "categories": [
-        "Česko"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-30T16:40:31.358197+00:00",
-      "last_seen": "2026-12-30T16:40:31.358197+00:00"
-    },
-    {
-      "title": "Nejsilnější El Niño v měřených dějinách. Peru je v první linii",
-      "url": "https://denikn.cz/2536145/nejsilnejsi-el-nino-v-merenych-dejinach-peru-je-v-prvni-linii/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2536145-2.mp3",
-      "published": "2026-12-30T12:47:48+00:00",
-      "published_day": "2026-12-30",
-      "categories": [
-        "Svět",
-        "Latinská Amerika",
-        "Počasí",
-        "Příroda"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-30T16:40:31.358197+00:00",
-      "last_seen": "2026-12-30T16:40:31.358197+00:00"
-    },
-    {
-      "title": "Rusové znásilňují i velmi staré ženy, je to válečná strategie. Chtějí vás úplně zlomit, říká výzkumnice",
-      "url": "https://denikn.cz/2259476/sexualni-nasili-jako-nastroj-teroru-ruske-armady-prezivsi-lici-jak-je-chteli-uplne-zlomit-rika-vyzkumnice/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2259476-1-1.mp3",
-      "published": "2026-12-30T12:22:28+00:00",
-      "published_day": "2026-12-30",
-      "categories": [
-        "Česko",
-        "Svět",
-        "Rozhovory",
-        "Ruská válka na Ukrajině",
-        "Rusko",
-        "Ukrajina"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-30T16:40:31.358197+00:00",
-      "last_seen": "2026-12-30T16:40:31.358197+00:00"
-    },
-    {
-      "title": "Zablokovaná Sněmovna brzdí Babišovy plány. Co s tím premiér udělá?",
-      "url": "https://denikn.cz/2531977/zablokovana-snemovna-brzdi-babisovy-plany-co-s-tim-premier-udela/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2531977-1.mp3",
-      "published": "2026-12-30T10:14:14+00:00",
-      "published_day": "2026-12-30",
-      "categories": [
-        "Česko",
-        "Analýza",
-        "Sněmovna",
-        "Vláda Andreje Babiše"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-30T16:40:31.358197+00:00",
-      "last_seen": "2026-12-30T16:40:31.358197+00:00"
-    },
-    {
-      "title": "„Po roce se probouzíme v o dost jiné republice.“ Procházková, Titlbach či Koubský hodnotí rok 2026",
-      "url": "https://denikn.cz/2528454/po-roce-se-probouzime-v-o-dost-jine-republice-prochazkova-titlbach-ci-koubsky-hodnoti-rok-2026/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2528454-1.mp3",
-      "published": "2026-12-30T08:34:59+00:00",
-      "published_day": "2026-12-30",
-      "categories": [
-        "Komentáře",
-        "Názor"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-30T16:40:31.358197+00:00",
-      "last_seen": "2026-12-30T16:40:31.358197+00:00"
-    },
-    {
-      "title": "Změny ve školách, návrat daňových úlev, nižší daň na nealko. Co všechno se mění v roce 2027?",
-      "url": "https://denikn.cz/2285394/zmeny-ve-skolach-navrat-danovych-ulev-nizsi-dan-na-nealko-co-vsechno-se-meni-v-roce-2027/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2285394-1.mp3",
-      "published": "2026-12-30T07:27:06+00:00",
-      "published_day": "2026-12-30",
-      "categories": [
-        "Česko",
-        "Ekonomika",
-        "Důchody",
-        "Jídlo a gastronomie",
-        "Školství",
-        "Sociální politika",
-        "Vláda Andreje Babiše"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-30T16:40:31.358197+00:00",
-      "last_seen": "2026-12-30T16:40:31.358197+00:00"
-    },
-    {
-      "title": "Co takhle začít nový rok namísto velkolepých plánů malými experimenty",
-      "url": "https://denikn.cz/2530058/co-takhle-zacit-novy-rok-namisto-velkolepych-planu-malymi-experimenty/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2530058-1.mp3",
-      "published": "2026-12-30T06:00:00+00:00",
-      "published_day": "2026-12-30",
-      "categories": [
-        "Kontext N",
-        "Duševní zdraví",
-        "Rodina a vztahy"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-30T16:40:31.358197+00:00",
-      "last_seen": "2026-12-30T16:40:31.358197+00:00"
-    },
-    {
-      "title": "Hilský, Denemarková, Basiková, Koller v deseti kulturních rozhovorech roku. Který je váš nejoblíbenější?",
-      "url": "https://denikn.cz/2290594/hilsky-denemarkova-basikova-koller-v-deseti-kulturnich-rozhovorech-roku-ktery-je-vas-nejoblibenejsi/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2290594-2.mp3",
-      "published": "2026-12-30T05:30:00+00:00",
-      "published_day": "2026-12-30",
-      "categories": [
-        "Kultura",
-        "Rozhovory",
-        "2026",
-        "Film",
-        "Hudba",
-        "Literatura",
-        "Televize"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-30T16:40:31.358197+00:00",
-      "last_seen": "2026-12-30T16:40:31.358197+00:00"
-    },
-    {
-      "title": "Divočina v NGP, méně ve výstavních sálech. Umělecká scéna je po roce nejistot unavená, ale ne odevzdaná",
-      "url": "https://denikn.cz/2291135/divocina-v-ngp-mene-ve-vystavnich-salech-umelecka-scena-je-po-roce-nejistot-unavena-ale-ne-odevzdana/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2291135-1.mp3",
-      "published": "2026-12-30T05:30:00+00:00",
-      "published_day": "2026-12-30",
-      "categories": [
-        "Kultura",
-        "2026",
-        "Muzea a výstavy",
-        "Výtvarné umění"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-30T16:40:31.358197+00:00",
-      "last_seen": "2026-12-30T16:40:31.358197+00:00"
-    },
-    {
-      "title": "Změní se EU? Bude Trump slábnout? A co bude „maximální Si“? Svět, jak ho zažijete v roce 2027",
-      "url": "https://denikn.cz/2277544/zmeni-se-eu-bude-trump-slabnout-a-co-bude-maximalni-si-svet-jak-ho-zazijete-v-roce-2027/",
-      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2277544-1-2.mp3",
-      "published": "2026-12-30T05:00:00+00:00",
-      "published_day": "2026-12-30",
-      "categories": [
-        "Svět",
-        "2026",
-        "Balkán",
-        "Blízký východ",
-        "Čína",
-        "Donald Trump",
         "Evropská unie",
         "Francie",
-        "Německo",
-        "Polsko",
-        "Ruská válka na Ukrajině",
-        "Rusko",
-        "Tchaj-wan",
-        "Ukrajina",
-        "USA",
-        "Východní Asie"
+        "Latinská Amerika",
+        "Názor",
+        "Slovensko",
+        "USA"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-30T16:40:31.358197+00:00",
-      "last_seen": "2026-12-30T16:40:31.358197+00:00"
+      "first_seen": "2026-12-31T16:52:53.489384+00:00",
+      "last_seen": "2026-12-31T16:52:53.489384+00:00"
     },
     {
-      "title": "Vrtěti psem: Konec hranaté legendy a nástup nových hvězd. Vítězové a poražení roku 2026",
-      "url": "https://denikn.cz/2532534/vrteti-psem-konec-hranate-legendy-a-nastup-novych-hvezd-vitezove-a-porazeni-roku-2026/",
-      "mp3_url": "https://static.novydenik.com/2026/12/vrtetipsemFULL261222.mp3",
-      "published": "2026-12-30T05:00:00+00:00",
-      "published_day": "2026-12-30",
+      "title": "Playlist Deníku N: Poslechněte si 26 hodin hudby rekordního roku 2026, kdy jindy než dnes",
+      "url": "https://denikn.cz/2292194/playlist-deniku-n-poslechnete-si-26-hodin-hudby-rekordniho-roku-2026-kdy-jindy-nez-dnes/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2292194-1.mp3",
+      "published": "2026-12-31T05:30:00+00:00",
+      "published_day": "2026-12-31",
       "categories": [
-        "Audio",
-        "Česko",
-        "Podcast Vrtěti psem",
-        "Podcasty N",
-        "Andrej Babiš",
-        "Filip Turek",
-        "Jan Grolich",
-        "ODS",
-        "Petr Macinka",
-        "Petr Pavel",
-        "SPD",
-        "Tomio Okamura",
-        "Vít Rakušan",
-        "Vrtěti psem"
+        "Kultura",
+        "2026",
+        "Hudba"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2026-12-30T16:40:31.358197+00:00",
-      "last_seen": "2026-12-30T16:40:31.358197+00:00"
+      "first_seen": "2026-12-31T16:52:53.489384+00:00",
+      "last_seen": "2026-12-31T16:52:53.489384+00:00"
+    },
+    {
+      "title": "Matematika to říká jasně: čeká nás první bezpečný rok od roku 1907",
+      "url": "https://denikn.cz/2535033/matematika-to-rika-jasne-ceka-nas-prvni-bezpecny-rok-od-roku-1907/",
+      "mp3_url": "https://static.novydenik.com/2026/12/neural-audio-elevenlabs-2535033-1.mp3",
+      "published": "2026-12-31T04:00:00+00:00",
+      "published_day": "2026-12-31",
+      "categories": [
+        "Věda",
+        "2027",
+        "Historie",
+        "Matematika"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2026-12-31T16:52:53.489384+00:00",
+      "last_seen": "2026-12-31T16:52:53.489384+00:00"
     }
   ]
 }
