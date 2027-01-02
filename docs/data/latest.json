@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T16:59:08.502805+00:00",
+  "generated_at": "2027-01-02T15:55:10.821605+00:00",
   "sources": [
     "https://denikn.cz/feed",
     "https://denikn.cz/cesko/feed/",
@@ -11,9 +11,9 @@
     "https://denikn.cz/sport/feed",
     "https://denikn.cz/audio/feed"
   ],
-  "count": 7,
-  "total_count": 5260,
-  "latest_day": "2027-01-01",
+  "count": 5,
+  "total_count": 5265,
+  "latest_day": "2027-01-02",
   "categories": [
     "(Ne)připravené Česko",
     "17. listopad",
@@ -395,6 +395,7 @@
     "Životní prostředí"
   ],
   "published_days": [
+    "2027-01-02",
     "2027-01-01",
     "2026-12-31",
     "2026-12-30",
@@ -742,132 +743,97 @@
   ],
   "articles": [
     {
-      "title": "Přestaňme žít na úkor našich dětí. Co Česku vzkázal prezident Pavel do nového roku",
-      "url": "https://denikn.cz/2537284/prestanme-zit-na-ukor-nasich-deti-co-cesku-vzkazal-prezident-pavel-do-noveho-roku/",
-      "mp3_url": "https://static.novydenik.com/2027/01/neural-audio-elevenlabs-2537284-2.mp3",
-      "published": "2027-01-01T12:22:44+00:00",
-      "published_day": "2027-01-01",
+      "title": "Aerolinky ruší lety na Blízký východ i z něj. Týká se to i linek z Prahy",
+      "url": "https://denikn.cz/2537897/aerolinky-rusi-lety-na-blizky-vychod-i-z-nej-tyka-se-to-i-linek-z-prahy/",
+      "mp3_url": "https://static.novydenik.com/2027/01/neural-audio-elevenlabs-2537897-2.mp3",
+      "published": "2027-01-02T13:38:24+00:00",
+      "published_day": "2027-01-02",
       "categories": [
         "Česko",
-        "Petr Pavel",
-        "Veřejné finance",
-        "Vláda Andreje Babiše"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2027-01-01T16:59:01.840265+00:00",
-      "last_seen": "2027-01-01T16:59:01.840265+00:00"
-    },
-    {
-      "title": "Jak jsme se na Nový rok 2000 chystali na konec světa, proč nenastal a co si z toho vzít dnes",
-      "url": "https://denikn.cz/2537000/jak-jsme-se-na-novy-rok-2000-chystali-na-konec-sveta-proc-nenastal-a-co-si-z-toho-vzit-dnes/",
-      "mp3_url": "https://static.novydenik.com/2027/01/neural-audio-elevenlabs-2537000-1.mp3",
-      "published": "2027-01-01T11:30:00+00:00",
-      "published_day": "2027-01-01",
-      "categories": [
-        "Věda"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2027-01-01T16:59:01.840265+00:00",
-      "last_seen": "2027-01-01T16:59:01.840265+00:00"
-    },
-    {
-      "title": "Vezměte baterku a kýbl vody. Kyjev má za sebou nejtěžší rok od začátku války. Ten příští nevěstí nic dobrého",
-      "url": "https://denikn.cz/2537126/vezmete-baterku-a-kybl-vody-kyjev-ma-za-sebou-nejtezsi-rok-od-zacatku-valky-ten-pristi-nevesti-nic-dobreho/",
-      "mp3_url": "https://static.novydenik.com/2027/01/neural-audio-elevenlabs-2537126-2.mp3",
-      "published": "2027-01-01T11:24:53+00:00",
-      "published_day": "2027-01-01",
-      "categories": [
+        "Ekonomika",
         "Svět",
-        "Reportáž",
-        "Ruská válka na Ukrajině",
-        "Rusko",
-        "Ukrajina"
+        "Americko-íránský konflikt",
+        "Blízký východ",
+        "Doprava",
+        "Írán",
+        "Izrael"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2027-01-01T16:59:01.840265+00:00",
-      "last_seen": "2027-01-01T16:59:01.840265+00:00"
+      "first_seen": "2027-01-02T15:55:01.809188+00:00",
+      "last_seen": "2027-01-02T15:55:01.809188+00:00"
     },
     {
-      "title": "Studio N o temných scénářích roku: Mrtvé NATO, iracionální Babiš, ovládnuté instituce a Putinův Trump",
-      "url": "https://denikn.cz/2529718/studio-n-o-temnych-scenarich-roku-mrtve-nato-iracionalni-babis-ovladnute-instituce-a-putinuv-trump/",
-      "mp3_url": "https://static.novydenik.com/2026/12/Tomasek-final.mp3",
-      "published": "2027-01-01T09:00:00+00:00",
-      "published_day": "2027-01-01",
+      "title": "Trump vyhlásil válku. Kongresu i Američanům, jejichž názory odmítá respektovat",
+      "url": "https://denikn.cz/2537900/trump-vyhlasil-valku-kongresu-i-americanum-jejichz-nazory-odmita-respektovat/",
+      "mp3_url": "https://static.novydenik.com/2027/01/neural-audio-elevenlabs-2537900-2.mp3",
+      "published": "2027-01-02T13:36:06+00:00",
+      "published_day": "2027-01-02",
       "categories": [
-        "Audio",
-        "Česko",
-        "Podcast Studio N",
-        "Podcasty N",
+        "Komentáře",
         "Svět",
-        "Andrej Babiš",
-        "Bezpečnost",
+        "Americko-íránský konflikt",
         "Donald Trump",
-        "Evropská unie",
-        "Klimatická krize",
-        "Kulturní politika",
-        "Média",
-        "Motoristé sobě",
-        "NATO",
-        "Oto Klempíř",
-        "Petr Pavel",
-        "Ruská válka na Ukrajině",
-        "Studio N",
-        "Ukrajina",
-        "USA",
-        "Veřejnoprávní média",
-        "Vláda Andreje Babiše",
-        "Vladimir Putin"
+        "Názor",
+        "USA"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2027-01-01T16:59:01.840265+00:00",
-      "last_seen": "2027-01-01T16:59:01.840265+00:00"
+      "first_seen": "2027-01-02T15:55:01.809188+00:00",
+      "last_seen": "2027-01-02T15:55:01.809188+00:00"
     },
     {
-      "title": "Víkend bez politiky: Co až pouť skončí a nastane návrat domů",
-      "url": "https://denikn.cz/2290693/vikend-bez-politiky-co-az-pout-skonci-a-nastane-navrat-domu/",
-      "mp3_url": "https://static.novydenik.com/2027/01/neural-audio-elevenlabs-2290693-1.mp3",
-      "published": "2027-01-01T06:00:00+00:00",
-      "published_day": "2027-01-01",
+      "title": "Politici: Útok na Írán zvýší nestabilitu ve světě, Čechům bezprostřední nebezpečí nehrozí",
+      "url": "https://denikn.cz/2537800/politici-utok-na-iran-zvysi-nestabilitu-ve-svete-cechum-bezprostredni-nebezpeci-nehrozi/",
+      "mp3_url": "https://static.novydenik.com/2027/01/neural-audio-elevenlabs-2537800-1-1.mp3",
+      "published": "2027-01-02T11:55:48+00:00",
+      "published_day": "2027-01-02",
       "categories": [
-        "Lifestyle",
-        "Cestování",
-        "Duševní zdraví",
-        "Publicistika",
-        "Víkend bez politiky"
+        "Česko",
+        "Svět",
+        "Americko-íránský konflikt",
+        "Blízký východ",
+        "Írán",
+        "Izrael"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2027-01-01T16:59:01.840265+00:00",
-      "last_seen": "2027-01-01T16:59:01.840265+00:00"
+      "first_seen": "2027-01-02T15:55:01.809188+00:00",
+      "last_seen": "2027-01-02T15:55:01.809188+00:00"
     },
     {
-      "title": "Deset nejlepších nahrávek klasické hudby roku 2026: Kdy jindy si je poslechnout než teď",
-      "url": "https://denikn.cz/2531321/deset-nejlepsich-nahravek-klasicke-hudby-roku-2026-kdy-jindy-si-je-poslechnout-nez-ted/",
-      "mp3_url": "https://static.novydenik.com/2027/01/neural-audio-elevenlabs-2531321-1.mp3",
-      "published": "2027-01-01T05:30:00+00:00",
-      "published_day": "2027-01-01",
+      "title": "Nechci dohodu, ale vítězství. Trump a Izrael obnovili útoky na Írán. Není jasné, zda Chameneí žije",
+      "url": "https://denikn.cz/2537734/nechci-dohodu-ale-vitezstvi-trump-a-izrael-obnovili-utoky-na-iran-neni-jasne-zda-chamenei-zije/",
+      "mp3_url": "https://static.novydenik.com/2027/01/neural-audio-elevenlabs-2537734-2.mp3",
+      "published": "2027-01-02T09:33:07+00:00",
+      "published_day": "2027-01-02",
+      "categories": [
+        "Svět",
+        "Americko-íránský konflikt",
+        "Arabský svět",
+        "Blízký východ",
+        "Donald Trump",
+        "Írán",
+        "Izrael",
+        "USA"
+      ],
+      "feed_url": "https://denikn.cz/feed",
+      "first_seen": "2027-01-02T15:55:01.809188+00:00",
+      "last_seen": "2027-01-02T15:55:01.809188+00:00"
+    },
+    {
+      "title": "Kolik utratíte za kulturu? Někdo do 600 korun měsíčně, někdo nic, čím dál raději ale máme pasivnější zážitky",
+      "url": "https://denikn.cz/2284341/kolik-utratite-za-kulturu-nekdo-do-600-korun-mesicne-nekdo-nic-cim-dal-radeji-ale-mame-pasivnejsi-zazitky/",
+      "mp3_url": "https://static.novydenik.com/2027/01/neural-audio-elevenlabs-2284341-1.mp3",
+      "published": "2027-01-02T05:30:00+00:00",
+      "published_day": "2027-01-02",
       "categories": [
         "Kultura",
-        "2026",
-        "Hudba"
+        "Kulturní politika",
+        "Kulturní provoz",
+        "Newsletter live!",
+        "Oto Klempíř"
       ],
       "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2027-01-01T16:59:01.840265+00:00",
-      "last_seen": "2027-01-01T16:59:01.840265+00:00"
-    },
-    {
-      "title": "Dvacáté: 1910–1920. Svět se obrací naruby",
-      "url": "https://denikn.cz/2532415/dvacate-1910-1920-svet-se-obraci-naruby/",
-      "mp3_url": "https://static.novydenik.com/2026/12/EP03FREEFINAL.mp3",
-      "published": "2027-01-01T05:00:00+00:00",
-      "published_day": "2027-01-01",
-      "categories": [
-        "Audio",
-        "Historie",
-        "Dvacáté"
-      ],
-      "feed_url": "https://denikn.cz/feed",
-      "first_seen": "2027-01-01T16:59:01.840265+00:00",
-      "last_seen": "2027-01-01T16:59:01.840265+00:00"
+      "first_seen": "2027-01-02T15:55:01.809188+00:00",
+      "last_seen": "2027-01-02T15:55:01.809188+00:00"
     }
   ]
 }
